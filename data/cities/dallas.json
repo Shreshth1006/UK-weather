@@ -4,50 +4,170 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/dallas/75202/current-weather/351194",
-  "scraped_at": "2026-11-29T04:31:42.635211+00:00",
+  "scraped_at": "2026-11-29T10:31:42.637837+00:00",
   "today": {
     "date": "2026-11-29",
-    "condition": "Partly cloudy",
-    "temp_max": null,
-    "temp_min": 9,
-    "feels_like_high": null,
-    "feels_like_low": 6,
-    "wind_gust_mph": null,
-    "humidity_high_pct": 65,
+    "condition": "Breezy this morning; otherwise, cooler with times of clouds and sun; gusty winds can blow around unsecured objects and decorations",
+    "temp_max": 17,
+    "temp_min": 4,
+    "feels_like_high": 16,
+    "feels_like_low": 4,
+    "wind_gust_mph": 36,
+    "humidity_high_pct": 49,
     "humidity_low_pct": null,
-    "uv_level": null,
+    "uv_level": "Moderate",
     "visibility_high": "16km",
     "visibility_low": null,
     "air_pollution": "Fair",
     "pollen": null,
-    "sunrise": "7:09 AM",
+    "sunrise": "7:10 AM",
     "sunset": "5:21 PM",
     "current": {
-      "temp_c": 20,
-      "condition": "Partly cloudy",
-      "feels_like": 18,
-      "rain_chance": null,
-      "wind_gust_mph": 15,
+      "temp_c": 15,
+      "condition": "Clear",
+      "feels_like": 12,
+      "rain_chance": "2%",
+      "wind_gust_mph": 33,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "11 PM",
-        "temp_c": 19,
-        "condition": "Partly cloudy",
+        "time": "5 AM",
+        "temp_c": 13,
+        "condition": "Mostly clear",
         "rain_chance": "0%",
         "wind_mph": 21
+      },
+      {
+        "time": "6 AM",
+        "temp_c": 12,
+        "condition": "Mostly clear",
+        "rain_chance": "0%",
+        "wind_mph": 21
+      },
+      {
+        "time": "7 AM",
+        "temp_c": 11,
+        "condition": "Partly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "8 AM",
+        "temp_c": 11,
+        "condition": "Intermittent clouds",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "9 AM",
+        "temp_c": 11,
+        "condition": "Intermittent clouds",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "10 AM",
+        "temp_c": 12,
+        "condition": "Intermittent clouds",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "11 AM",
+        "temp_c": 14,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 16
+      },
+      {
+        "time": "12 PM",
+        "temp_c": 14,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 16
+      },
+      {
+        "time": "1 PM",
+        "temp_c": 16,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "2 PM",
+        "temp_c": 17,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 14
+      },
+      {
+        "time": "3 PM",
+        "temp_c": 16,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 14
+      },
+      {
+        "time": "4 PM",
+        "temp_c": 16,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 12
+      },
+      {
+        "time": "5 PM",
+        "temp_c": 15,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 10
+      },
+      {
+        "time": "6 PM",
+        "temp_c": 14,
+        "condition": "Partly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 8
+      },
+      {
+        "time": "7 PM",
+        "temp_c": 13,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "8 PM",
+        "temp_c": 12,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "9 PM",
+        "temp_c": 11,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "10 PM",
+        "temp_c": 10,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "11 PM",
+        "temp_c": 9,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 5
       }
     ],
     "warnings": []
   },
   "forecast": [
-    {
-      "date": "2026-11-29",
-      "condition": "Breezy in the morning; otherwise, times of clouds and sun",
-      "temp_min": 4,
-      "temp_max": 17
-    },
     {
       "date": "2026-11-30",
       "condition": "Mostly sunny",
@@ -64,7 +184,7 @@
       "date": "2026-12-02",
       "condition": "Partial sunshine",
       "temp_min": 17,
-      "temp_max": 23
+      "temp_max": 22
     },
     {
       "date": "2026-12-03",
@@ -81,49 +201,55 @@
     {
       "date": "2026-12-05",
       "condition": "Mainly cloudy",
-      "temp_min": 8,
+      "temp_min": 11,
       "temp_max": 18
     },
     {
       "date": "2026-12-06",
-      "condition": "A stray shower in the morning; otherwise, partly sunny",
+      "condition": "Mostly sunny",
       "temp_min": 10,
       "temp_max": 18
     },
     {
       "date": "2026-12-07",
-      "condition": "Mostly cloudy",
+      "condition": "Brilliant sunshine",
       "temp_min": 9,
       "temp_max": 19
     },
     {
       "date": "2026-12-08",
-      "condition": "Rain",
+      "condition": "Mostly cloudy; periods of rain and a thunderstorm in the morning followed by a shower in spots in the afternoon",
       "temp_min": 7,
-      "temp_max": 16
+      "temp_max": 18
     },
     {
       "date": "2026-12-09",
-      "condition": "Partly sunny",
+      "condition": "Sunny",
       "temp_min": 6,
-      "temp_max": 15
+      "temp_max": 17
     },
     {
       "date": "2026-12-10",
-      "condition": "Mostly cloudy",
-      "temp_min": 4,
-      "temp_max": 14
+      "condition": "Plenty of sunshine",
+      "temp_min": 6,
+      "temp_max": 16
     },
     {
       "date": "2026-12-11",
       "condition": "Plenty of sunshine",
-      "temp_min": 4,
-      "temp_max": 16
+      "temp_min": 6,
+      "temp_max": 13
     },
     {
       "date": "2026-12-12",
       "condition": "Intervals of clouds and sunshine",
-      "temp_min": 1,
+      "temp_min": 4,
+      "temp_max": 15
+    },
+    {
+      "date": "2026-12-13",
+      "condition": "Cloudy",
+      "temp_min": 8,
       "temp_max": 11
     }
   ]
