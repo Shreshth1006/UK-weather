@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:32:42.795004+00:00",
+  "generated_at": "2026-12-03T02:31:42.158063+00:00",
   "total_cities": 37,
   "cities": [
     {
@@ -2855,91 +2855,181 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcpvj0v07",
-      "scraped_at": "2026-12-02T18:31:49.162505+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:00.187170+00:00",
+      "source_updated": "Updated: 1:04am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Heavy rain",
-        "temp_max": 12,
+        "date": "2026-12-03",
+        "condition": "Light rain",
+        "temp_max": 11,
         "temp_min": 9,
-        "feels_like_high": 9,
-        "feels_like_low": 8,
-        "wind_gust_mph": 23,
-        "humidity_high_pct": 93,
-        "humidity_low_pct": 93,
+        "feels_like_high": 10,
+        "feels_like_low": 7,
+        "wind_gust_mph": 21,
+        "humidity_high_pct": 96,
+        "humidity_low_pct": 92,
         "uv_level": "1\nLow",
         "visibility_high": "4.2km",
-        "visibility_low": "2.8km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "07:45",
-        "sunset": "15:54",
+        "sunrise": "07:47",
+        "sunset": "15:53",
         "current": {
-          "temp_c": 10,
-          "condition": "Heavy rain",
-          "feels_like": 8,
+          "temp_c": 9,
+          "condition": "Light rain",
+          "feels_like": 7,
           "rain_chance": null,
-          "wind_gust_mph": 23,
+          "wind_gust_mph": 21,
           "pollen": null
         },
         "hourly": [
           {
+            "time": "6am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 7
+          },
+          {
+            "time": "2am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 7
+          },
+          {
+            "time": "3am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 7
+          },
+          {
+            "time": "4am",
+            "temp_c": 9,
+            "rain_chance": "60%",
+            "wind_mph": 7
+          },
+          {
+            "time": "5am",
+            "temp_c": 9,
+            "rain_chance": "60%",
+            "wind_mph": 7
+          },
+          {
+            "time": "7am",
+            "temp_c": 10,
+            "rain_chance": "70%",
+            "wind_mph": 7
+          },
+          {
+            "time": "8am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 6
+          },
+          {
+            "time": "9am",
+            "temp_c": 10,
+            "rain_chance": "70%",
+            "wind_mph": 5
+          },
+          {
+            "time": "10am",
+            "temp_c": 10,
+            "rain_chance": "60%",
+            "wind_mph": 5
+          },
+          {
+            "time": "11am",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 5
+          },
+          {
+            "time": "12pm",
+            "temp_c": 10,
+            "rain_chance": "40%",
+            "wind_mph": 5
+          },
+          {
+            "time": "1pm",
+            "temp_c": 10,
+            "rain_chance": "30%",
+            "wind_mph": 5
+          },
+          {
+            "time": "2pm",
+            "temp_c": 10,
+            "rain_chance": "40%",
+            "wind_mph": 3
+          },
+          {
+            "time": "3pm",
+            "temp_c": 11,
+            "rain_chance": "40%",
+            "wind_mph": 3
+          },
+          {
+            "time": "4pm",
+            "temp_c": 11,
+            "rain_chance": "40%",
+            "wind_mph": 3
+          },
+          {
+            "time": "5pm",
+            "temp_c": 11,
+            "rain_chance": "40%",
+            "wind_mph": 3
+          },
+          {
             "time": "6pm",
             "temp_c": 10,
-            "rain_chance": "95%",
-            "wind_mph": 6
+            "rain_chance": "30%",
+            "wind_mph": 3
           },
           {
             "time": "7pm",
             "temp_c": 10,
-            "rain_chance": "95%",
-            "wind_mph": 7
+            "rain_chance": "20%",
+            "wind_mph": 2
           },
           {
             "time": "8pm",
             "temp_c": 10,
-            "rain_chance": "95%",
-            "wind_mph": 8
+            "rain_chance": "30%",
+            "wind_mph": 2
           },
           {
             "time": "9pm",
             "temp_c": 10,
-            "rain_chance": "95%",
-            "wind_mph": 7
+            "rain_chance": "20%",
+            "wind_mph": 2
           },
           {
             "time": "10pm",
             "temp_c": 10,
-            "rain_chance": "95%",
-            "wind_mph": 6
+            "rain_chance": "20%",
+            "wind_mph": 2
           },
           {
             "time": "11pm",
             "temp_c": 10,
-            "rain_chance": "90%",
-            "wind_mph": 6
+            "rain_chance": "10%",
+            "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
         {
-          "date": "2026-12-03",
-          "temp_max": 11,
-          "temp_min": 10,
-          "condition": "Light rain"
-        },
-        {
           "date": "2026-12-04",
           "temp_max": 11,
-          "temp_min": 8,
+          "temp_min": 9,
           "condition": "Mist"
         },
         {
           "date": "2026-12-05",
           "temp_max": 11,
           "temp_min": 9,
-          "condition": "Fog"
+          "condition": "Mist"
         },
         {
           "date": "2026-12-06",
@@ -2951,7 +3041,7 @@
           "date": "2026-12-07",
           "temp_max": 8,
           "temp_min": 4,
-          "condition": "Fog"
+          "condition": "Mist"
         },
         {
           "date": "2026-12-08",
@@ -2961,8 +3051,8 @@
         },
         {
           "date": "2026-12-09",
-          "temp_max": 10,
-          "temp_min": 4,
+          "temp_max": 9,
+          "temp_min": 5,
           "condition": "Cloudy"
         },
         {
@@ -2973,12 +3063,18 @@
         },
         {
           "date": "2026-12-11",
-          "temp_max": 9,
+          "temp_max": 7,
+          "temp_min": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-12",
+          "temp_max": 7,
           "temp_min": 3,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -2990,39 +3086,135 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcw2hzs1u",
-      "scraped_at": "2026-12-02T18:31:51.187903+00:00",
-      "source_updated": "Updated: 5:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:01.742278+00:00",
+      "source_updated": "Updated: 12:53am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "condition": "Mist",
-        "temp_max": 7,
-        "temp_min": 1,
-        "feels_like_high": 5,
-        "feels_like_low": 2,
-        "wind_gust_mph": 9,
-        "humidity_high_pct": 85,
-        "humidity_low_pct": 82,
+        "temp_max": 8,
+        "temp_min": 5,
+        "feels_like_high": 7,
+        "feels_like_low": 0,
+        "wind_gust_mph": 13,
+        "humidity_high_pct": 90,
+        "humidity_low_pct": 78,
         "uv_level": "1\nLow",
-        "visibility_high": "5.0km",
-        "visibility_low": "3.4km",
+        "visibility_high": "6.0km",
+        "visibility_low": "2.2km",
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:04",
-        "sunset": "15:53",
+        "sunrise": "08:05",
+        "sunset": "15:52",
         "current": {
-          "temp_c": 6,
+          "temp_c": 2,
           "condition": "Mist",
-          "feels_like": 5,
+          "feels_like": 1,
           "rain_chance": "<5%",
           "wind_gust_mph": 9,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
+            "time": "6am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "5am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "7am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "8am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "9am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "10am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "11am",
             "temp_c": 6,
             "rain_chance": "<5%",
             "wind_mph": 2
+          },
+          {
+            "time": "12pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "1pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "2pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "3pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "4pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "5pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "6pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 3
           },
           {
             "time": "7pm",
@@ -3034,7 +3226,7 @@
             "time": "8pm",
             "temp_c": 5,
             "rain_chance": "<5%",
-            "wind_mph": 2
+            "wind_mph": 3
           },
           {
             "time": "9pm",
@@ -3044,26 +3236,20 @@
           },
           {
             "time": "10pm",
-            "temp_c": 4,
+            "temp_c": 5,
             "rain_chance": "<5%",
             "wind_mph": 2
           },
           {
             "time": "11pm",
-            "temp_c": 3,
-            "rain_chance": "<5%",
+            "temp_c": 6,
+            "rain_chance": "10%",
             "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 8,
-          "temp_min": 6,
-          "condition": "Sunny"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 10,
@@ -3073,47 +3259,53 @@
         {
           "date": "2026-12-05",
           "temp_max": 10,
-          "temp_min": 6,
+          "temp_min": 7,
           "condition": "Mist"
         },
         {
           "date": "2026-12-06",
-          "temp_max": 9,
-          "temp_min": 5,
+          "temp_max": 10,
+          "temp_min": 6,
           "condition": "Mist"
         },
         {
           "date": "2026-12-07",
-          "temp_max": 7,
+          "temp_max": 8,
           "temp_min": 5,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-08",
           "temp_max": 8,
-          "temp_min": 4,
+          "temp_min": 5,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
-          "temp_max": 9,
-          "temp_min": 4,
+          "temp_max": 8,
+          "temp_min": 5,
           "condition": "Light rain"
         },
         {
           "date": "2026-12-10",
-          "temp_max": 8,
+          "temp_max": 9,
           "temp_min": 3,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-11",
-          "temp_max": 8,
+          "temp_max": 6,
           "temp_min": 2,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 7,
+          "temp_min": 2,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -3125,80 +3317,170 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcqyd2ux3",
-      "scraped_at": "2026-12-02T18:31:53.610181+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:03.553277+00:00",
+      "source_updated": "Updated: 2:06am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Sunny",
-        "temp_max": 5,
-        "temp_min": -1,
-        "feels_like_high": 2,
-        "feels_like_low": -2,
-        "wind_gust_mph": 13,
-        "humidity_high_pct": 89,
-        "humidity_low_pct": 87,
+        "date": "2026-12-03",
+        "condition": "Mist",
+        "temp_max": 7,
+        "temp_min": 5,
+        "feels_like_high": 6,
+        "feels_like_low": -3,
+        "wind_gust_mph": 15,
+        "humidity_high_pct": 96,
+        "humidity_low_pct": 86,
         "uv_level": "1\nLow",
-        "visibility_high": "15km",
-        "visibility_low": "12km",
+        "visibility_high": "13km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:00",
+        "sunrise": "08:01",
         "sunset": "15:52",
         "current": {
-          "temp_c": 3,
+          "temp_c": 0,
           "condition": "Clear",
-          "feels_like": 1,
-          "rain_chance": "<5%",
-          "wind_gust_mph": 12,
+          "feels_like": -2,
+          "rain_chance": null,
+          "wind_gust_mph": 13,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
-            "temp_c": 4,
+            "time": "6am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 5
+          },
+          {
+            "time": "2am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 5
+          },
+          {
+            "time": "3am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 5
+          },
+          {
+            "time": "4am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 5
+          },
+          {
+            "time": "5am",
+            "temp_c": 0,
             "rain_chance": "<5%",
             "wind_mph": 4
+          },
+          {
+            "time": "7am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 4
+          },
+          {
+            "time": "8am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 4
+          },
+          {
+            "time": "9am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "10am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "11am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "12pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 4
+          },
+          {
+            "time": "1pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 4
+          },
+          {
+            "time": "2pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "3pm",
+            "temp_c": 6,
+            "rain_chance": "10%",
+            "wind_mph": 4
+          },
+          {
+            "time": "4pm",
+            "temp_c": 5,
+            "rain_chance": "10%",
+            "wind_mph": 3
+          },
+          {
+            "time": "5pm",
+            "temp_c": 5,
+            "rain_chance": "10%",
+            "wind_mph": 3
+          },
+          {
+            "time": "6pm",
+            "temp_c": 6,
+            "rain_chance": "10%",
+            "wind_mph": 3
           },
           {
             "time": "7pm",
-            "temp_c": 3,
-            "rain_chance": "<5%",
-            "wind_mph": 5
+            "temp_c": 6,
+            "rain_chance": "10%",
+            "wind_mph": 3
           },
           {
             "time": "8pm",
-            "temp_c": 2,
-            "rain_chance": "<5%",
-            "wind_mph": 5
+            "temp_c": 6,
+            "rain_chance": "10%",
+            "wind_mph": 3
           },
           {
             "time": "9pm",
-            "temp_c": 2,
-            "rain_chance": "<5%",
-            "wind_mph": 4
+            "temp_c": 6,
+            "rain_chance": "10%",
+            "wind_mph": 3
           },
           {
             "time": "10pm",
-            "temp_c": 1,
-            "rain_chance": "<5%",
-            "wind_mph": 5
+            "temp_c": 6,
+            "rain_chance": "20%",
+            "wind_mph": 2
           },
           {
             "time": "11pm",
-            "temp_c": 1,
-            "rain_chance": "<5%",
-            "wind_mph": 5
+            "temp_c": 6,
+            "rain_chance": "20%",
+            "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 7,
-          "temp_min": 5,
-          "condition": "Sunny intervals"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 9,
@@ -3207,48 +3489,54 @@
         },
         {
           "date": "2026-12-05",
-          "temp_max": 10,
-          "temp_min": 6,
-          "condition": "Mist"
+          "temp_max": 9,
+          "temp_min": 7,
+          "condition": "Fog"
         },
         {
           "date": "2026-12-06",
           "temp_max": 8,
+          "temp_min": 5,
+          "condition": "Fog"
+        },
+        {
+          "date": "2026-12-07",
+          "temp_max": 7,
           "temp_min": 3,
           "condition": "Mist"
         },
         {
-          "date": "2026-12-07",
-          "temp_max": 6,
-          "temp_min": 3,
-          "condition": "Fog"
-        },
-        {
           "date": "2026-12-08",
-          "temp_max": 6,
+          "temp_max": 7,
           "temp_min": 4,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
-          "temp_max": 9,
+          "temp_max": 8,
           "temp_min": 4,
-          "condition": "Light rain"
+          "condition": "Cloudy"
         },
         {
           "date": "2026-12-10",
-          "temp_max": 8,
+          "temp_max": 7,
           "temp_min": 3,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-11",
-          "temp_max": 8,
-          "temp_min": 5,
+          "temp_max": 6,
+          "temp_min": 4,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 7,
+          "temp_min": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -3260,37 +3548,133 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcw2p7ygw",
-      "scraped_at": "2026-12-02T18:31:57.168943+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:05.218849+00:00",
+      "source_updated": "Updated: 1:02am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "condition": "Mist",
         "temp_max": 8,
-        "temp_min": 1,
-        "feels_like_high": 6,
-        "feels_like_low": 2,
-        "wind_gust_mph": 9,
-        "humidity_high_pct": 85,
-        "humidity_low_pct": 84,
+        "temp_min": 6,
+        "feels_like_high": 7,
+        "feels_like_low": 0,
+        "wind_gust_mph": 13,
+        "humidity_high_pct": 91,
+        "humidity_low_pct": 78,
         "uv_level": "1\nLow",
-        "visibility_high": "4.9km",
-        "visibility_low": "3.2km",
+        "visibility_high": "6.3km",
+        "visibility_low": "2.3km",
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:03",
-        "sunset": "15:53",
+        "sunrise": "08:05",
+        "sunset": "15:52",
         "current": {
-          "temp_c": 5,
+          "temp_c": 2,
           "condition": "Mist",
-          "feels_like": 4,
-          "rain_chance": "<5%",
+          "feels_like": 0,
+          "rain_chance": null,
           "wind_gust_mph": 9,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
+            "time": "6am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "5am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "7am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "8am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "9am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "10am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "11am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "12pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "1pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4pm",
             "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "5pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "6pm",
+            "temp_c": 5,
             "rain_chance": "<5%",
             "wind_mph": 2
           },
@@ -3308,32 +3692,26 @@
           },
           {
             "time": "9pm",
-            "temp_c": 4,
+            "temp_c": 6,
             "rain_chance": "<5%",
             "wind_mph": 2
           },
           {
             "time": "10pm",
-            "temp_c": 4,
+            "temp_c": 6,
             "rain_chance": "<5%",
-            "wind_mph": 2
+            "wind_mph": 3
           },
           {
             "time": "11pm",
-            "temp_c": 3,
-            "rain_chance": "<5%",
+            "temp_c": 6,
+            "rain_chance": "10%",
             "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 8,
-          "temp_min": 6,
-          "condition": "Sunny"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 10,
@@ -3343,32 +3721,32 @@
         {
           "date": "2026-12-05",
           "temp_max": 10,
-          "temp_min": 6,
+          "temp_min": 8,
           "condition": "Mist"
         },
         {
           "date": "2026-12-06",
-          "temp_max": 9,
+          "temp_max": 10,
           "temp_min": 5,
           "condition": "Mist"
         },
         {
           "date": "2026-12-07",
-          "temp_max": 7,
-          "temp_min": 4,
+          "temp_max": 8,
+          "temp_min": 5,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-08",
-          "temp_max": 7,
-          "temp_min": 4,
+          "temp_max": 8,
+          "temp_min": 5,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
-          "temp_max": 9,
+          "temp_max": 8,
           "temp_min": 4,
-          "condition": "Light rain"
+          "condition": "Cloudy"
         },
         {
           "date": "2026-12-10",
@@ -3378,12 +3756,18 @@
         },
         {
           "date": "2026-12-11",
-          "temp_max": 8,
-          "temp_min": 2,
+          "temp_max": 6,
+          "temp_min": 3,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 7,
+          "temp_min": 3,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -3395,80 +3779,170 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcjkmy91s",
-      "scraped_at": "2026-12-02T18:31:59.605900+00:00",
-      "source_updated": "Updated: 6:05pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:07.794197+00:00",
+      "source_updated": "Updated: 2:06am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "condition": "Sunny intervals",
-        "temp_max": 11,
-        "temp_min": 5,
-        "feels_like_high": 10,
-        "feels_like_low": 6,
-        "wind_gust_mph": 21,
-        "humidity_high_pct": 84,
-        "humidity_low_pct": 82,
+        "temp_max": 10,
+        "temp_min": 9,
+        "feels_like_high": 8,
+        "feels_like_low": 3,
+        "wind_gust_mph": 22,
+        "humidity_high_pct": 94,
+        "humidity_low_pct": 78,
         "uv_level": "1\nLow",
-        "visibility_high": "13km",
-        "visibility_low": "10km",
+        "visibility_high": "15km",
+        "visibility_low": "3.3km",
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "07:59",
+        "sunrise": "08:00",
         "sunset": "16:08",
         "current": {
-          "temp_c": 10,
-          "condition": "Cloudy",
-          "feels_like": 9,
-          "rain_chance": "10%",
-          "wind_gust_mph": 17,
+          "temp_c": 6,
+          "condition": "Clear",
+          "feels_like": 3,
+          "rain_chance": "<5%",
+          "wind_gust_mph": 22,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
+            "time": "6am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "2am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "3am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "4am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "5am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "7am",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "8am",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "9am",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "10am",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "11am",
+            "temp_c": 9,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "12pm",
             "temp_c": 10,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "1pm",
+            "temp_c": 10,
+            "rain_chance": "<5%",
+            "wind_mph": 11
+          },
+          {
+            "time": "2pm",
+            "temp_c": 10,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "3pm",
+            "temp_c": 10,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "4pm",
+            "temp_c": 9,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "5pm",
+            "temp_c": 9,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "6pm",
+            "temp_c": 9,
             "rain_chance": "10%",
-            "wind_mph": 3
+            "wind_mph": 8
           },
           {
             "time": "7pm",
-            "temp_c": 10,
+            "temp_c": 9,
             "rain_chance": "10%",
-            "wind_mph": 4
+            "wind_mph": 8
           },
           {
             "time": "8pm",
             "temp_c": 9,
             "rain_chance": "10%",
-            "wind_mph": 5
+            "wind_mph": 8
           },
           {
             "time": "9pm",
             "temp_c": 9,
             "rain_chance": "10%",
-            "wind_mph": 6
+            "wind_mph": 8
           },
           {
             "time": "10pm",
-            "temp_c": 8,
+            "temp_c": 9,
             "rain_chance": "10%",
             "wind_mph": 7
           },
           {
             "time": "11pm",
-            "temp_c": 8,
-            "rain_chance": "<5%",
+            "temp_c": 9,
+            "rain_chance": "10%",
             "wind_mph": 7
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 10,
-          "temp_min": 9,
-          "condition": "Overcast"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 11,
@@ -3478,7 +3952,7 @@
         {
           "date": "2026-12-05",
           "temp_max": 12,
-          "temp_min": 8,
+          "temp_min": 9,
           "condition": "Mist"
         },
         {
@@ -3503,22 +3977,28 @@
           "date": "2026-12-09",
           "temp_max": 11,
           "temp_min": 8,
-          "condition": "Cloudy"
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-10",
           "temp_max": 11,
-          "temp_min": 7,
+          "temp_min": 6,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-11",
-          "temp_max": 11,
+          "temp_max": 10,
           "temp_min": 7,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 10,
+          "temp_min": 7,
+          "condition": "Overcast"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -3530,80 +4010,170 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcwfhxhup",
-      "scraped_at": "2026-12-02T18:32:01.970923+00:00",
-      "source_updated": "Updated: 5:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:09.739643+00:00",
+      "source_updated": "Updated: 1:02am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "condition": "Sunny",
-        "temp_max": 7,
-        "temp_min": 0,
+        "temp_max": 6,
+        "temp_min": 4,
         "feels_like_high": 5,
-        "feels_like_low": 2,
-        "wind_gust_mph": 11,
-        "humidity_high_pct": 85,
-        "humidity_low_pct": 83,
+        "feels_like_low": 0,
+        "wind_gust_mph": 10,
+        "humidity_high_pct": 95,
+        "humidity_low_pct": 85,
         "uv_level": "1\nLow",
-        "visibility_high": "20km",
-        "visibility_low": "17km",
+        "visibility_high": "15km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:03",
-        "sunset": "15:48",
+        "sunrise": "08:04",
+        "sunset": "15:47",
         "current": {
-          "temp_c": 5,
+          "temp_c": 2,
           "condition": "Clear",
-          "feels_like": 4,
-          "rain_chance": "<5%",
-          "wind_gust_mph": 10,
+          "feels_like": 0,
+          "rain_chance": null,
+          "wind_gust_mph": 9,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
-            "temp_c": 6,
+            "time": "6am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2am",
+            "temp_c": 2,
             "rain_chance": "<5%",
             "wind_mph": 3
           },
           {
-            "time": "7pm",
-            "temp_c": 5,
+            "time": "3am",
+            "temp_c": 2,
             "rain_chance": "<5%",
             "wind_mph": 3
           },
           {
-            "time": "8pm",
-            "temp_c": 4,
+            "time": "4am",
+            "temp_c": 1,
             "rain_chance": "<5%",
             "wind_mph": 3
           },
           {
-            "time": "9pm",
-            "temp_c": 4,
+            "time": "5am",
+            "temp_c": 1,
             "rain_chance": "<5%",
             "wind_mph": 3
           },
           {
-            "time": "10pm",
+            "time": "7am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "8am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "9am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "10am",
             "temp_c": 3,
             "rain_chance": "<5%",
             "wind_mph": 2
           },
           {
-            "time": "11pm",
+            "time": "11am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "12pm",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "1pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3pm",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "4pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "5pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "6pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "7pm",
             "temp_c": 3,
             "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "8pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "9pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "10pm",
+            "temp_c": 4,
+            "rain_chance": "10%",
+            "wind_mph": 2
+          },
+          {
+            "time": "11pm",
+            "temp_c": 4,
+            "rain_chance": "10%",
             "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 6,
-          "temp_min": 4,
-          "condition": "Sunny"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 8,
@@ -3613,20 +4183,20 @@
         {
           "date": "2026-12-05",
           "temp_max": 10,
-          "temp_min": 3,
+          "temp_min": 8,
           "condition": "Mist"
         },
         {
           "date": "2026-12-06",
-          "temp_max": 8,
-          "temp_min": 3,
-          "condition": "Mist"
+          "temp_max": 9,
+          "temp_min": 4,
+          "condition": "Fog"
         },
         {
           "date": "2026-12-07",
-          "temp_max": 6,
-          "temp_min": 3,
-          "condition": "Fog"
+          "temp_max": 7,
+          "temp_min": 4,
+          "condition": "Mist"
         },
         {
           "date": "2026-12-08",
@@ -3636,24 +4206,30 @@
         },
         {
           "date": "2026-12-09",
-          "temp_max": 9,
-          "temp_min": 4,
-          "condition": "Cloudy"
+          "temp_max": 8,
+          "temp_min": 3,
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-10",
           "temp_max": 7,
-          "temp_min": 2,
+          "temp_min": 3,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-11",
-          "temp_max": 8,
-          "temp_min": 2,
+          "temp_max": 6,
+          "temp_min": 3,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 7,
+          "temp_min": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -3665,130 +4241,226 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcvwr3zrw",
-      "scraped_at": "2026-12-02T18:32:03.278727+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:11.548293+00:00",
+      "source_updated": "Updated: 1:02am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Sunny",
-        "temp_max": 6,
-        "temp_min": 1,
-        "feels_like_high": 3,
-        "feels_like_low": 2,
-        "wind_gust_mph": 12,
-        "humidity_high_pct": 87,
-        "humidity_low_pct": 85,
+        "date": "2026-12-03",
+        "condition": "Fog",
+        "temp_max": 5,
+        "temp_min": -1,
+        "feels_like_high": 4,
+        "feels_like_low": -2,
+        "wind_gust_mph": 11,
+        "humidity_high_pct": 95,
+        "humidity_low_pct": 86,
         "uv_level": "1\nLow",
-        "visibility_high": "13km",
-        "visibility_low": "10km",
+        "visibility_high": "10km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:21",
-        "sunset": "15:43",
+        "sunrise": "08:23",
+        "sunset": "15:42",
         "current": {
-          "temp_c": 5,
+          "temp_c": 3,
           "condition": "Clear",
-          "feels_like": 3,
+          "feels_like": 1,
           "rain_chance": "<5%",
-          "wind_gust_mph": 12,
+          "wind_gust_mph": 11,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
-            "temp_c": 5,
+            "time": "6am",
+            "temp_c": 3,
             "rain_chance": "<5%",
-            "wind_mph": 6
+            "wind_mph": 3
+          },
+          {
+            "time": "2am",
+            "temp_c": 3,
+            "rain_chance": "<5%",
+            "wind_mph": 4
+          },
+          {
+            "time": "3am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "4am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "5am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "7am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "8am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "9am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 3
+          },
+          {
+            "time": "10am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "11am",
+            "temp_c": 3,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "12pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "1pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3pm",
+            "temp_c": 3,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4pm",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "5pm",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "6pm",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
           },
           {
             "time": "7pm",
-            "temp_c": 5,
+            "temp_c": 0,
             "rain_chance": "<5%",
-            "wind_mph": 5
+            "wind_mph": 3
           },
           {
             "time": "8pm",
-            "temp_c": 5,
+            "temp_c": 0,
             "rain_chance": "<5%",
-            "wind_mph": 5
+            "wind_mph": 3
           },
           {
             "time": "9pm",
-            "temp_c": 5,
+            "temp_c": 0,
             "rain_chance": "<5%",
-            "wind_mph": 5
+            "wind_mph": 3
           },
           {
             "time": "10pm",
-            "temp_c": 4,
+            "temp_c": -1,
             "rain_chance": "<5%",
-            "wind_mph": 5
+            "wind_mph": 3
           },
           {
             "time": "11pm",
-            "temp_c": 4,
+            "temp_c": -1,
             "rain_chance": "<5%",
-            "wind_mph": 4
+            "wind_mph": 3
           }
         ],
         "warnings": []
       },
       "forecast": [
         {
-          "date": "2026-12-03",
-          "temp_max": 6,
-          "temp_min": -1,
+          "date": "2026-12-04",
+          "temp_max": 8,
+          "temp_min": 6,
           "condition": "Mist"
         },
         {
-          "date": "2026-12-04",
-          "temp_max": 7,
-          "temp_min": 7,
-          "condition": "Cloudy"
-        },
-        {
           "date": "2026-12-05",
-          "temp_max": 10,
-          "temp_min": 0,
+          "temp_max": 11,
+          "temp_min": 4,
           "condition": "Light rain"
         },
         {
           "date": "2026-12-06",
-          "temp_max": 5,
+          "temp_max": 8,
           "temp_min": 2,
-          "condition": "Sunny"
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-07",
-          "temp_max": 5,
-          "temp_min": 5,
-          "condition": "Mist"
+          "temp_max": 6,
+          "temp_min": 4,
+          "condition": "Cloudy"
         },
         {
           "date": "2026-12-08",
-          "temp_max": 10,
+          "temp_max": 9,
           "temp_min": 6,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
           "temp_max": 9,
-          "temp_min": 4,
-          "condition": "Cloudy"
+          "temp_min": 5,
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-10",
-          "temp_max": 7,
+          "temp_max": 8,
           "temp_min": 3,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-11",
-          "temp_max": 7,
-          "temp_min": 4,
+          "temp_max": 8,
+          "temp_min": 5,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 8,
+          "temp_min": 4,
+          "condition": "Overcast"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -3800,89 +4472,179 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcjvkr6ky",
-      "scraped_at": "2026-12-02T18:32:05.806810+00:00",
-      "source_updated": "Updated: 5:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:13.462397+00:00",
+      "source_updated": "Updated: 2am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "condition": "Cloudy",
-        "temp_max": 10,
-        "temp_min": 5,
+        "temp_max": 8,
+        "temp_min": 7,
         "feels_like_high": 6,
-        "feels_like_low": 4,
+        "feels_like_low": 1,
         "wind_gust_mph": 21,
-        "humidity_high_pct": 85,
+        "humidity_high_pct": 95,
         "humidity_low_pct": 84,
         "uv_level": "1\nLow",
-        "visibility_high": "11km",
-        "visibility_low": "9.2km",
+        "visibility_high": "10km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "07:57",
+        "sunrise": "07:59",
         "sunset": "16:05",
         "current": {
-          "temp_c": 8,
-          "condition": "Cloudy",
-          "feels_like": 6,
-          "rain_chance": "10%",
-          "wind_gust_mph": 20,
+          "temp_c": 5,
+          "condition": "Partly cloudy",
+          "feels_like": 2,
+          "rain_chance": "<5%",
+          "wind_gust_mph": 21,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
-            "temp_c": 9,
-            "rain_chance": "10%",
+            "time": "6am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "2am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "3am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "4am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "5am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
             "wind_mph": 10
+          },
+          {
+            "time": "7am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "8am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "9am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "10am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "11am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 11
+          },
+          {
+            "time": "12pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "1pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "2pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "3pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "4pm",
+            "temp_c": 8,
+            "rain_chance": "10%",
+            "wind_mph": 9
+          },
+          {
+            "time": "5pm",
+            "temp_c": 7,
+            "rain_chance": "10%",
+            "wind_mph": 8
+          },
+          {
+            "time": "6pm",
+            "temp_c": 7,
+            "rain_chance": "10%",
+            "wind_mph": 7
           },
           {
             "time": "7pm",
-            "temp_c": 8,
+            "temp_c": 7,
             "rain_chance": "10%",
-            "wind_mph": 10
+            "wind_mph": 7
           },
           {
             "time": "8pm",
-            "temp_c": 8,
-            "rain_chance": "10%",
-            "wind_mph": 10
+            "temp_c": 7,
+            "rain_chance": "20%",
+            "wind_mph": 7
           },
           {
             "time": "9pm",
             "temp_c": 8,
-            "rain_chance": "10%",
-            "wind_mph": 10
+            "rain_chance": "20%",
+            "wind_mph": 6
           },
           {
             "time": "10pm",
-            "temp_c": 7,
-            "rain_chance": "10%",
-            "wind_mph": 10
+            "temp_c": 8,
+            "rain_chance": "20%",
+            "wind_mph": 6
           },
           {
             "time": "11pm",
-            "temp_c": 7,
-            "rain_chance": "10%",
-            "wind_mph": 9
+            "temp_c": 8,
+            "rain_chance": "30%",
+            "wind_mph": 5
           }
         ],
         "warnings": []
       },
       "forecast": [
         {
-          "date": "2026-12-03",
-          "temp_max": 8,
-          "temp_min": 8,
-          "condition": "Overcast"
-        },
-        {
           "date": "2026-12-04",
-          "temp_max": 11,
+          "temp_max": 10,
           "temp_min": 8,
           "condition": "Fog"
         },
         {
           "date": "2026-12-05",
-          "temp_max": 10,
+          "temp_max": 11,
           "temp_min": 8,
           "condition": "Fog"
         },
@@ -3895,7 +4657,7 @@
         {
           "date": "2026-12-07",
           "temp_max": 9,
-          "temp_min": 5,
+          "temp_min": 6,
           "condition": "Mist"
         },
         {
@@ -3906,24 +4668,30 @@
         },
         {
           "date": "2026-12-09",
-          "temp_max": 10,
+          "temp_max": 9,
           "temp_min": 5,
-          "condition": "Cloudy"
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-10",
-          "temp_max": 9,
-          "temp_min": 5,
-          "condition": "Cloudy"
-        },
-        {
-          "date": "2026-12-11",
-          "temp_max": 9,
+          "temp_max": 8,
           "temp_min": 4,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-11",
+          "temp_max": 8,
+          "temp_min": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-12",
+          "temp_max": 9,
+          "temp_min": 5,
+          "condition": "Overcast"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -3935,80 +4703,170 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcjszevgx",
-      "scraped_at": "2026-12-02T18:32:07.743385+00:00",
-      "source_updated": "Updated: 5:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:15.178046+00:00",
+      "source_updated": "Updated: 1:02am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Cloudy",
-        "temp_max": 10,
-        "temp_min": 6,
-        "feels_like_high": 8,
-        "feels_like_low": 6,
+        "date": "2026-12-03",
+        "condition": "Sunny intervals",
+        "temp_max": 9,
+        "temp_min": 8,
+        "feels_like_high": 7,
+        "feels_like_low": 3,
         "wind_gust_mph": 21,
-        "humidity_high_pct": 82,
-        "humidity_low_pct": 77,
+        "humidity_high_pct": 93,
+        "humidity_low_pct": 78,
         "uv_level": "1\nLow",
-        "visibility_high": "12km",
-        "visibility_low": "10km",
+        "visibility_high": "11km",
+        "visibility_low": "1.5km",
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "07:58",
+        "sunrise": "07:59",
         "sunset": "16:06",
         "current": {
-          "temp_c": 9,
-          "condition": "Cloudy",
-          "feels_like": 8,
-          "rain_chance": "10%",
-          "wind_gust_mph": 19,
+          "temp_c": 6,
+          "condition": "Clear",
+          "feels_like": 4,
+          "rain_chance": "<5%",
+          "wind_gust_mph": 21,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
+            "time": "6am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "2am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "3am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "4am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "5am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "7am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "8am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "9am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "10am",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "11am",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "12pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "1pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "2pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "3pm",
             "temp_c": 9,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "4pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "5pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "6pm",
+            "temp_c": 8,
             "rain_chance": "10%",
             "wind_mph": 7
           },
           {
             "time": "7pm",
-            "temp_c": 9,
-            "rain_chance": "10%",
+            "temp_c": 8,
+            "rain_chance": "<5%",
             "wind_mph": 7
           },
           {
             "time": "8pm",
-            "temp_c": 9,
+            "temp_c": 8,
             "rain_chance": "10%",
             "wind_mph": 7
           },
           {
             "time": "9pm",
-            "temp_c": 9,
+            "temp_c": 8,
             "rain_chance": "20%",
-            "wind_mph": 7
+            "wind_mph": 6
           },
           {
             "time": "10pm",
             "temp_c": 8,
-            "rain_chance": "10%",
-            "wind_mph": 8
+            "rain_chance": "20%",
+            "wind_mph": 6
           },
           {
             "time": "11pm",
             "temp_c": 8,
             "rain_chance": "10%",
-            "wind_mph": 8
+            "wind_mph": 6
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 9,
-          "temp_min": 8,
-          "condition": "Overcast"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 11,
@@ -4019,19 +4877,19 @@
           "date": "2026-12-05",
           "temp_max": 11,
           "temp_min": 8,
-          "condition": "Mist"
+          "condition": "Fog"
         },
         {
           "date": "2026-12-06",
           "temp_max": 10,
-          "temp_min": 7,
-          "condition": "Mist"
+          "temp_min": 6,
+          "condition": "Fog"
         },
         {
           "date": "2026-12-07",
           "temp_max": 9,
-          "temp_min": 5,
-          "condition": "Cloudy"
+          "temp_min": 6,
+          "condition": "Mist"
         },
         {
           "date": "2026-12-08",
@@ -4042,23 +4900,29 @@
         {
           "date": "2026-12-09",
           "temp_max": 10,
-          "temp_min": 7,
-          "condition": "Cloudy"
+          "temp_min": 6,
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-10",
-          "temp_max": 10,
-          "temp_min": 6,
+          "temp_max": 9,
+          "temp_min": 5,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-11",
           "temp_max": 10,
-          "temp_min": 5,
+          "temp_min": 4,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 10,
+          "temp_min": 6,
+          "condition": "Overcast"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -4070,96 +4934,186 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcqy3k6sz",
-      "scraped_at": "2026-12-02T18:32:09.945995+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:17.177348+00:00",
+      "source_updated": "Updated: 1:02am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Sunny",
-        "temp_max": 5,
-        "temp_min": 1,
-        "feels_like_high": 0,
-        "feels_like_low": -2,
-        "wind_gust_mph": 13,
-        "humidity_high_pct": 89,
-        "humidity_low_pct": 87,
+        "date": "2026-12-03",
+        "condition": "Mist",
+        "temp_max": 6,
+        "temp_min": 5,
+        "feels_like_high": 3,
+        "feels_like_low": -4,
+        "wind_gust_mph": 15,
+        "humidity_high_pct": 96,
+        "humidity_low_pct": 86,
         "uv_level": "1\nLow",
-        "visibility_high": "17km",
-        "visibility_low": "9.5km",
+        "visibility_high": "15km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:00",
+        "sunrise": "08:01",
         "sunset": "15:52",
         "current": {
-          "temp_c": 3,
+          "temp_c": 0,
           "condition": "Clear",
-          "feels_like": 0,
-          "rain_chance": "<5%",
-          "wind_gust_mph": 12,
+          "feels_like": -4,
+          "rain_chance": null,
+          "wind_gust_mph": 13,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
-            "temp_c": 3,
-            "rain_chance": "<5%",
-            "wind_mph": 7
-          },
-          {
-            "time": "7pm",
-            "temp_c": 3,
-            "rain_chance": "<5%",
-            "wind_mph": 7
-          },
-          {
-            "time": "8pm",
-            "temp_c": 2,
-            "rain_chance": "<5%",
-            "wind_mph": 7
-          },
-          {
-            "time": "9pm",
-            "temp_c": 2,
-            "rain_chance": "<5%",
-            "wind_mph": 7
-          },
-          {
-            "time": "10pm",
-            "temp_c": 2,
+            "time": "6am",
+            "temp_c": 0,
             "rain_chance": "<5%",
             "wind_mph": 8
           },
           {
-            "time": "11pm",
+            "time": "2am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "3am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "4am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "5am",
             "temp_c": 1,
             "rain_chance": "<5%",
             "wind_mph": 7
+          },
+          {
+            "time": "7am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "8am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "9am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "10am",
+            "temp_c": 3,
+            "rain_chance": "<5%",
+            "wind_mph": 6
+          },
+          {
+            "time": "11am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 6
+          },
+          {
+            "time": "12pm",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "1pm",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "2pm",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "3pm",
+            "temp_c": 5,
+            "rain_chance": "10%",
+            "wind_mph": 7
+          },
+          {
+            "time": "4pm",
+            "temp_c": 4,
+            "rain_chance": "10%",
+            "wind_mph": 7
+          },
+          {
+            "time": "5pm",
+            "temp_c": 4,
+            "rain_chance": "10%",
+            "wind_mph": 7
+          },
+          {
+            "time": "6pm",
+            "temp_c": 4,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "7pm",
+            "temp_c": 4,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "8pm",
+            "temp_c": 4,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "9pm",
+            "temp_c": 4,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "10pm",
+            "temp_c": 5,
+            "rain_chance": "20%",
+            "wind_mph": 5
+          },
+          {
+            "time": "11pm",
+            "temp_c": 5,
+            "rain_chance": "20%",
+            "wind_mph": 5
           }
         ],
         "warnings": []
       },
       "forecast": [
         {
-          "date": "2026-12-03",
-          "temp_max": 6,
-          "temp_min": 5,
-          "condition": "Sunny"
-        },
-        {
           "date": "2026-12-04",
-          "temp_max": 8,
-          "temp_min": 7,
-          "condition": "Fog"
-        },
-        {
-          "date": "2026-12-05",
           "temp_max": 8,
           "temp_min": 6,
           "condition": "Fog"
         },
         {
+          "date": "2026-12-05",
+          "temp_max": 8,
+          "temp_min": 7,
+          "condition": "Fog"
+        },
+        {
           "date": "2026-12-06",
-          "temp_max": 7,
-          "temp_min": 2,
+          "temp_max": 8,
+          "temp_min": 4,
           "condition": "Fog"
         },
         {
@@ -4170,15 +5124,15 @@
         },
         {
           "date": "2026-12-08",
-          "temp_max": 5,
+          "temp_max": 6,
           "temp_min": 3,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
-          "temp_max": 7,
-          "temp_min": 3,
-          "condition": "Light rain"
+          "temp_max": 6,
+          "temp_min": 2,
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-10",
@@ -4188,12 +5142,18 @@
         },
         {
           "date": "2026-12-11",
-          "temp_max": 6,
+          "temp_max": 5,
           "temp_min": 3,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 7,
+          "temp_min": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -4205,80 +5165,170 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcey94cuf",
-      "scraped_at": "2026-12-02T18:32:12.019825+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:18.841847+00:00",
+      "source_updated": "Updated: 12:53am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Mist",
-        "temp_max": 7,
-        "temp_min": 1,
-        "feels_like_high": 4,
-        "feels_like_low": 3,
-        "wind_gust_mph": 12,
-        "humidity_high_pct": 91,
-        "humidity_low_pct": 89,
+        "date": "2026-12-03",
+        "condition": "Sunny",
+        "temp_max": 8,
+        "temp_min": 5,
+        "feels_like_high": 7,
+        "feels_like_low": 0,
+        "wind_gust_mph": 9,
+        "humidity_high_pct": 92,
+        "humidity_low_pct": 79,
         "uv_level": "1\nLow",
-        "visibility_high": "4.0km",
-        "visibility_low": "3.1km",
+        "visibility_high": "11km",
+        "visibility_low": "1.3km",
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:24",
-        "sunset": "16:02",
+        "sunrise": "08:26",
+        "sunset": "16:01",
         "current": {
-          "temp_c": 5,
+          "temp_c": 3,
           "condition": "Mist",
-          "feels_like": 4,
+          "feels_like": 1,
           "rain_chance": "<5%",
-          "wind_gust_mph": 11,
+          "wind_gust_mph": 8,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
+            "time": "6am",
+            "temp_c": 3,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2am",
+            "temp_c": 3,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3am",
+            "temp_c": 3,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "5am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "7am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "8am",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "9am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "10am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "11am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "12pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "1pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "5pm",
             "temp_c": 5,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
+          },
+          {
+            "time": "6pm",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
           },
           {
             "time": "7pm",
-            "temp_c": 5,
+            "temp_c": 4,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
           },
           {
             "time": "8pm",
             "temp_c": 5,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
           },
           {
             "time": "9pm",
-            "temp_c": 4,
+            "temp_c": 5,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
           },
           {
             "time": "10pm",
-            "temp_c": 4,
+            "temp_c": 5,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
           },
           {
             "time": "11pm",
-            "temp_c": 4,
+            "temp_c": 5,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 8,
-          "temp_min": 5,
-          "condition": "Sunny"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 11,
@@ -4288,14 +5338,14 @@
         {
           "date": "2026-12-05",
           "temp_max": 10,
-          "temp_min": 5,
+          "temp_min": 7,
           "condition": "Light rain"
         },
         {
           "date": "2026-12-06",
           "temp_max": 10,
-          "temp_min": 8,
-          "condition": "Overcast"
+          "temp_min": 10,
+          "condition": "Mist"
         },
         {
           "date": "2026-12-07",
@@ -4306,29 +5356,35 @@
         {
           "date": "2026-12-08",
           "temp_max": 11,
-          "temp_min": 7,
+          "temp_min": 6,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
-          "temp_max": 10,
-          "temp_min": 7,
+          "temp_max": 9,
+          "temp_min": 6,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-10",
           "temp_max": 9,
-          "temp_min": 7,
-          "condition": "Cloudy"
-        },
-        {
-          "date": "2026-12-11",
-          "temp_max": 10,
           "temp_min": 6,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-11",
+          "temp_max": 9,
+          "temp_min": 6,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-12",
+          "temp_max": 10,
+          "temp_min": 6,
+          "condition": "Overcast"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -4340,80 +5396,170 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcwf9nwyu",
-      "scraped_at": "2026-12-02T18:32:13.476145+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:20.568779+00:00",
+      "source_updated": "Updated: 1:04am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "condition": "Sunny",
-        "temp_max": 6,
-        "temp_min": -2,
-        "feels_like_high": 3,
-        "feels_like_low": 0,
-        "wind_gust_mph": 11,
-        "humidity_high_pct": 85,
-        "humidity_low_pct": 84,
+        "temp_max": 7,
+        "temp_min": 3,
+        "feels_like_high": 6,
+        "feels_like_low": -3,
+        "wind_gust_mph": 9,
+        "humidity_high_pct": 94,
+        "humidity_low_pct": 85,
         "uv_level": "1\nLow",
-        "visibility_high": "20km",
-        "visibility_low": "16km",
+        "visibility_high": "16km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:04",
+        "sunrise": "08:05",
         "sunset": "15:48",
         "current": {
-          "temp_c": 3,
+          "temp_c": -1,
           "condition": "Clear",
-          "feels_like": 2,
-          "rain_chance": "<5%",
-          "wind_gust_mph": 10,
+          "feels_like": -2,
+          "rain_chance": null,
+          "wind_gust_mph": 9,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
+            "time": "6am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2am",
+            "temp_c": -1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3am",
+            "temp_c": -1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4am",
+            "temp_c": -1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "5am",
+            "temp_c": -1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "7am",
+            "temp_c": -1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "8am",
+            "temp_c": -1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "9am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "10am",
             "temp_c": 4,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
           },
           {
-            "time": "7pm",
+            "time": "11am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "12pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "1pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "2pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "3pm",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4pm",
             "temp_c": 3,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
           },
           {
-            "time": "8pm",
-            "temp_c": 3,
-            "rain_chance": "<5%",
-            "wind_mph": 3
-          },
-          {
-            "time": "9pm",
+            "time": "5pm",
             "temp_c": 2,
             "rain_chance": "<5%",
             "wind_mph": 2
           },
           {
-            "time": "10pm",
-            "temp_c": 1,
+            "time": "6pm",
+            "temp_c": 2,
             "rain_chance": "<5%",
             "wind_mph": 2
           },
           {
-            "time": "11pm",
-            "temp_c": 1,
+            "time": "7pm",
+            "temp_c": 2,
             "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "8pm",
+            "temp_c": 2,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "9pm",
+            "temp_c": 3,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "10pm",
+            "temp_c": 3,
+            "rain_chance": "10%",
+            "wind_mph": 2
+          },
+          {
+            "time": "11pm",
+            "temp_c": 3,
+            "rain_chance": "10%",
             "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 7,
-          "temp_min": 3,
-          "condition": "Sunny"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 8,
@@ -4423,32 +5569,32 @@
         {
           "date": "2026-12-05",
           "temp_max": 10,
-          "temp_min": 3,
+          "temp_min": 8,
           "condition": "Mist"
         },
         {
           "date": "2026-12-06",
-          "temp_max": 8,
-          "temp_min": 2,
-          "condition": "Mist"
+          "temp_max": 9,
+          "temp_min": 4,
+          "condition": "Fog"
         },
         {
           "date": "2026-12-07",
           "temp_max": 7,
           "temp_min": 3,
-          "condition": "Fog"
+          "condition": "Mist"
         },
         {
           "date": "2026-12-08",
           "temp_max": 7,
-          "temp_min": 5,
+          "temp_min": 4,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
-          "temp_max": 9,
+          "temp_max": 8,
           "temp_min": 4,
-          "condition": "Cloudy"
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-10",
@@ -4458,12 +5604,18 @@
         },
         {
           "date": "2026-12-11",
-          "temp_max": 9,
-          "temp_min": 3,
+          "temp_max": 6,
+          "temp_min": 4,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 7,
+          "temp_min": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -4475,96 +5627,186 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcpvjn89k",
-      "scraped_at": "2026-12-02T18:32:15.937404+00:00",
-      "source_updated": "Updated: 5:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:22.369041+00:00",
+      "source_updated": "Updated: 2:01am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Heavy rain",
+        "date": "2026-12-03",
+        "condition": "Light rain",
         "temp_max": 11,
         "temp_min": 9,
-        "feels_like_high": 9,
-        "feels_like_low": 8,
-        "wind_gust_mph": 23,
-        "humidity_high_pct": 93,
-        "humidity_low_pct": 92,
+        "feels_like_high": 10,
+        "feels_like_low": 7,
+        "wind_gust_mph": 21,
+        "humidity_high_pct": 97,
+        "humidity_low_pct": 93,
         "uv_level": "1\nLow",
-        "visibility_high": "4.3km",
-        "visibility_low": "2.5km",
+        "visibility_high": "4.7km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "07:46",
-        "sunset": "15:54",
+        "sunrise": "07:47",
+        "sunset": "15:53",
         "current": {
-          "temp_c": 10,
-          "condition": "Heavy rain",
+          "temp_c": 9,
+          "condition": "Light rain",
           "feels_like": 8,
           "rain_chance": null,
-          "wind_gust_mph": 23,
+          "wind_gust_mph": 21,
           "pollen": null
         },
         "hourly": [
           {
+            "time": "6am",
+            "temp_c": 9,
+            "rain_chance": "90%",
+            "wind_mph": 7
+          },
+          {
+            "time": "2am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 7
+          },
+          {
+            "time": "3am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 7
+          },
+          {
+            "time": "4am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 7
+          },
+          {
+            "time": "5am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 7
+          },
+          {
+            "time": "7am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 7
+          },
+          {
+            "time": "8am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 6
+          },
+          {
+            "time": "9am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 6
+          },
+          {
+            "time": "10am",
+            "temp_c": 10,
+            "rain_chance": "70%",
+            "wind_mph": 6
+          },
+          {
+            "time": "11am",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 6
+          },
+          {
+            "time": "12pm",
+            "temp_c": 10,
+            "rain_chance": "40%",
+            "wind_mph": 5
+          },
+          {
+            "time": "1pm",
+            "temp_c": 10,
+            "rain_chance": "40%",
+            "wind_mph": 5
+          },
+          {
+            "time": "2pm",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 3
+          },
+          {
+            "time": "3pm",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 3
+          },
+          {
+            "time": "4pm",
+            "temp_c": 11,
+            "rain_chance": "50%",
+            "wind_mph": 3
+          },
+          {
+            "time": "5pm",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 3
+          },
+          {
             "time": "6pm",
             "temp_c": 10,
-            "rain_chance": "95%",
-            "wind_mph": 7
+            "rain_chance": "30%",
+            "wind_mph": 3
           },
           {
             "time": "7pm",
             "temp_c": 10,
-            "rain_chance": "95%",
-            "wind_mph": 8
+            "rain_chance": "30%",
+            "wind_mph": 2
           },
           {
             "time": "8pm",
-            "temp_c": 9,
-            "rain_chance": "95%",
-            "wind_mph": 8
+            "temp_c": 10,
+            "rain_chance": "30%",
+            "wind_mph": 2
           },
           {
             "time": "9pm",
-            "temp_c": 9,
-            "rain_chance": "95%",
-            "wind_mph": 8
+            "temp_c": 10,
+            "rain_chance": "30%",
+            "wind_mph": 2
           },
           {
             "time": "10pm",
-            "temp_c": 9,
-            "rain_chance": "95%",
-            "wind_mph": 7
+            "temp_c": 10,
+            "rain_chance": "20%",
+            "wind_mph": 2
           },
           {
             "time": "11pm",
-            "temp_c": 9,
-            "rain_chance": "90%",
-            "wind_mph": 7
+            "temp_c": 10,
+            "rain_chance": "20%",
+            "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
         {
-          "date": "2026-12-03",
-          "temp_max": 11,
-          "temp_min": 9,
-          "condition": "Light rain"
-        },
-        {
           "date": "2026-12-04",
           "temp_max": 11,
           "temp_min": 9,
-          "condition": "Mist"
+          "condition": "Fog"
         },
         {
           "date": "2026-12-05",
           "temp_max": 11,
-          "temp_min": 8,
-          "condition": "Mist"
+          "temp_min": 9,
+          "condition": "Fog"
         },
         {
           "date": "2026-12-06",
           "temp_max": 10,
-          "temp_min": 5,
+          "temp_min": 6,
           "condition": "Mist"
         },
         {
@@ -4575,30 +5817,36 @@
         },
         {
           "date": "2026-12-08",
-          "temp_max": 9,
+          "temp_max": 8,
           "temp_min": 5,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
           "temp_max": 9,
-          "temp_min": 4,
+          "temp_min": 5,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-10",
-          "temp_max": 9,
+          "temp_max": 8,
           "temp_min": 4,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-11",
-          "temp_max": 9,
-          "temp_min": 2,
+          "temp_max": 7,
+          "temp_min": 3,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 7,
+          "temp_min": 3,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -4610,97 +5858,187 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/u12esxqub",
-      "scraped_at": "2026-12-02T18:32:17.790058+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:24.026687+00:00",
+      "source_updated": "Updated: 1:02am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Heavy rain",
+        "date": "2026-12-03",
+        "condition": "Overcast",
         "temp_max": 10,
         "temp_min": 8,
-        "feels_like_high": 7,
+        "feels_like_high": 9,
         "feels_like_low": 6,
-        "wind_gust_mph": 17,
-        "humidity_high_pct": 93,
-        "humidity_low_pct": 90,
+        "wind_gust_mph": 20,
+        "humidity_high_pct": 100,
+        "humidity_low_pct": 86,
         "uv_level": "1\nLow",
-        "visibility_high": "7.0km",
-        "visibility_low": "5.0km",
+        "visibility_high": "10km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "07:47",
+        "sunrise": "07:48",
         "sunset": "15:44",
         "current": {
-          "temp_c": 9,
-          "condition": "Light rain",
-          "feels_like": 7,
-          "rain_chance": null,
-          "wind_gust_mph": 17,
+          "temp_c": 8,
+          "condition": "Cloudy",
+          "feels_like": 6,
+          "rain_chance": "40%",
+          "wind_gust_mph": 19,
           "pollen": null
         },
         "hourly": [
           {
+            "time": "6am",
+            "temp_c": 9,
+            "rain_chance": "30%",
+            "wind_mph": 8
+          },
+          {
+            "time": "2am",
+            "temp_c": 8,
+            "rain_chance": "40%",
+            "wind_mph": 8
+          },
+          {
+            "time": "3am",
+            "temp_c": 8,
+            "rain_chance": "50%",
+            "wind_mph": 8
+          },
+          {
+            "time": "4am",
+            "temp_c": 8,
+            "rain_chance": "40%",
+            "wind_mph": 8
+          },
+          {
+            "time": "5am",
+            "temp_c": 8,
+            "rain_chance": "30%",
+            "wind_mph": 8
+          },
+          {
+            "time": "7am",
+            "temp_c": 8,
+            "rain_chance": "30%",
+            "wind_mph": 8
+          },
+          {
+            "time": "8am",
+            "temp_c": 8,
+            "rain_chance": "30%",
+            "wind_mph": 8
+          },
+          {
+            "time": "9am",
+            "temp_c": 9,
+            "rain_chance": "30%",
+            "wind_mph": 9
+          },
+          {
+            "time": "10am",
+            "temp_c": 9,
+            "rain_chance": "30%",
+            "wind_mph": 9
+          },
+          {
+            "time": "11am",
+            "temp_c": 9,
+            "rain_chance": "30%",
+            "wind_mph": 9
+          },
+          {
+            "time": "12pm",
+            "temp_c": 9,
+            "rain_chance": "20%",
+            "wind_mph": 9
+          },
+          {
+            "time": "1pm",
+            "temp_c": 9,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "2pm",
+            "temp_c": 9,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "3pm",
+            "temp_c": 9,
+            "rain_chance": "10%",
+            "wind_mph": 9
+          },
+          {
+            "time": "4pm",
+            "temp_c": 9,
+            "rain_chance": "10%",
+            "wind_mph": 8
+          },
+          {
+            "time": "5pm",
+            "temp_c": 9,
+            "rain_chance": "10%",
+            "wind_mph": 8
+          },
+          {
             "time": "6pm",
             "temp_c": 9,
-            "rain_chance": "95%",
-            "wind_mph": 9
+            "rain_chance": "10%",
+            "wind_mph": 7
           },
           {
             "time": "7pm",
             "temp_c": 9,
-            "rain_chance": "90%",
-            "wind_mph": 9
+            "rain_chance": "20%",
+            "wind_mph": 6
           },
           {
             "time": "8pm",
             "temp_c": 9,
-            "rain_chance": "80%",
-            "wind_mph": 9
+            "rain_chance": "20%",
+            "wind_mph": 6
           },
           {
             "time": "9pm",
             "temp_c": 9,
-            "rain_chance": "60%",
-            "wind_mph": 8
+            "rain_chance": "10%",
+            "wind_mph": 5
           },
           {
             "time": "10pm",
             "temp_c": 9,
-            "rain_chance": "40%",
-            "wind_mph": 7
+            "rain_chance": "10%",
+            "wind_mph": 4
           },
           {
             "time": "11pm",
             "temp_c": 9,
-            "rain_chance": "40%",
-            "wind_mph": 7
+            "rain_chance": "10%",
+            "wind_mph": 3
           }
         ],
         "warnings": []
       },
       "forecast": [
         {
-          "date": "2026-12-03",
-          "temp_max": 10,
-          "temp_min": 9,
-          "condition": "Overcast"
-        },
-        {
           "date": "2026-12-04",
           "temp_max": 10,
-          "temp_min": 6,
+          "temp_min": 8,
           "condition": "Fog"
         },
         {
           "date": "2026-12-05",
           "temp_max": 9,
-          "temp_min": 7,
+          "temp_min": 6,
           "condition": "Fog"
         },
         {
           "date": "2026-12-06",
           "temp_max": 9,
-          "temp_min": 4,
-          "condition": "Mist"
+          "temp_min": 5,
+          "condition": "Fog"
         },
         {
           "date": "2026-12-07",
@@ -4710,30 +6048,36 @@
         },
         {
           "date": "2026-12-08",
-          "temp_max": 6,
-          "temp_min": 3,
+          "temp_max": 7,
+          "temp_min": 4,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
-          "temp_max": 9,
-          "temp_min": 4,
+          "temp_max": 7,
+          "temp_min": 3,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-10",
           "temp_max": 8,
-          "temp_min": 3,
-          "condition": "Cloudy"
-        },
-        {
-          "date": "2026-12-11",
-          "temp_max": 8,
           "temp_min": 2,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-11",
+          "temp_max": 5,
+          "temp_min": 2,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-12",
+          "temp_max": 8,
+          "temp_min": 4,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -4745,80 +6089,170 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcqs7kgbx",
-      "scraped_at": "2026-12-02T18:32:20.656288+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:26.241175+00:00",
+      "source_updated": "Updated: 1:04am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "condition": "Mist",
-        "temp_max": 8,
-        "temp_min": 1,
-        "feels_like_high": 5,
-        "feels_like_low": 1,
-        "wind_gust_mph": 12,
-        "humidity_high_pct": 89,
-        "humidity_low_pct": 87,
+        "temp_max": 7,
+        "temp_min": 6,
+        "feels_like_high": 6,
+        "feels_like_low": -2,
+        "wind_gust_mph": 16,
+        "humidity_high_pct": 95,
+        "humidity_low_pct": 85,
         "uv_level": "1\nLow",
-        "visibility_high": "6.4km",
-        "visibility_low": "4.1km",
+        "visibility_high": "5.8km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "07:59",
+        "sunrise": "08:01",
         "sunset": "15:55",
         "current": {
-          "temp_c": 5,
+          "temp_c": 0,
           "condition": "Mist",
-          "feels_like": 4,
-          "rain_chance": "<5%",
-          "wind_gust_mph": 12,
+          "feels_like": -1,
+          "rain_chance": null,
+          "wind_gust_mph": 9,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
-            "temp_c": 6,
-            "rain_chance": "<5%",
-            "wind_mph": 3
-          },
-          {
-            "time": "7pm",
-            "temp_c": 5,
-            "rain_chance": "<5%",
-            "wind_mph": 3
-          },
-          {
-            "time": "8pm",
-            "temp_c": 5,
-            "rain_chance": "<5%",
-            "wind_mph": 3
-          },
-          {
-            "time": "9pm",
-            "temp_c": 4,
-            "rain_chance": "<5%",
-            "wind_mph": 3
-          },
-          {
-            "time": "10pm",
-            "temp_c": 3,
+            "time": "6am",
+            "temp_c": 0,
             "rain_chance": "<5%",
             "wind_mph": 2
           },
           {
-            "time": "11pm",
-            "temp_c": 2,
+            "time": "2am",
+            "temp_c": 0,
             "rain_chance": "<5%",
-            "wind_mph": 3
+            "wind_mph": 2
+          },
+          {
+            "time": "3am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "4am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "5am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "7am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "8am",
+            "temp_c": 0,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "9am",
+            "temp_c": 1,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "10am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 2
+          },
+          {
+            "time": "11am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 5
+          },
+          {
+            "time": "12pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 6
+          },
+          {
+            "time": "1pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "2pm",
+            "temp_c": 7,
+            "rain_chance": "10%",
+            "wind_mph": 7
+          },
+          {
+            "time": "3pm",
+            "temp_c": 7,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "4pm",
+            "temp_c": 7,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "5pm",
+            "temp_c": 6,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "6pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 6
+          },
+          {
+            "time": "7pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 6
+          },
+          {
+            "time": "8pm",
+            "temp_c": 7,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "9pm",
+            "temp_c": 6,
+            "rain_chance": "10%",
+            "wind_mph": 6
+          },
+          {
+            "time": "10pm",
+            "temp_c": 6,
+            "rain_chance": "20%",
+            "wind_mph": 5
+          },
+          {
+            "time": "11pm",
+            "temp_c": 7,
+            "rain_chance": "20%",
+            "wind_mph": 5
           }
         ],
         "warnings": []
       },
       "forecast": [
-        {
-          "date": "2026-12-03",
-          "temp_max": 8,
-          "temp_min": 7,
-          "condition": "Sunny intervals"
-        },
         {
           "date": "2026-12-04",
           "temp_max": 10,
@@ -4828,32 +6262,32 @@
         {
           "date": "2026-12-05",
           "temp_max": 10,
-          "temp_min": 6,
+          "temp_min": 7,
           "condition": "Mist"
         },
         {
           "date": "2026-12-06",
-          "temp_max": 9,
-          "temp_min": 3,
+          "temp_max": 10,
+          "temp_min": 5,
           "condition": "Mist"
         },
         {
           "date": "2026-12-07",
-          "temp_max": 7,
+          "temp_max": 8,
           "temp_min": 3,
-          "condition": "Cloudy"
+          "condition": "Mist"
         },
         {
           "date": "2026-12-08",
-          "temp_max": 7,
+          "temp_max": 8,
           "temp_min": 4,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-09",
-          "temp_max": 9,
-          "temp_min": 4,
-          "condition": "Cloudy"
+          "temp_max": 8,
+          "temp_min": 3,
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-10",
@@ -4863,12 +6297,18 @@
         },
         {
           "date": "2026-12-11",
+          "temp_max": 6,
+          "temp_min": 3,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-12",
           "temp_max": 8,
           "temp_min": 3,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -4880,89 +6320,179 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcpue0tpf",
-      "scraped_at": "2026-12-02T18:32:22.399404+00:00",
-      "source_updated": "Updated: 6:05pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:27.898223+00:00",
+      "source_updated": "Updated: 2:06am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Heavy rain",
-        "temp_max": 12,
+        "date": "2026-12-03",
+        "condition": "Light rain",
+        "temp_max": 10,
         "temp_min": 9,
         "feels_like_high": 10,
         "feels_like_low": 7,
-        "wind_gust_mph": 23,
-        "humidity_high_pct": 95,
+        "wind_gust_mph": 21,
+        "humidity_high_pct": 97,
         "humidity_low_pct": 93,
         "uv_level": "1\nLow",
-        "visibility_high": "3.7km",
-        "visibility_low": "2.2km",
+        "visibility_high": "3.8km",
+        "visibility_low": null,
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "07:45",
-        "sunset": "15:55",
+        "sunrise": "07:47",
+        "sunset": "15:54",
         "current": {
-          "temp_c": 10,
-          "condition": "Heavy rain",
-          "feels_like": 9,
+          "temp_c": 9,
+          "condition": "Light rain",
+          "feels_like": 7,
           "rain_chance": null,
-          "wind_gust_mph": 23,
+          "wind_gust_mph": 20,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
-            "temp_c": 11,
-            "rain_chance": "95%",
+            "time": "6am",
+            "temp_c": 9,
+            "rain_chance": "90%",
             "wind_mph": 6
+          },
+          {
+            "time": "2am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 6
+          },
+          {
+            "time": "3am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 6
+          },
+          {
+            "time": "4am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 6
+          },
+          {
+            "time": "5am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 6
+          },
+          {
+            "time": "7am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 6
+          },
+          {
+            "time": "8am",
+            "temp_c": 9,
+            "rain_chance": "80%",
+            "wind_mph": 6
+          },
+          {
+            "time": "9am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 5
+          },
+          {
+            "time": "10am",
+            "temp_c": 9,
+            "rain_chance": "70%",
+            "wind_mph": 5
+          },
+          {
+            "time": "11am",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 5
+          },
+          {
+            "time": "12pm",
+            "temp_c": 10,
+            "rain_chance": "40%",
+            "wind_mph": 5
+          },
+          {
+            "time": "1pm",
+            "temp_c": 10,
+            "rain_chance": "40%",
+            "wind_mph": 4
+          },
+          {
+            "time": "2pm",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 4
+          },
+          {
+            "time": "3pm",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 3
+          },
+          {
+            "time": "4pm",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 3
+          },
+          {
+            "time": "5pm",
+            "temp_c": 10,
+            "rain_chance": "50%",
+            "wind_mph": 3
+          },
+          {
+            "time": "6pm",
+            "temp_c": 10,
+            "rain_chance": "30%",
+            "wind_mph": 3
           },
           {
             "time": "7pm",
             "temp_c": 10,
-            "rain_chance": "95%",
-            "wind_mph": 7
+            "rain_chance": "30%",
+            "wind_mph": 3
           },
           {
             "time": "8pm",
-            "temp_c": 9,
-            "rain_chance": "95%",
-            "wind_mph": 7
+            "temp_c": 10,
+            "rain_chance": "30%",
+            "wind_mph": 2
           },
           {
             "time": "9pm",
-            "temp_c": 9,
-            "rain_chance": "95%",
-            "wind_mph": 8
+            "temp_c": 10,
+            "rain_chance": "30%",
+            "wind_mph": 2
           },
           {
             "time": "10pm",
-            "temp_c": 9,
-            "rain_chance": "90%",
-            "wind_mph": 7
+            "temp_c": 10,
+            "rain_chance": "20%",
+            "wind_mph": 2
           },
           {
             "time": "11pm",
-            "temp_c": 9,
-            "rain_chance": "90%",
-            "wind_mph": 6
+            "temp_c": 10,
+            "rain_chance": "20%",
+            "wind_mph": 2
           }
         ],
         "warnings": []
       },
       "forecast": [
         {
-          "date": "2026-12-03",
-          "temp_max": 11,
-          "temp_min": 9,
-          "condition": "Light rain"
-        },
-        {
           "date": "2026-12-04",
           "temp_max": 11,
           "temp_min": 8,
-          "condition": "Mist"
+          "condition": "Fog"
         },
         {
           "date": "2026-12-05",
-          "temp_max": 11,
+          "temp_max": 10,
           "temp_min": 8,
           "condition": "Fog"
         },
@@ -4987,23 +6517,29 @@
         {
           "date": "2026-12-09",
           "temp_max": 9,
-          "temp_min": 3,
+          "temp_min": 6,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-10",
-          "temp_max": 8,
-          "temp_min": 3,
+          "temp_max": 9,
+          "temp_min": 4,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-11",
-          "temp_max": 9,
-          "temp_min": 2,
+          "temp_max": 7,
+          "temp_min": 3,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-12",
+          "temp_max": 7,
+          "temp_min": 3,
+          "condition": "Overcast"
+        },
+        {
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
         }
@@ -5015,109 +6551,199 @@
       "country": "UK",
       "source": "Met Office",
       "source_url": "https://weather.metoffice.gov.uk/forecast/gcsbptbvu",
-      "scraped_at": "2026-12-02T18:32:24.552978+00:00",
-      "source_updated": "Updated: 4:57pm on 2 December 2026",
+      "scraped_at": "2026-12-03T02:31:29.580886+00:00",
+      "source_updated": "Updated: 12:53am on 3 December 2026",
       "today": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "condition": "Sunny",
-        "temp_max": 9,
-        "temp_min": 3,
+        "temp_max": 8,
+        "temp_min": 6,
         "feels_like_high": 5,
-        "feels_like_low": 4,
-        "wind_gust_mph": 16,
-        "humidity_high_pct": 83,
+        "feels_like_low": 1,
+        "wind_gust_mph": 22,
+        "humidity_high_pct": 93,
         "humidity_low_pct": 77,
         "uv_level": "1\nLow",
-        "visibility_high": "30km",
-        "visibility_low": "14km",
+        "visibility_high": "26km",
+        "visibility_low": "2.2km",
         "air_pollution": "Low",
         "pollen": null,
-        "sunrise": "08:12",
-        "sunset": "16:02",
+        "sunrise": "08:13",
+        "sunset": "16:01",
         "current": {
-          "temp_c": 7,
-          "condition": "Clear",
-          "feels_like": 5,
+          "temp_c": 5,
+          "condition": "Mist",
+          "feels_like": 2,
           "rain_chance": "<5%",
-          "wind_gust_mph": 16,
+          "wind_gust_mph": 15,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "6pm",
-            "temp_c": 7,
+            "time": "6am",
+            "temp_c": 5,
             "rain_chance": "<5%",
             "wind_mph": 7
+          },
+          {
+            "time": "2am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "3am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "4am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "5am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "7am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 7
+          },
+          {
+            "time": "8am",
+            "temp_c": 4,
+            "rain_chance": "<5%",
+            "wind_mph": 8
+          },
+          {
+            "time": "9am",
+            "temp_c": 5,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "10am",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "11am",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "12pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "1pm",
+            "temp_c": 8,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "2pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "3pm",
+            "temp_c": 7,
+            "rain_chance": "<5%",
+            "wind_mph": 9
+          },
+          {
+            "time": "4pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "5pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 10
+          },
+          {
+            "time": "6pm",
+            "temp_c": 6,
+            "rain_chance": "<5%",
+            "wind_mph": 9
           },
           {
             "time": "7pm",
-            "temp_c": 7,
+            "temp_c": 6,
             "rain_chance": "<5%",
-            "wind_mph": 7
+            "wind_mph": 8
           },
           {
             "time": "8pm",
-            "temp_c": 7,
+            "temp_c": 5,
             "rain_chance": "<5%",
             "wind_mph": 7
           },
           {
             "time": "9pm",
-            "temp_c": 7,
+            "temp_c": 6,
             "rain_chance": "<5%",
             "wind_mph": 7
           },
           {
             "time": "10pm",
-            "temp_c": 7,
+            "temp_c": 6,
             "rain_chance": "<5%",
-            "wind_mph": 7
+            "wind_mph": 6
           },
           {
             "time": "11pm",
             "temp_c": 6,
             "rain_chance": "<5%",
-            "wind_mph": 7
+            "wind_mph": 6
           }
         ],
         "warnings": []
       },
       "forecast": [
         {
-          "date": "2026-12-03",
-          "temp_max": 8,
-          "temp_min": 7,
-          "condition": "Sunny"
-        },
-        {
           "date": "2026-12-04",
-          "temp_max": 11,
-          "temp_min": 9,
+          "temp_max": 10,
+          "temp_min": 10,
           "condition": "Cloudy"
         },
         {
           "date": "2026-12-05",
           "temp_max": 11,
-          "temp_min": 8,
+          "temp_min": 9,
           "condition": "Light rain"
         },
         {
           "date": "2026-12-06",
           "temp_max": 10,
-          "temp_min": 5,
-          "condition": "Sunny intervals"
+          "temp_min": 6,
+          "condition": "Mist"
         },
         {
           "date": "2026-12-07",
           "temp_max": 9,
           "temp_min": 6,
-          "condition": "Cloudy"
+          "condition": "Sunny intervals"
         },
         {
           "date": "2026-12-08",
           "temp_max": 10,
           "temp_min": 7,
-          "condition": "Cloudy"
+          "condition": "Light rain"
         },
         {
           "date": "2026-12-09",
@@ -5127,20 +6753,170 @@
         },
         {
           "date": "2026-12-10",
+          "temp_max": 9,
+          "temp_min": 6,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-11",
+          "temp_max": 9,
+          "temp_min": 6,
+          "condition": "Cloudy"
+        },
+        {
+          "date": "2026-12-12",
           "temp_max": 10,
           "temp_min": 7,
           "condition": "Cloudy"
         },
         {
-          "date": "2026-12-11",
-          "temp_max": 10,
-          "temp_min": 6,
-          "condition": "Cloudy"
-        },
-        {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "temp_max": null,
           "temp_min": null
+        }
+      ]
+    },
+    {
+      "city": "Dallas",
+      "geohash": "dallas/75202/351194",
+      "country": "US",
+      "source": "AccuWeather",
+      "source_url": "https://www.accuweather.com/en/us/dallas/75202/current-weather/351194",
+      "scraped_at": "2026-12-03T02:31:35.064306+00:00",
+      "today": {
+        "date": "2026-12-03",
+        "condition": "Mostly clear",
+        "temp_max": null,
+        "temp_min": 17,
+        "feels_like_high": null,
+        "feels_like_low": 15,
+        "wind_gust_mph": null,
+        "humidity_high_pct": 78,
+        "humidity_low_pct": null,
+        "uv_level": null,
+        "visibility_high": "19km",
+        "visibility_low": null,
+        "air_pollution": "Fair",
+        "pollen": null,
+        "sunrise": "7:12 AM",
+        "sunset": "5:21 PM",
+        "current": {
+          "temp_c": 18,
+          "condition": "Mostly clear",
+          "feels_like": 17,
+          "rain_chance": null,
+          "wind_gust_mph": 15,
+          "pollen": null
+        },
+        "hourly": [
+          {
+            "time": "9 PM",
+            "temp_c": 18,
+            "condition": "Mostly clear",
+            "rain_chance": "3%",
+            "wind_mph": 16
+          },
+          {
+            "time": "10 PM",
+            "temp_c": 18,
+            "condition": "Intermittent clouds",
+            "rain_chance": "4%",
+            "wind_mph": 16
+          },
+          {
+            "time": "11 PM",
+            "temp_c": 18,
+            "condition": "Mostly cloudy",
+            "rain_chance": "4%",
+            "wind_mph": 16
+          }
+        ],
+        "warnings": []
+      },
+      "forecast": [
+        {
+          "date": "2026-12-03",
+          "condition": "Periods of rain and a thunderstorm into the early afternoon",
+          "temp_min": 11,
+          "temp_max": 23
+        },
+        {
+          "date": "2026-12-04",
+          "condition": "Mostly sunny",
+          "temp_min": 14,
+          "temp_max": 24
+        },
+        {
+          "date": "2026-12-05",
+          "condition": "Watch for strong thunderstorms; peeks of sunshine; storms can bring flash flooding, damaging winds, hail and even a tornado",
+          "temp_min": 15,
+          "temp_max": 23
+        },
+        {
+          "date": "2026-12-06",
+          "condition": "Considerable cloudiness in the morning with a shower followed by clouds giving way to some sun in the afternoon",
+          "temp_min": 6,
+          "temp_max": 22
+        },
+        {
+          "date": "2026-12-07",
+          "condition": "Cooler with times of clouds and sun",
+          "temp_min": 5,
+          "temp_max": 13
+        },
+        {
+          "date": "2026-12-08",
+          "condition": "Times of clouds and sun",
+          "temp_min": 6,
+          "temp_max": 13
+        },
+        {
+          "date": "2026-12-09",
+          "condition": "Mostly cloudy",
+          "temp_min": 6,
+          "temp_max": 12
+        },
+        {
+          "date": "2026-12-10",
+          "condition": "Rain ending in the morning; overcast",
+          "temp_min": 7,
+          "temp_max": 15
+        },
+        {
+          "date": "2026-12-11",
+          "condition": "Mostly sunny",
+          "temp_min": 7,
+          "temp_max": 17
+        },
+        {
+          "date": "2026-12-12",
+          "condition": "Considerable clouds; a passing shower in the morning followed by rain in the afternoon",
+          "temp_min": 6,
+          "temp_max": 17
+        },
+        {
+          "date": "2026-12-13",
+          "condition": "Rain at times",
+          "temp_min": 7,
+          "temp_max": 14
+        },
+        {
+          "date": "2026-12-14",
+          "condition": "Plenty of sun",
+          "temp_min": 7,
+          "temp_max": 16
+        },
+        {
+          "date": "2026-12-15",
+          "condition": "Plenty of sun",
+          "temp_min": 4,
+          "temp_max": 15
+        },
+        {
+          "date": "2026-12-16",
+          "condition": "Sun giving way to increasing clouds",
+          "temp_min": 2,
+          "temp_max": 18
         }
       ]
     },
@@ -5150,106 +6926,50 @@
       "country": "US",
       "source": "AccuWeather",
       "source_url": "https://www.accuweather.com/en/us/chicago/60608/current-weather/348308",
-      "scraped_at": "2026-12-02T18:32:30.339742+00:00",
+      "scraped_at": "2026-12-03T02:31:35.285045+00:00",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Partly sunny",
-        "temp_max": 12,
+        "date": "2026-12-03",
+        "condition": "Mostly cloudy",
+        "temp_max": null,
         "temp_min": 8,
-        "feels_like_high": 12,
-        "feels_like_low": 3,
-        "wind_gust_mph": 17,
-        "humidity_high_pct": 75,
+        "feels_like_high": null,
+        "feels_like_low": 4,
+        "wind_gust_mph": null,
+        "humidity_high_pct": 80,
         "humidity_low_pct": null,
-        "uv_level": "Low",
-        "visibility_high": "18km",
+        "uv_level": null,
+        "visibility_high": "16km",
         "visibility_low": null,
         "air_pollution": "Poor",
         "pollen": null,
         "sunrise": "6:59 AM",
         "sunset": "4:20 PM",
         "current": {
-          "temp_c": 10,
-          "condition": "Partly sunny",
-          "feels_like": 11,
-          "rain_chance": "0%",
-          "wind_gust_mph": 12,
+          "temp_c": 9,
+          "condition": "Mostly cloudy",
+          "feels_like": 9,
+          "rain_chance": null,
+          "wind_gust_mph": 10,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "1 PM",
-            "temp_c": 12,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 12
-          },
-          {
-            "time": "2 PM",
-            "temp_c": 12,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 10
-          },
-          {
-            "time": "3 PM",
-            "temp_c": 11,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 10
-          },
-          {
-            "time": "4 PM",
-            "temp_c": 10,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 10
-          },
-          {
-            "time": "5 PM",
-            "temp_c": 9,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 9
-          },
-          {
-            "time": "6 PM",
-            "temp_c": 9,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 9
-          },
-          {
-            "time": "7 PM",
-            "temp_c": 8,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 10
-          },
-          {
-            "time": "8 PM",
-            "temp_c": 8,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 10
-          },
-          {
             "time": "9 PM",
-            "temp_c": 8,
+            "temp_c": 10,
             "condition": "Mostly clear",
             "rain_chance": "0%",
             "wind_mph": 12
           },
           {
             "time": "10 PM",
-            "temp_c": 8,
+            "temp_c": 9,
             "condition": "Mostly clear",
             "rain_chance": "0%",
             "wind_mph": 12
           },
           {
             "time": "11 PM",
-            "temp_c": 8,
+            "temp_c": 9,
             "condition": "Mostly clear",
             "rain_chance": "0%",
             "wind_mph": 12
@@ -5266,7 +6986,7 @@
         },
         {
           "date": "2026-12-04",
-          "condition": "Breezy in the morning; cloudy with rain tapering off",
+          "condition": "Cloudy with rain tapering off",
           "temp_min": 9,
           "temp_max": 13
         },
@@ -5279,19 +6999,19 @@
         {
           "date": "2026-12-06",
           "condition": "Rain; breezy in the afternoon",
-          "temp_min": 2,
-          "temp_max": 10
+          "temp_min": 4,
+          "temp_max": 11
         },
         {
           "date": "2026-12-07",
           "condition": "A steady morning breeze; otherwise, sun and some clouds",
           "temp_min": 1,
-          "temp_max": 6
+          "temp_max": 7
         },
         {
           "date": "2026-12-08",
           "condition": "Partly sunny",
-          "temp_min": 2,
+          "temp_min": 1,
           "temp_max": 7
         },
         {
@@ -5303,8 +7023,8 @@
         {
           "date": "2026-12-10",
           "condition": "Mostly cloudy",
-          "temp_min": 1,
-          "temp_max": 8
+          "temp_min": 2,
+          "temp_max": 6
         },
         {
           "date": "2026-12-11",
@@ -5350,89 +7070,33 @@
       "country": "US",
       "source": "AccuWeather",
       "source_url": "https://www.accuweather.com/en/us/miami/33128/current-weather/347936",
-      "scraped_at": "2026-12-02T18:32:30.944586+00:00",
+      "scraped_at": "2026-12-03T02:31:35.348047+00:00",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Clouds and breaks of sun; humid with a passing shower",
-        "temp_max": 28,
+        "date": "2026-12-03",
+        "condition": "Partly cloudy",
+        "temp_max": null,
         "temp_min": 26,
-        "feels_like_high": 34,
-        "feels_like_low": 28,
-        "wind_gust_mph": 16,
-        "humidity_high_pct": 71,
+        "feels_like_high": null,
+        "feels_like_low": 27,
+        "wind_gust_mph": null,
+        "humidity_high_pct": 82,
         "humidity_low_pct": null,
-        "uv_level": "Moderate",
-        "visibility_high": "18km",
+        "uv_level": null,
+        "visibility_high": "16km",
         "visibility_low": null,
         "air_pollution": "Fair",
         "pollen": null,
         "sunrise": "6:51 AM",
         "sunset": "5:29 PM",
         "current": {
-          "temp_c": 28,
-          "condition": "Mostly cloudy",
-          "feels_like": 32,
-          "rain_chance": "70%",
-          "wind_gust_mph": 10,
+          "temp_c": 26,
+          "condition": "Partly cloudy",
+          "feels_like": 29,
+          "rain_chance": null,
+          "wind_gust_mph": 11,
           "pollen": null
         },
         "hourly": [
-          {
-            "time": "2 PM",
-            "temp_c": 28,
-            "condition": "Mostly cloudy",
-            "rain_chance": "47%",
-            "wind_mph": 8
-          },
-          {
-            "time": "3 PM",
-            "temp_c": 28,
-            "condition": "Intermittent clouds",
-            "rain_chance": "40%",
-            "wind_mph": 8
-          },
-          {
-            "time": "4 PM",
-            "temp_c": 27,
-            "condition": "Intermittent clouds",
-            "rain_chance": "33%",
-            "wind_mph": 8
-          },
-          {
-            "time": "5 PM",
-            "temp_c": 27,
-            "condition": "Intermittent clouds",
-            "rain_chance": "33%",
-            "wind_mph": 8
-          },
-          {
-            "time": "6 PM",
-            "temp_c": 26,
-            "condition": "Intermittent clouds",
-            "rain_chance": "39%",
-            "wind_mph": 7
-          },
-          {
-            "time": "7 PM",
-            "temp_c": 26,
-            "condition": "Partly cloudy w/ showers",
-            "rain_chance": "56%",
-            "wind_mph": 7
-          },
-          {
-            "time": "8 PM",
-            "temp_c": 26,
-            "condition": "Partly cloudy w/ showers",
-            "rain_chance": "52%",
-            "wind_mph": 6
-          },
-          {
-            "time": "9 PM",
-            "temp_c": 26,
-            "condition": "Partly cloudy",
-            "rain_chance": "49%",
-            "wind_mph": 6
-          },
           {
             "time": "10 PM",
             "temp_c": 26,
@@ -5491,7 +7155,7 @@
           "date": "2026-12-09",
           "condition": "After a cloudy start, sun returns",
           "temp_min": 23,
-          "temp_max": 28
+          "temp_max": 29
         },
         {
           "date": "2026-12-10",
@@ -5502,8 +7166,8 @@
         {
           "date": "2026-12-11",
           "condition": "Variable cloudiness with a couple of showers",
-          "temp_min": 22,
-          "temp_max": 26
+          "temp_min": 18,
+          "temp_max": 27
         },
         {
           "date": "2026-12-12",
@@ -5538,21 +7202,158 @@
       ]
     },
     {
+      "city": "New York",
+      "geohash": "new-york/10021/349727",
+      "country": "US",
+      "source": "AccuWeather",
+      "source_url": "https://www.accuweather.com/en/us/new-york/10021/current-weather/349727",
+      "scraped_at": "2026-12-03T02:31:35.497871+00:00",
+      "today": {
+        "date": "2026-12-03",
+        "condition": "Partly cloudy",
+        "temp_max": null,
+        "temp_min": 5,
+        "feels_like_high": null,
+        "feels_like_low": 6,
+        "wind_gust_mph": null,
+        "humidity_high_pct": 67,
+        "humidity_low_pct": null,
+        "uv_level": null,
+        "visibility_high": "16km",
+        "visibility_low": null,
+        "air_pollution": "Poor",
+        "pollen": null,
+        "sunrise": "7:02 AM",
+        "sunset": "4:29 PM",
+        "current": {
+          "temp_c": 8,
+          "condition": "Partly cloudy",
+          "feels_like": 8,
+          "rain_chance": null,
+          "wind_gust_mph": 2,
+          "pollen": null
+        },
+        "hourly": [
+          {
+            "time": "10 PM",
+            "temp_c": 7,
+            "condition": "Mostly clear",
+            "rain_chance": "0%",
+            "wind_mph": 1
+          },
+          {
+            "time": "11 PM",
+            "temp_c": 7,
+            "condition": "Mostly clear",
+            "rain_chance": "0%",
+            "wind_mph": 1
+          }
+        ],
+        "warnings": []
+      },
+      "forecast": [
+        {
+          "date": "2026-12-03",
+          "condition": "Partly sunny",
+          "temp_min": 8,
+          "temp_max": 13
+        },
+        {
+          "date": "2026-12-04",
+          "condition": "High thin cloudiness in the morning followed by considerable cloudiness in the afternoon",
+          "temp_min": 11,
+          "temp_max": 14
+        },
+        {
+          "date": "2026-12-05",
+          "condition": "Warm with some sun; breezy in the afternoon",
+          "temp_min": 8,
+          "temp_max": 18
+        },
+        {
+          "date": "2026-12-06",
+          "condition": "Cooler with intervals of clouds and sunshine",
+          "temp_min": 8,
+          "temp_max": 11
+        },
+        {
+          "date": "2026-12-07",
+          "condition": "Breezy and warmer with occasional rain",
+          "temp_min": 3,
+          "temp_max": 18
+        },
+        {
+          "date": "2026-12-08",
+          "condition": "Sunny and cooler",
+          "temp_min": 3,
+          "temp_max": 9
+        },
+        {
+          "date": "2026-12-09",
+          "condition": "Plenty of sunshine",
+          "temp_min": 4,
+          "temp_max": 9
+        },
+        {
+          "date": "2026-12-10",
+          "condition": "Mostly sunny",
+          "temp_min": 4,
+          "temp_max": 11
+        },
+        {
+          "date": "2026-12-11",
+          "condition": "Mostly cloudy; rain in the morning followed by a shower in spots in the afternoon",
+          "temp_min": 4,
+          "temp_max": 11
+        },
+        {
+          "date": "2026-12-12",
+          "condition": "Mostly sunny",
+          "temp_min": 4,
+          "temp_max": 9
+        },
+        {
+          "date": "2026-12-13",
+          "condition": "Mostly cloudy",
+          "temp_min": 6,
+          "temp_max": 9
+        },
+        {
+          "date": "2026-12-14",
+          "condition": "Rain",
+          "temp_min": 6,
+          "temp_max": 9
+        },
+        {
+          "date": "2026-12-15",
+          "condition": "Windy with periods of rain",
+          "temp_min": 4,
+          "temp_max": 9
+        },
+        {
+          "date": "2026-12-16",
+          "condition": "Intervals of clouds and sunshine",
+          "temp_min": 4,
+          "temp_max": 11
+        }
+      ]
+    },
+    {
       "city": "Los Angeles",
       "geohash": "los-angeles/90012/347625",
       "country": "US",
       "source": "AccuWeather",
       "source_url": "https://www.accuweather.com/en/us/los-angeles/90012/current-weather/347625",
-      "scraped_at": "2026-12-02T18:32:31.375702+00:00",
+      "scraped_at": "2026-12-03T02:31:37.665409+00:00",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Clouds giving way to sun; watch for lingering flooding",
+        "date": "2026-12-03",
+        "condition": "Clouds giving way to sun",
         "temp_max": 20,
-        "temp_min": 13,
+        "temp_min": 14,
         "feels_like_high": 21,
         "feels_like_low": 13,
-        "wind_gust_mph": 6,
-        "humidity_high_pct": 78,
+        "wind_gust_mph": 10,
+        "humidity_high_pct": 72,
         "humidity_low_pct": null,
         "uv_level": "Moderate",
         "visibility_high": "16km",
@@ -5563,69 +7364,13 @@
         "sunset": "4:44 PM",
         "current": {
           "temp_c": 17,
-          "condition": "Mostly sunny",
-          "feels_like": 20,
+          "condition": "Partly cloudy",
+          "feels_like": 17,
           "rain_chance": "25%",
-          "wind_gust_mph": 6,
+          "wind_gust_mph": 4,
           "pollen": null
         },
         "hourly": [
-          {
-            "time": "11 AM",
-            "temp_c": 17,
-            "condition": "Partly sunny",
-            "rain_chance": "20%",
-            "wind_mph": 4
-          },
-          {
-            "time": "12 PM",
-            "temp_c": 18,
-            "condition": "Partly sunny",
-            "rain_chance": "16%",
-            "wind_mph": 4
-          },
-          {
-            "time": "1 PM",
-            "temp_c": 19,
-            "condition": "Mostly sunny",
-            "rain_chance": "7%",
-            "wind_mph": 4
-          },
-          {
-            "time": "2 PM",
-            "temp_c": 20,
-            "condition": "Mostly sunny",
-            "rain_chance": "7%",
-            "wind_mph": 6
-          },
-          {
-            "time": "3 PM",
-            "temp_c": 20,
-            "condition": "Mostly sunny",
-            "rain_chance": "7%",
-            "wind_mph": 6
-          },
-          {
-            "time": "4 PM",
-            "temp_c": 19,
-            "condition": "Mostly sunny",
-            "rain_chance": "7%",
-            "wind_mph": 6
-          },
-          {
-            "time": "5 PM",
-            "temp_c": 18,
-            "condition": "Mostly clear",
-            "rain_chance": "7%",
-            "wind_mph": 6
-          },
-          {
-            "time": "6 PM",
-            "temp_c": 17,
-            "condition": "Mostly clear",
-            "rain_chance": "5%",
-            "wind_mph": 6
-          },
           {
             "time": "7 PM",
             "temp_c": 16,
@@ -5635,14 +7380,14 @@
           },
           {
             "time": "8 PM",
-            "temp_c": 16,
+            "temp_c": 15,
             "condition": "Mostly clear",
             "rain_chance": "0%",
             "wind_mph": 6
           },
           {
             "time": "9 PM",
-            "temp_c": 16,
+            "temp_c": 15,
             "condition": "Mostly clear",
             "rain_chance": "1%",
             "wind_mph": 6
@@ -5687,11 +7432,11 @@
           "date": "2026-12-06",
           "condition": "Sunshine and a few clouds",
           "temp_min": 9,
-          "temp_max": 21
+          "temp_max": 20
         },
         {
           "date": "2026-12-07",
-          "condition": "Intervals of bright sunshine",
+          "condition": "Mostly sunny",
           "temp_min": 9,
           "temp_max": 21
         },
@@ -5710,7 +7455,7 @@
         {
           "date": "2026-12-10",
           "condition": "Plenty of sunshine",
-          "temp_min": 12,
+          "temp_min": 9,
           "temp_max": 22
         },
         {
@@ -5748,399 +7493,6 @@
           "condition": "Sunny",
           "temp_min": 7,
           "temp_max": 17
-        }
-      ]
-    },
-    {
-      "city": "New York",
-      "geohash": "new-york/10021/349727",
-      "country": "US",
-      "source": "AccuWeather",
-      "source_url": "https://www.accuweather.com/en/us/new-york/10021/current-weather/349727",
-      "scraped_at": "2026-12-02T18:32:31.797559+00:00",
-      "today": {
-        "date": "2026-12-02",
-        "condition": "Plenty of sunshine; dry weather for the tree lighting",
-        "temp_max": 10,
-        "temp_min": 6,
-        "feels_like_high": 13,
-        "feels_like_low": 6,
-        "wind_gust_mph": 7,
-        "humidity_high_pct": 47,
-        "humidity_low_pct": null,
-        "uv_level": "Low",
-        "visibility_high": "16km",
-        "visibility_low": null,
-        "air_pollution": "Poor",
-        "pollen": null,
-        "sunrise": "7:02 AM",
-        "sunset": "4:29 PM",
-        "current": {
-          "temp_c": 9,
-          "condition": "Sunny",
-          "feels_like": 13,
-          "rain_chance": "0%",
-          "wind_gust_mph": 2,
-          "pollen": null
-        },
-        "hourly": [
-          {
-            "time": "2 PM",
-            "temp_c": 10,
-            "condition": "Sunny",
-            "rain_chance": "0%",
-            "wind_mph": 1
-          },
-          {
-            "time": "3 PM",
-            "temp_c": 9,
-            "condition": "Sunny",
-            "rain_chance": "0%",
-            "wind_mph": 2
-          },
-          {
-            "time": "4 PM",
-            "temp_c": 9,
-            "condition": "Sunny",
-            "rain_chance": "0%",
-            "wind_mph": 2
-          },
-          {
-            "time": "5 PM",
-            "temp_c": 8,
-            "condition": "Clear",
-            "rain_chance": "0%",
-            "wind_mph": 1
-          },
-          {
-            "time": "6 PM",
-            "temp_c": 8,
-            "condition": "Clear",
-            "rain_chance": "0%",
-            "wind_mph": 2
-          },
-          {
-            "time": "7 PM",
-            "temp_c": 7,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 2
-          },
-          {
-            "time": "8 PM",
-            "temp_c": 7,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 2
-          },
-          {
-            "time": "9 PM",
-            "temp_c": 7,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 2
-          },
-          {
-            "time": "10 PM",
-            "temp_c": 7,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 1
-          },
-          {
-            "time": "11 PM",
-            "temp_c": 7,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 1
-          }
-        ],
-        "warnings": []
-      },
-      "forecast": [
-        {
-          "date": "2026-12-03",
-          "condition": "Partly sunny",
-          "temp_min": 9,
-          "temp_max": 13
-        },
-        {
-          "date": "2026-12-04",
-          "condition": "High thin cloudiness in the morning followed by considerable cloudiness in the afternoon",
-          "temp_min": 11,
-          "temp_max": 14
-        },
-        {
-          "date": "2026-12-05",
-          "condition": "Mostly cloudy and warm; breezy in the afternoon",
-          "temp_min": 6,
-          "temp_max": 17
-        },
-        {
-          "date": "2026-12-06",
-          "condition": "Cooler with intervals of clouds and sunshine",
-          "temp_min": 7,
-          "temp_max": 10
-        },
-        {
-          "date": "2026-12-07",
-          "condition": "Occasional rain",
-          "temp_min": 5,
-          "temp_max": 15
-        },
-        {
-          "date": "2026-12-08",
-          "condition": "Sunny and cooler",
-          "temp_min": 3,
-          "temp_max": 9
-        },
-        {
-          "date": "2026-12-09",
-          "condition": "Plenty of sunshine",
-          "temp_min": 4,
-          "temp_max": 9
-        },
-        {
-          "date": "2026-12-10",
-          "condition": "Mostly sunny",
-          "temp_min": 3,
-          "temp_max": 8
-        },
-        {
-          "date": "2026-12-11",
-          "condition": "Mostly cloudy; rain in the morning followed by a shower in spots in the afternoon",
-          "temp_min": 4,
-          "temp_max": 8
-        },
-        {
-          "date": "2026-12-12",
-          "condition": "Mostly sunny",
-          "temp_min": 4,
-          "temp_max": 9
-        },
-        {
-          "date": "2026-12-13",
-          "condition": "Mostly cloudy",
-          "temp_min": 5,
-          "temp_max": 9
-        },
-        {
-          "date": "2026-12-14",
-          "condition": "Rain",
-          "temp_min": 6,
-          "temp_max": 10
-        },
-        {
-          "date": "2026-12-15",
-          "condition": "Windy with periods of rain",
-          "temp_min": 4,
-          "temp_max": 9
-        },
-        {
-          "date": "2026-12-16",
-          "condition": "Intervals of clouds and sunshine",
-          "temp_min": 5,
-          "temp_max": 10
-        }
-      ]
-    },
-    {
-      "city": "Dallas",
-      "geohash": "dallas/75202/351194",
-      "country": "US",
-      "source": "AccuWeather",
-      "source_url": "https://www.accuweather.com/en/us/dallas/75202/current-weather/351194",
-      "scraped_at": "2026-12-02T18:32:32.239430+00:00",
-      "today": {
-        "date": "2026-12-02",
-        "condition": "Increasing amounts of sun",
-        "temp_max": 22,
-        "temp_min": 16,
-        "feels_like_high": 21,
-        "feels_like_low": 15,
-        "wind_gust_mph": 24,
-        "humidity_high_pct": 65,
-        "humidity_low_pct": null,
-        "uv_level": "Low",
-        "visibility_high": "16km",
-        "visibility_low": null,
-        "air_pollution": "Fair",
-        "pollen": null,
-        "sunrise": "7:12 AM",
-        "sunset": "5:21 PM",
-        "current": {
-          "temp_c": 21,
-          "condition": "Mostly cloudy",
-          "feels_like": 20,
-          "rain_chance": "1%",
-          "wind_gust_mph": 20,
-          "pollen": null
-        },
-        "hourly": [
-          {
-            "time": "1 PM",
-            "temp_c": 20,
-            "condition": "Intermittent clouds",
-            "rain_chance": "0%",
-            "wind_mph": 10
-          },
-          {
-            "time": "2 PM",
-            "temp_c": 21,
-            "condition": "Partly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 10
-          },
-          {
-            "time": "3 PM",
-            "temp_c": 22,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 9
-          },
-          {
-            "time": "4 PM",
-            "temp_c": 22,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 9
-          },
-          {
-            "time": "5 PM",
-            "temp_c": 21,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 8
-          },
-          {
-            "time": "6 PM",
-            "temp_c": 19,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 7
-          },
-          {
-            "time": "7 PM",
-            "temp_c": 19,
-            "condition": "Mostly clear",
-            "rain_chance": "2%",
-            "wind_mph": 8
-          },
-          {
-            "time": "8 PM",
-            "temp_c": 18,
-            "condition": "Mostly clear",
-            "rain_chance": "2%",
-            "wind_mph": 9
-          },
-          {
-            "time": "9 PM",
-            "temp_c": 18,
-            "condition": "Partly cloudy",
-            "rain_chance": "3%",
-            "wind_mph": 9
-          },
-          {
-            "time": "10 PM",
-            "temp_c": 17,
-            "condition": "Intermittent clouds",
-            "rain_chance": "4%",
-            "wind_mph": 9
-          },
-          {
-            "time": "11 PM",
-            "temp_c": 17,
-            "condition": "Mostly cloudy",
-            "rain_chance": "4%",
-            "wind_mph": 9
-          }
-        ],
-        "warnings": []
-      },
-      "forecast": [
-        {
-          "date": "2026-12-03",
-          "condition": "Periods of rain and a thunderstorm into the early afternoon",
-          "temp_min": 11,
-          "temp_max": 23
-        },
-        {
-          "date": "2026-12-04",
-          "condition": "Mostly sunny",
-          "temp_min": 14,
-          "temp_max": 24
-        },
-        {
-          "date": "2026-12-05",
-          "condition": "Watch for strong thunderstorms; peeks of sunshine; storms can bring flash flooding, damaging winds, hail and even a tornado",
-          "temp_min": 15,
-          "temp_max": 22
-        },
-        {
-          "date": "2026-12-06",
-          "condition": "Periods of rain in the morning; otherwise, rather cloudy",
-          "temp_min": 6,
-          "temp_max": 21
-        },
-        {
-          "date": "2026-12-07",
-          "condition": "Cooler with times of clouds and sun",
-          "temp_min": 4,
-          "temp_max": 13
-        },
-        {
-          "date": "2026-12-08",
-          "condition": "Times of clouds and sun",
-          "temp_min": 4,
-          "temp_max": 13
-        },
-        {
-          "date": "2026-12-09",
-          "condition": "Mostly cloudy",
-          "temp_min": 6,
-          "temp_max": 12
-        },
-        {
-          "date": "2026-12-10",
-          "condition": "Rain ending in the morning; overcast",
-          "temp_min": 7,
-          "temp_max": 15
-        },
-        {
-          "date": "2026-12-11",
-          "condition": "Mostly sunny",
-          "temp_min": 7,
-          "temp_max": 17
-        },
-        {
-          "date": "2026-12-12",
-          "condition": "Considerable clouds; a passing shower in the morning followed by rain in the afternoon",
-          "temp_min": 6,
-          "temp_max": 17
-        },
-        {
-          "date": "2026-12-13",
-          "condition": "Rain at times",
-          "temp_min": 7,
-          "temp_max": 14
-        },
-        {
-          "date": "2026-12-14",
-          "condition": "Plenty of sun",
-          "temp_min": 7,
-          "temp_max": 16
-        },
-        {
-          "date": "2026-12-15",
-          "condition": "Plenty of sun",
-          "temp_min": 4,
-          "temp_max": 15
-        },
-        {
-          "date": "2026-12-16",
-          "condition": "Sun giving way to increasing clouds",
-          "temp_min": 2,
-          "temp_max": 18
         }
       ]
     },
@@ -6150,18 +7502,18 @@
       "country": "US",
       "source": "AccuWeather",
       "source_url": "https://www.accuweather.com/en/us/boston/02108/current-weather/348735",
-      "scraped_at": "2026-12-02T18:32:37.165128+00:00",
+      "scraped_at": "2026-12-03T02:31:40.950435+00:00",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Sunshine and a few clouds",
-        "temp_max": 7,
-        "temp_min": 2,
-        "feels_like_high": 9,
-        "feels_like_low": 0,
-        "wind_gust_mph": 12,
-        "humidity_high_pct": 35,
+        "date": "2026-12-03",
+        "condition": "Clear",
+        "temp_max": null,
+        "temp_min": -1,
+        "feels_like_high": null,
+        "feels_like_low": -1,
+        "wind_gust_mph": null,
+        "humidity_high_pct": 64,
         "humidity_low_pct": null,
-        "uv_level": "Low",
+        "uv_level": null,
         "visibility_high": "16km",
         "visibility_low": null,
         "air_pollution": "Poor",
@@ -6169,83 +7521,27 @@
         "sunrise": "6:55 AM",
         "sunset": "4:12 PM",
         "current": {
-          "temp_c": 7,
-          "condition": "Mostly sunny",
-          "feels_like": 8,
-          "rain_chance": "0%",
-          "wind_gust_mph": 6,
+          "temp_c": 4,
+          "condition": "Clear",
+          "feels_like": 1,
+          "rain_chance": null,
+          "wind_gust_mph": 8,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "2 PM",
-            "temp_c": 6,
-            "condition": "Sunny",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "3 PM",
+            "time": "10 PM",
             "temp_c": 7,
-            "condition": "Sunny",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "4 PM",
-            "temp_c": 6,
             "condition": "Mostly sunny",
             "rain_chance": "0%",
             "wind_mph": 6
           },
           {
-            "time": "5 PM",
-            "temp_c": 6,
-            "condition": "Clear",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "6 PM",
-            "temp_c": 5,
-            "condition": "Clear",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "7 PM",
-            "temp_c": 4,
-            "condition": "Clear",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "8 PM",
-            "temp_c": 4,
-            "condition": "Clear",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "9 PM",
-            "temp_c": 4,
-            "condition": "Clear",
-            "rain_chance": "0%",
-            "wind_mph": 7
-          },
-          {
-            "time": "10 PM",
-            "temp_c": 3,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 7
-          },
-          {
             "time": "11 PM",
-            "temp_c": 3,
-            "condition": "Mostly clear",
+            "temp_c": 6,
+            "condition": "Sunny",
             "rain_chance": "0%",
-            "wind_mph": 6
+            "wind_mph": 5
           }
         ],
         "warnings": []
@@ -6265,7 +7561,7 @@
         },
         {
           "date": "2026-12-05",
-          "condition": "Cloudy most of the time with a touch of rain in the morning, then turning breezy",
+          "condition": "Clouds giving way to some sun with a touch of rain in the morning, then turning breezy",
           "temp_min": 3,
           "temp_max": 15
         },
@@ -6278,12 +7574,12 @@
         {
           "date": "2026-12-07",
           "condition": "Periods of rain",
-          "temp_min": 3,
-          "temp_max": 11
+          "temp_min": 1,
+          "temp_max": 14
         },
         {
           "date": "2026-12-08",
-          "condition": "Mostly sunny",
+          "condition": "Mostly sunny and cooler",
           "temp_min": 0,
           "temp_max": 7
         },
@@ -6296,14 +7592,14 @@
         {
           "date": "2026-12-10",
           "condition": "Plenty of sunshine",
-          "temp_min": 1,
-          "temp_max": 7
+          "temp_min": 3,
+          "temp_max": 9
         },
         {
           "date": "2026-12-11",
           "condition": "Rain",
-          "temp_min": 1,
-          "temp_max": 7
+          "temp_min": 3,
+          "temp_max": 9
         },
         {
           "date": "2026-12-12",
@@ -6343,102 +7639,46 @@
       "country": "US",
       "source": "AccuWeather",
       "source_url": "https://www.accuweather.com/en/us/washington/20006/current-weather/327659",
-      "scraped_at": "2026-12-02T18:32:42.793329+00:00",
+      "scraped_at": "2026-12-03T02:31:42.156046+00:00",
       "today": {
-        "date": "2026-12-02",
-        "condition": "Brilliant sunshine",
-        "temp_max": 13,
+        "date": "2026-12-03",
+        "condition": "Partly cloudy",
+        "temp_max": null,
         "temp_min": 1,
-        "feels_like_high": 14,
+        "feels_like_high": null,
         "feels_like_low": 2,
-        "wind_gust_mph": 8,
-        "humidity_high_pct": 61,
+        "wind_gust_mph": null,
+        "humidity_high_pct": 79,
         "humidity_low_pct": null,
-        "uv_level": "Low",
-        "visibility_high": "14km",
+        "uv_level": null,
+        "visibility_high": "15km",
         "visibility_low": null,
-        "air_pollution": "Fair",
+        "air_pollution": "Poor",
         "pollen": null,
         "sunrise": "7:09 AM",
         "sunset": "4:46 PM",
         "current": {
-          "temp_c": 11,
-          "condition": "Sunny",
-          "feels_like": 14,
-          "rain_chance": "0%",
-          "wind_gust_mph": 6,
+          "temp_c": 7,
+          "condition": "Partly cloudy",
+          "feels_like": 9,
+          "rain_chance": null,
+          "wind_gust_mph": 2,
           "pollen": null
         },
         "hourly": [
           {
-            "time": "2 PM",
-            "temp_c": 12,
-            "condition": "Sunny",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "3 PM",
-            "temp_c": 13,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "4 PM",
-            "temp_c": 12,
-            "condition": "Mostly sunny",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "5 PM",
-            "temp_c": 10,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 6
-          },
-          {
-            "time": "6 PM",
-            "temp_c": 8,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 5
-          },
-          {
-            "time": "7 PM",
-            "temp_c": 7,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 5
-          },
-          {
-            "time": "8 PM",
+            "time": "10 PM",
             "temp_c": 6,
             "condition": "Mostly clear",
             "rain_chance": "0%",
-            "wind_mph": 5
-          },
-          {
-            "time": "9 PM",
-            "temp_c": 5,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 5
-          },
-          {
-            "time": "10 PM",
-            "temp_c": 4,
-            "condition": "Mostly clear",
-            "rain_chance": "0%",
-            "wind_mph": 5
+            "wind_mph": 4
           },
           {
             "time": "11 PM",
-            "temp_c": 4,
+            "temp_c": 5,
             "condition": "Mostly clear",
             "rain_chance": "0%",
-            "wind_mph": 5
+            "wind_mph": 4
           }
         ],
         "warnings": []
@@ -6458,7 +7698,7 @@
         },
         {
           "date": "2026-12-05",
-          "condition": "Mostly cloudy and warmer",
+          "condition": "Warmer with partial sunshine",
           "temp_min": 8,
           "temp_max": 21
         },
@@ -6466,37 +7706,37 @@
           "date": "2026-12-06",
           "condition": "Cooler with some sun, then turning cloudy",
           "temp_min": 10,
-          "temp_max": 14
+          "temp_max": 16
         },
         {
           "date": "2026-12-07",
-          "condition": "Sunny spells with showers around, warm; windy in the afternoon",
-          "temp_min": 4,
-          "temp_max": 19
+          "condition": "Sunny spells with showers around, warmer; windy in the afternoon",
+          "temp_min": 3,
+          "temp_max": 21
         },
         {
           "date": "2026-12-08",
           "condition": "Cooler with brilliant sunshine",
-          "temp_min": 1,
+          "temp_min": 0,
           "temp_max": 11
         },
         {
           "date": "2026-12-09",
           "condition": "Plenty of sunshine",
-          "temp_min": 3,
-          "temp_max": 11
+          "temp_min": 1,
+          "temp_max": 12
         },
         {
           "date": "2026-12-10",
           "condition": "Sunny to partly cloudy",
-          "temp_min": 4,
-          "temp_max": 10
+          "temp_min": 2,
+          "temp_max": 12
         },
         {
           "date": "2026-12-11",
           "condition": "Morning rain; otherwise, overcast",
-          "temp_min": 1,
-          "temp_max": 10
+          "temp_min": 2,
+          "temp_max": 13
         },
         {
           "date": "2026-12-12",
