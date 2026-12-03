@@ -4,79 +4,37 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcvwr3zrw",
-  "scraped_at": "2026-12-03T11:31:37.971329+00:00",
-  "source_updated": "Updated: 10am on 3 December 2026",
+  "scraped_at": "2026-12-03T18:31:16.143235+00:00",
+  "source_updated": "Updated: 5:02pm on 3 December 2026",
   "today": {
     "date": "2026-12-03",
-    "condition": "Mist",
-    "temp_max": 5,
+    "condition": "Fog",
+    "temp_max": 3,
     "temp_min": -1,
-    "feels_like_high": 4,
+    "feels_like_high": 0,
     "feels_like_low": -2,
-    "wind_gust_mph": 11,
+    "wind_gust_mph": 10,
     "humidity_high_pct": 93,
-    "humidity_low_pct": 86,
+    "humidity_low_pct": 88,
     "uv_level": "1\nLow",
-    "visibility_high": "4.5km",
+    "visibility_high": null,
     "visibility_low": null,
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:23",
     "sunset": "15:42",
     "current": {
-      "temp_c": 4,
-      "condition": "Mist",
-      "feels_like": 3,
-      "rain_chance": "<5%",
-      "wind_gust_mph": 8,
+      "temp_c": 1,
+      "condition": "Fog",
+      "feels_like": 0,
+      "rain_chance": null,
+      "wind_gust_mph": 10,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "11am",
-        "temp_c": 4,
-        "rain_chance": "<5%",
-        "wind_mph": 2
-      },
-      {
-        "time": "12pm",
-        "temp_c": 4,
-        "rain_chance": "<5%",
-        "wind_mph": 2
-      },
-      {
-        "time": "1pm",
-        "temp_c": 5,
-        "rain_chance": "<5%",
-        "wind_mph": 2
-      },
-      {
-        "time": "2pm",
-        "temp_c": 4,
-        "rain_chance": "<5%",
-        "wind_mph": 2
-      },
-      {
-        "time": "3pm",
-        "temp_c": 3,
-        "rain_chance": "<5%",
-        "wind_mph": 2
-      },
-      {
-        "time": "4pm",
-        "temp_c": 2,
-        "rain_chance": "<5%",
-        "wind_mph": 2
-      },
-      {
-        "time": "5pm",
-        "temp_c": 1,
-        "rain_chance": "<5%",
-        "wind_mph": 2
-      },
-      {
         "time": "6pm",
-        "temp_c": 1,
+        "temp_c": 2,
         "rain_chance": "<5%",
         "wind_mph": 3
       },
@@ -88,7 +46,7 @@
       },
       {
         "time": "8pm",
-        "temp_c": 0,
+        "temp_c": 1,
         "rain_chance": "<5%",
         "wind_mph": 3
       },
@@ -106,48 +64,59 @@
       },
       {
         "time": "11pm",
-        "temp_c": -1,
+        "temp_c": 0,
         "rain_chance": "<5%",
         "wind_mph": 3
       }
     ],
-    "warnings": []
+    "warnings": [
+      {
+        "severity": "yellow",
+        "severity_text": "Yellow warning",
+        "type": "Fog",
+        "valid_from": "2026-12-03T16:30Z",
+        "valid_to": "2026-12-04T06:00Z",
+        "period_text": "Until Friday 6am",
+        "impact": 2,
+        "likelihood": 3
+      }
+    ]
   },
   "forecast": [
     {
       "date": "2026-12-04",
       "temp_max": 7,
       "temp_min": 6,
-      "condition": "Mist"
+      "condition": "Overcast"
     },
     {
       "date": "2026-12-05",
       "temp_max": 11,
-      "temp_min": 3,
-      "condition": "Light rain"
+      "temp_min": 0,
+      "condition": "Overcast"
     },
     {
       "date": "2026-12-06",
-      "temp_max": 7,
-      "temp_min": 4,
-      "condition": "Sunny intervals"
+      "temp_max": 6,
+      "temp_min": 3,
+      "condition": "Sunny"
     },
     {
       "date": "2026-12-07",
-      "temp_max": 7,
-      "temp_min": 5,
-      "condition": "Cloudy"
+      "temp_max": 8,
+      "temp_min": 8,
+      "condition": "Overcast"
     },
     {
       "date": "2026-12-08",
       "temp_max": 10,
-      "temp_min": 7,
-      "condition": "Light rain"
+      "temp_min": 8,
+      "condition": "Cloudy"
     },
     {
       "date": "2026-12-09",
       "temp_max": 9,
-      "temp_min": 4,
+      "temp_min": 7,
       "condition": "Cloudy"
     },
     {
@@ -158,15 +127,15 @@
     },
     {
       "date": "2026-12-11",
-      "temp_max": 8,
-      "temp_min": 5,
+      "temp_max": 7,
+      "temp_min": 3,
       "condition": "Cloudy"
     },
     {
       "date": "2026-12-12",
-      "temp_max": 8,
+      "temp_max": 7,
       "temp_min": 4,
-      "condition": "Overcast"
+      "condition": "Cloudy"
     },
     {
       "date": "2026-12-03",
