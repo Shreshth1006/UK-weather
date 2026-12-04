@@ -4,7 +4,7 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/boston/02108/current-weather/348735",
-  "scraped_at": "2026-12-04T03:31:41.099309+00:00",
+  "scraped_at": "2026-12-04T04:31:46.681390+00:00",
   "today": {
     "date": "2026-12-04",
     "condition": "Clear",
@@ -13,7 +13,7 @@
     "feels_like_high": null,
     "feels_like_low": 4,
     "wind_gust_mph": null,
-    "humidity_high_pct": 68,
+    "humidity_high_pct": 65,
     "humidity_low_pct": null,
     "uv_level": null,
     "visibility_high": "16km",
@@ -23,20 +23,237 @@
     "sunrise": "6:56 AM",
     "sunset": "4:12 PM",
     "current": {
-      "temp_c": 10,
+      "temp_c": 11,
       "condition": "Clear",
-      "feels_like": 4,
+      "feels_like": 5,
       "rain_chance": null,
-      "wind_gust_mph": 21,
+      "wind_gust_mph": 25,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "11 PM",
-        "temp_c": 9,
-        "condition": "Intermittent clouds",
+        "time": "12 AM",
+        "temp_c": 12,
+        "condition": "Partly cloudy",
         "rain_chance": "0%",
         "wind_mph": 10
+      },
+      {
+        "time": "12 AM",
+        "temp_c": 8,
+        "condition": "Mostly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 9
+      },
+      {
+        "time": "1 AM",
+        "temp_c": 12,
+        "condition": "Partly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 9
+      },
+      {
+        "time": "1 AM",
+        "temp_c": 8,
+        "condition": "Mostly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 9
+      },
+      {
+        "time": "2 AM",
+        "temp_c": 11,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 9
+      },
+      {
+        "time": "2 AM",
+        "temp_c": 8,
+        "condition": "Mostly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "3 AM",
+        "temp_c": 8,
+        "condition": "Partly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 10
+      },
+      {
+        "time": "3 AM",
+        "temp_c": 7,
+        "condition": "Mostly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "4 AM",
+        "temp_c": 8,
+        "condition": "Mostly clear",
+        "rain_chance": "0%",
+        "wind_mph": 11
+      },
+      {
+        "time": "4 AM",
+        "temp_c": 7,
+        "condition": "Mostly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "5 AM",
+        "temp_c": 9,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 12
+      },
+      {
+        "time": "5 AM",
+        "temp_c": 6,
+        "condition": "Mostly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "6 AM",
+        "temp_c": 10,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 14
+      },
+      {
+        "time": "6 AM",
+        "temp_c": 6,
+        "condition": "Mostly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "7 AM",
+        "temp_c": 10,
+        "condition": "Mostly clear",
+        "rain_chance": "0%",
+        "wind_mph": 12
+      },
+      {
+        "time": "7 AM",
+        "temp_c": 6,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "8 AM",
+        "temp_c": 7,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "9 AM",
+        "temp_c": 8,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "10 AM",
+        "temp_c": 10,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 8
+      },
+      {
+        "time": "11 AM",
+        "temp_c": 11,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 8
+      },
+      {
+        "time": "12 PM",
+        "temp_c": 12,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "1 PM",
+        "temp_c": 11,
+        "condition": "Cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "2 PM",
+        "temp_c": 11,
+        "condition": "Cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "3 PM",
+        "temp_c": 10,
+        "condition": "Cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 8
+      },
+      {
+        "time": "4 PM",
+        "temp_c": 9,
+        "condition": "Cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 8
+      },
+      {
+        "time": "5 PM",
+        "temp_c": 8,
+        "condition": "Cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "6 PM",
+        "temp_c": 8,
+        "condition": "Cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "7 PM",
+        "temp_c": 8,
+        "condition": "Cloudy",
+        "rain_chance": "7%",
+        "wind_mph": 7
+      },
+      {
+        "time": "8 PM",
+        "temp_c": 7,
+        "condition": "Cloudy",
+        "rain_chance": "7%",
+        "wind_mph": 7
+      },
+      {
+        "time": "9 PM",
+        "temp_c": 8,
+        "condition": "Cloudy",
+        "rain_chance": "7%",
+        "wind_mph": 7
+      },
+      {
+        "time": "10 PM",
+        "temp_c": 8,
+        "condition": "Cloudy",
+        "rain_chance": "7%",
+        "wind_mph": 7
+      },
+      {
+        "time": "11 PM",
+        "temp_c": 8,
+        "condition": "Cloudy",
+        "rain_chance": "7%",
+        "wind_mph": 7
       }
     ],
     "warnings": []
@@ -62,7 +279,7 @@
     },
     {
       "date": "2026-12-07",
-      "condition": "Breezy and warmer with periods of rain into the early afternoon; rain can lead to poor visibility and slow travel during the morning commute",
+      "condition": "Warmer; morning rain, then clouds giving way to some sun in the afternoon; rain can lead to poor visibility and slow travel during the morning commute",
       "temp_min": 1,
       "temp_max": 17
     },
