@@ -4,49 +4,43 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcw2p7ygw",
-  "scraped_at": "2026-12-05T10:31:19.628455+00:00",
-  "source_updated": "Updated: 9:02am on 5 December 2026",
+  "scraped_at": "2026-12-05T11:30:54.725660+00:00",
+  "source_updated": "Updated: 10:02am on 5 December 2026",
   "today": {
     "date": "2026-12-05",
     "condition": "Overcast",
     "temp_max": 11,
     "temp_min": 8,
     "feels_like_high": 11,
-    "feels_like_low": 8,
+    "feels_like_low": 9,
     "wind_gust_mph": 17,
     "humidity_high_pct": 93,
     "humidity_low_pct": 85,
     "uv_level": "1\nLow",
-    "visibility_high": "8.0km",
+    "visibility_high": "8.6km",
     "visibility_low": null,
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:07",
     "sunset": "15:51",
     "current": {
-      "temp_c": 10,
+      "temp_c": 11,
       "condition": "Overcast",
-      "feels_like": 9,
-      "rain_chance": "10%",
-      "wind_gust_mph": 17,
+      "feels_like": 10,
+      "rain_chance": "<5%",
+      "wind_gust_mph": 15,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "10am",
-        "temp_c": 10,
-        "rain_chance": "<5%",
-        "wind_mph": 7
-      },
-      {
         "time": "11am",
         "temp_c": 10,
         "rain_chance": "10%",
-        "wind_mph": 7
+        "wind_mph": 6
       },
       {
         "time": "12pm",
-        "temp_c": 10,
+        "temp_c": 11,
         "rain_chance": "<5%",
         "wind_mph": 5
       },
@@ -59,13 +53,13 @@
       {
         "time": "2pm",
         "temp_c": 11,
-        "rain_chance": "10%",
+        "rain_chance": "20%",
         "wind_mph": 3
       },
       {
         "time": "3pm",
         "temp_c": 11,
-        "rain_chance": "20%",
+        "rain_chance": "30%",
         "wind_mph": 2
       },
       {
@@ -89,7 +83,7 @@
       {
         "time": "7pm",
         "temp_c": 10,
-        "rain_chance": "10%",
+        "rain_chance": "20%",
         "wind_mph": 1
       },
       {
@@ -114,7 +108,7 @@
         "time": "11pm",
         "temp_c": 10,
         "rain_chance": "60%",
-        "wind_mph": 3
+        "wind_mph": 2
       }
     ],
     "warnings": []
@@ -128,7 +122,7 @@
     },
     {
       "date": "2026-12-07",
-      "temp_max": 8,
+      "temp_max": 9,
       "temp_min": 7,
       "condition": "Mist"
     },
