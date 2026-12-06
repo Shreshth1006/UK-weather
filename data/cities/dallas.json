@@ -4,10 +4,10 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/dallas/75202/current-weather/351194",
-  "scraped_at": "2026-12-06T03:31:40.007644+00:00",
+  "scraped_at": "2026-12-06T04:31:29.554376+00:00",
   "today": {
     "date": "2026-12-06",
-    "condition": "Mostly cloudy",
+    "condition": "Mostly clear",
     "temp_max": null,
     "temp_min": 14,
     "feels_like_high": null,
@@ -23,26 +23,19 @@
     "sunrise": "7:15 AM",
     "sunset": "5:21 PM",
     "current": {
-      "temp_c": 23,
-      "condition": "Mostly cloudy",
+      "temp_c": 22,
+      "condition": "Mostly clear",
       "feels_like": 23,
       "rain_chance": null,
-      "wind_gust_mph": 11,
+      "wind_gust_mph": 14,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "10 PM",
-        "temp_c": 23,
-        "condition": "Cloudy",
-        "rain_chance": "49%",
-        "wind_mph": 8
-      },
-      {
         "time": "11 PM",
         "temp_c": 22,
-        "condition": "Cloudy",
-        "rain_chance": "49%",
+        "condition": "Thunderstorms",
+        "rain_chance": "61%",
         "wind_mph": 8
       }
     ],
