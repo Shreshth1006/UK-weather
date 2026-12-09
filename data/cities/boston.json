@@ -4,16 +4,16 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/boston/02108/current-weather/348735",
-  "scraped_at": "2026-12-09T02:31:46.888279+00:00",
+  "scraped_at": "2026-12-09T03:32:20.668130+00:00",
   "today": {
     "date": "2026-12-09",
     "condition": "Mostly cloudy",
     "temp_max": null,
-    "temp_min": 1,
+    "temp_min": -2,
     "feels_like_high": null,
-    "feels_like_low": -2,
+    "feels_like_low": -3,
     "wind_gust_mph": null,
-    "humidity_high_pct": 72,
+    "humidity_high_pct": 67,
     "humidity_low_pct": null,
     "uv_level": null,
     "visibility_high": "16km",
@@ -25,23 +25,16 @@
     "current": {
       "temp_c": 3,
       "condition": "Mostly cloudy",
-      "feels_like": 2,
+      "feels_like": 1,
       "rain_chance": null,
-      "wind_gust_mph": 6,
+      "wind_gust_mph": 7,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "10 PM",
-        "temp_c": 3,
-        "condition": "Partly cloudy",
-        "rain_chance": "0%",
-        "wind_mph": 7
-      },
-      {
         "time": "11 PM",
-        "temp_c": 3,
-        "condition": "Mostly clear",
+        "temp_c": 1,
+        "condition": "Partly cloudy",
         "rain_chance": "0%",
         "wind_mph": 7
       }
@@ -51,7 +44,7 @@
   "forecast": [
     {
       "date": "2026-12-09",
-      "condition": "Mostly sunny",
+      "condition": "Sunny much of the time",
       "temp_min": 0,
       "temp_max": 11
     },
