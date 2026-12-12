@@ -4,26 +4,26 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/washington/20006/current-weather/327659",
-  "scraped_at": "2026-12-12T02:31:30.104802+00:00",
+  "scraped_at": "2026-12-12T03:31:34.292106+00:00",
   "today": {
     "date": "2026-12-12",
     "condition": "Mostly clear",
     "temp_max": null,
     "temp_min": 1,
     "feels_like_high": null,
-    "feels_like_low": 1,
+    "feels_like_low": 0,
     "wind_gust_mph": null,
     "humidity_high_pct": 58,
     "humidity_low_pct": null,
     "uv_level": null,
-    "visibility_high": "14km",
+    "visibility_high": "15km",
     "visibility_low": null,
     "air_pollution": "Fair",
     "pollen": null,
     "sunrise": "7:16 AM",
     "sunset": "4:46 PM",
     "current": {
-      "temp_c": 7,
+      "temp_c": 6,
       "condition": "Mostly clear",
       "feels_like": 6,
       "rain_chance": null,
@@ -32,17 +32,10 @@
     },
     "hourly": [
       {
-        "time": "10 PM",
-        "temp_c": 6,
-        "condition": "Mostly clear",
-        "rain_chance": "0%",
-        "wind_mph": 9
-      },
-      {
         "time": "11 PM",
         "temp_c": 6,
-        "condition": "Mostly clear",
-        "rain_chance": "0%",
+        "condition": "Clear",
+        "rain_chance": "20%",
         "wind_mph": 9
       }
     ],
