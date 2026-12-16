@@ -4,65 +4,185 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/chicago/60608/current-weather/348308",
-  "scraped_at": "2026-12-16T04:31:23.885445+00:00",
+  "scraped_at": "2026-12-16T10:31:52.901483+00:00",
   "today": {
     "date": "2026-12-16",
-    "condition": "Mostly clear",
-    "temp_max": null,
-    "temp_min": -7,
-    "feels_like_high": null,
-    "feels_like_low": -9,
-    "wind_gust_mph": null,
-    "humidity_high_pct": 57,
+    "condition": "Sunshine mixing with some clouds",
+    "temp_max": 1,
+    "temp_min": -2,
+    "feels_like_high": -3,
+    "feels_like_low": -8,
+    "wind_gust_mph": 17,
+    "humidity_high_pct": 71,
     "humidity_low_pct": null,
-    "uv_level": null,
-    "visibility_high": "31km",
+    "uv_level": "Low",
+    "visibility_high": "19km",
     "visibility_low": null,
     "air_pollution": "Poor",
     "pollen": null,
-    "sunrise": "7:11 AM",
-    "sunset": "4:20 PM",
+    "sunrise": "7:12 AM",
+    "sunset": "4:21 PM",
     "current": {
-      "temp_c": -2,
-      "condition": "Mostly clear",
-      "feels_like": -3,
-      "rain_chance": null,
-      "wind_gust_mph": 7,
+      "temp_c": -6,
+      "condition": "Partly cloudy",
+      "feels_like": -5,
+      "rain_chance": "1%",
+      "wind_gust_mph": 6,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "11 PM",
-        "temp_c": -3,
+        "time": "5 AM",
+        "temp_c": -6,
+        "condition": "Mostly clear",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "6 AM",
+        "temp_c": -6,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 7
+      },
+      {
+        "time": "7 AM",
+        "temp_c": -6,
         "condition": "Clear",
         "rain_chance": "0%",
         "wind_mph": 8
+      },
+      {
+        "time": "8 AM",
+        "temp_c": -5,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 8
+      },
+      {
+        "time": "9 AM",
+        "temp_c": -4,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 8
+      },
+      {
+        "time": "10 AM",
+        "temp_c": -2,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 9
+      },
+      {
+        "time": "11 AM",
+        "temp_c": -1,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 11
+      },
+      {
+        "time": "12 PM",
+        "temp_c": 0,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 11
+      },
+      {
+        "time": "1 PM",
+        "temp_c": 1,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 12
+      },
+      {
+        "time": "2 PM",
+        "temp_c": 1,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 12
+      },
+      {
+        "time": "3 PM",
+        "temp_c": 1,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 12
+      },
+      {
+        "time": "4 PM",
+        "temp_c": 0,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 12
+      },
+      {
+        "time": "5 PM",
+        "temp_c": -1,
+        "condition": "Intermittent clouds",
+        "rain_chance": "0%",
+        "wind_mph": 11
+      },
+      {
+        "time": "6 PM",
+        "temp_c": -1,
+        "condition": "Intermittent clouds",
+        "rain_chance": "0%",
+        "wind_mph": 11
+      },
+      {
+        "time": "7 PM",
+        "temp_c": -1,
+        "condition": "Cloudy",
+        "rain_chance": "5%",
+        "wind_mph": 12
+      },
+      {
+        "time": "8 PM",
+        "temp_c": -2,
+        "condition": "Mostly cloudy",
+        "rain_chance": "5%",
+        "wind_mph": 12
+      },
+      {
+        "time": "9 PM",
+        "temp_c": -2,
+        "condition": "Mostly cloudy",
+        "rain_chance": "6%",
+        "wind_mph": 12
+      },
+      {
+        "time": "10 PM",
+        "temp_c": -2,
+        "condition": "Mostly cloudy",
+        "rain_chance": "7%",
+        "wind_mph": 12
+      },
+      {
+        "time": "11 PM",
+        "temp_c": -1,
+        "condition": "Mostly cloudy",
+        "rain_chance": "7%",
+        "wind_mph": 12
       }
     ],
     "warnings": []
   },
   "forecast": [
     {
-      "date": "2026-12-16",
-      "condition": "Sunshine mixing with some clouds",
-      "temp_min": -2,
-      "temp_max": 1
-    },
-    {
       "date": "2026-12-17",
-      "condition": "Intermittent snow and flurries in the morning with little or no accumulation; otherwise, cloudy; roads could be slippery for the morning commute",
+      "condition": "Cloudy with occasional snow and flurries, mainly early, a stray flurry late in the day",
       "temp_min": -2,
       "temp_max": 3
     },
     {
       "date": "2026-12-18",
-      "condition": "Intervals of clouds and sunshine",
+      "condition": "Shifting clouds and sun",
       "temp_min": -3,
-      "temp_max": 3
+      "temp_max": 1
     },
     {
       "date": "2026-12-19",
-      "condition": "Sun breaking through clouds at times",
+      "condition": "Sun breaking through clouds at times; a steady breeze in the afternoon",
       "temp_min": 1,
       "temp_max": 3
     },
@@ -86,45 +206,51 @@
     },
     {
       "date": "2026-12-23",
-      "condition": "Sun followed by increasing clouds",
-      "temp_min": -4,
-      "temp_max": 9
+      "condition": "Mostly cloudy with a chance of rain",
+      "temp_min": -1,
+      "temp_max": 11
     },
     {
       "date": "2026-12-24",
-      "condition": "Freezing rain possible; mostly cloudy and colder; rain and snow can make for slow holiday travel",
+      "condition": "Colder with times of sun and clouds; rain and snow can make for slow holiday travel",
       "temp_min": -8,
-      "temp_max": -1
+      "temp_max": 1
     },
     {
       "date": "2026-12-25",
-      "condition": "Cloudy",
-      "temp_min": -6,
+      "condition": "Mostly sunny",
+      "temp_min": -8,
       "temp_max": -3
     },
     {
       "date": "2026-12-26",
       "condition": "Plenty of sunshine",
       "temp_min": -5,
-      "temp_max": -1
+      "temp_max": -2
     },
     {
       "date": "2026-12-27",
-      "condition": "Plenty of sun",
-      "temp_min": -3,
+      "condition": "Mostly cloudy",
+      "temp_min": -2,
       "temp_max": 1
     },
     {
       "date": "2026-12-28",
-      "condition": "Intervals of clouds and sunshine",
-      "temp_min": -6,
-      "temp_max": 1
+      "condition": "Increasing amounts of sunshine",
+      "temp_min": -1,
+      "temp_max": 2
     },
     {
       "date": "2026-12-29",
       "condition": "Considerable cloudiness",
-      "temp_min": -2,
+      "temp_min": -6,
       "temp_max": 1
+    },
+    {
+      "date": "2026-12-30",
+      "condition": "Cloudy with a little snow",
+      "temp_min": -2,
+      "temp_max": 0
     }
   ]
 }
