@@ -4,16 +4,16 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/boston/02108/current-weather/348735",
-  "scraped_at": "2026-12-16T03:32:07.868141+00:00",
+  "scraped_at": "2026-12-16T04:31:28.996830+00:00",
   "today": {
     "date": "2026-12-16",
-    "condition": "Cloudy",
+    "condition": "Drizzle",
     "temp_max": null,
     "temp_min": 13,
     "feels_like_high": null,
-    "feels_like_low": 11,
+    "feels_like_low": 10,
     "wind_gust_mph": null,
-    "humidity_high_pct": 100,
+    "humidity_high_pct": 96,
     "humidity_low_pct": null,
     "uv_level": null,
     "visibility_high": "3km",
@@ -23,20 +23,181 @@
     "sunrise": "7:06 AM",
     "sunset": "4:12 PM",
     "current": {
-      "temp_c": 14,
-      "condition": "Cloudy",
+      "temp_c": 15,
+      "condition": "Drizzle",
       "feels_like": 12,
       "rain_chance": null,
-      "wind_gust_mph": 10,
+      "wind_gust_mph": 9,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "11 PM",
-        "temp_c": 15,
+        "time": "12 AM",
+        "temp_c": 14,
+        "condition": "Thunderstorms",
+        "rain_chance": "70%",
+        "wind_mph": 8
+      },
+      {
+        "time": "1 AM",
+        "temp_c": 14,
+        "condition": "Rain",
+        "rain_chance": "60%",
+        "wind_mph": 8
+      },
+      {
+        "time": "2 AM",
+        "temp_c": 14,
         "condition": "Cloudy",
         "rain_chance": "49%",
+        "wind_mph": 9
+      },
+      {
+        "time": "3 AM",
+        "temp_c": 14,
+        "condition": "Cloudy",
+        "rain_chance": "49%",
+        "wind_mph": 12
+      },
+      {
+        "time": "4 AM",
+        "temp_c": 14,
+        "condition": "Cloudy",
+        "rain_chance": "49%",
+        "wind_mph": 13
+      },
+      {
+        "time": "5 AM",
+        "temp_c": 14,
+        "condition": "Rain",
+        "rain_chance": "70%",
+        "wind_mph": 12
+      },
+      {
+        "time": "6 AM",
+        "temp_c": 14,
+        "condition": "Rain",
+        "rain_chance": "70%",
+        "wind_mph": 8
+      },
+      {
+        "time": "7 AM",
+        "temp_c": 14,
+        "condition": "Cloudy",
+        "rain_chance": "49%",
+        "wind_mph": 6
+      },
+      {
+        "time": "8 AM",
+        "temp_c": 14,
+        "condition": "Showers",
+        "rain_chance": "60%",
+        "wind_mph": 6
+      },
+      {
+        "time": "9 AM",
+        "temp_c": 13,
+        "condition": "Showers",
+        "rain_chance": "60%",
+        "wind_mph": 6
+      },
+      {
+        "time": "10 AM",
+        "temp_c": 13,
+        "condition": "Cloudy",
+        "rain_chance": "40%",
         "wind_mph": 7
+      },
+      {
+        "time": "11 AM",
+        "temp_c": 13,
+        "condition": "Cloudy",
+        "rain_chance": "34%",
+        "wind_mph": 9
+      },
+      {
+        "time": "12 PM",
+        "temp_c": 12,
+        "condition": "Cloudy",
+        "rain_chance": "39%",
+        "wind_mph": 13
+      },
+      {
+        "time": "1 PM",
+        "temp_c": 12,
+        "condition": "Cloudy",
+        "rain_chance": "49%",
+        "wind_mph": 17
+      },
+      {
+        "time": "2 PM",
+        "temp_c": 11,
+        "condition": "Showers",
+        "rain_chance": "60%",
+        "wind_mph": 18
+      },
+      {
+        "time": "3 PM",
+        "temp_c": 8,
+        "condition": "Showers",
+        "rain_chance": "60%",
+        "wind_mph": 20
+      },
+      {
+        "time": "4 PM",
+        "temp_c": 7,
+        "condition": "Cloudy",
+        "rain_chance": "40%",
+        "wind_mph": 20
+      },
+      {
+        "time": "5 PM",
+        "temp_c": 5,
+        "condition": "Cloudy",
+        "rain_chance": "34%",
+        "wind_mph": 20
+      },
+      {
+        "time": "6 PM",
+        "temp_c": 4,
+        "condition": "Cloudy",
+        "rain_chance": "29%",
+        "wind_mph": 20
+      },
+      {
+        "time": "7 PM",
+        "temp_c": 3,
+        "condition": "Partly cloudy",
+        "rain_chance": "19%",
+        "wind_mph": 18
+      },
+      {
+        "time": "8 PM",
+        "temp_c": 3,
+        "condition": "Partly cloudy",
+        "rain_chance": "19%",
+        "wind_mph": 18
+      },
+      {
+        "time": "9 PM",
+        "temp_c": 2,
+        "condition": "Partly cloudy",
+        "rain_chance": "19%",
+        "wind_mph": 17
+      },
+      {
+        "time": "10 PM",
+        "temp_c": 2,
+        "condition": "Partly cloudy",
+        "rain_chance": "19%",
+        "wind_mph": 16
+      },
+      {
+        "time": "11 PM",
+        "temp_c": 2,
+        "condition": "Partly cloudy",
+        "rain_chance": "19%",
+        "wind_mph": 16
       }
     ],
     "warnings": []
