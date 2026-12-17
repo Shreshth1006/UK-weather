@@ -4,101 +4,45 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/boston/02108/current-weather/348735",
-  "scraped_at": "2026-12-16T18:31:51.359272+00:00",
+  "scraped_at": "2026-12-17T02:31:36.731476+00:00",
   "today": {
-    "date": "2026-12-16",
-    "condition": "Rather cloudy with showers; breezy this afternoon",
-    "temp_max": 12,
-    "temp_min": -1,
-    "feels_like_high": 10,
+    "date": "2026-12-17",
+    "condition": "Light snow",
+    "temp_max": null,
+    "temp_min": 0,
+    "feels_like_high": null,
     "feels_like_low": -9,
-    "wind_gust_mph": 41,
-    "humidity_high_pct": 96,
+    "wind_gust_mph": null,
+    "humidity_high_pct": 60,
     "humidity_low_pct": null,
-    "uv_level": "Low",
-    "visibility_high": "2km",
+    "uv_level": null,
+    "visibility_high": "8km",
     "visibility_low": null,
-    "air_pollution": "Poor",
+    "air_pollution": "Fair",
     "pollen": null,
     "sunrise": "7:07 AM",
     "sunset": "4:13 PM",
     "current": {
-      "temp_c": 11,
-      "condition": "Rain",
-      "feels_like": 7,
-      "rain_chance": "100%",
-      "wind_gust_mph": 9,
+      "temp_c": 2,
+      "condition": "Light snow",
+      "feels_like": -3,
+      "rain_chance": null,
+      "wind_gust_mph": 25,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "2 PM",
-        "temp_c": 11,
-        "condition": "Showers",
-        "rain_chance": "85%",
-        "wind_mph": 16
-      },
-      {
-        "time": "3 PM",
-        "temp_c": 9,
-        "condition": "Showers",
-        "rain_chance": "76%",
-        "wind_mph": 18
-      },
-      {
-        "time": "4 PM",
-        "temp_c": 8,
-        "condition": "Cloudy",
-        "rain_chance": "40%",
-        "wind_mph": 21
-      },
-      {
-        "time": "5 PM",
-        "temp_c": 6,
-        "condition": "Cloudy",
-        "rain_chance": "34%",
-        "wind_mph": 22
-      },
-      {
-        "time": "6 PM",
-        "temp_c": 4,
-        "condition": "Cloudy",
-        "rain_chance": "25%",
-        "wind_mph": 23
-      },
-      {
-        "time": "7 PM",
-        "temp_c": 4,
-        "condition": "Partly cloudy",
-        "rain_chance": "7%",
-        "wind_mph": 24
-      },
-      {
-        "time": "8 PM",
-        "temp_c": 3,
-        "condition": "Partly cloudy",
-        "rain_chance": "7%",
-        "wind_mph": 25
-      },
-      {
-        "time": "9 PM",
-        "temp_c": 3,
-        "condition": "Partly cloudy",
-        "rain_chance": "7%",
-        "wind_mph": 28
-      },
-      {
         "time": "10 PM",
         "temp_c": 2,
-        "condition": "Partly cloudy",
-        "rain_chance": "7%",
+        "condition": "Intermittent clouds",
+        "rain_chance": "34%",
         "wind_mph": 27
       },
       {
         "time": "11 PM",
         "temp_c": 2,
         "condition": "Partly cloudy",
-        "rain_chance": "7%",
+        "rain_chance": "34%",
         "wind_mph": 27
       }
     ],
@@ -107,8 +51,8 @@
   "forecast": [
     {
       "date": "2026-12-17",
-      "condition": "Mostly sunny and cooler",
-      "temp_min": 1,
+      "condition": "Mostly sunny",
+      "temp_min": 0,
       "temp_max": 7
     },
     {
@@ -132,30 +76,30 @@
     {
       "date": "2026-12-21",
       "condition": "Sunshine and a few clouds",
-      "temp_min": 1,
+      "temp_min": -1,
       "temp_max": 8
     },
     {
       "date": "2026-12-22",
       "condition": "Partial sunshine; quiet weather for early holiday travelers",
-      "temp_min": 5,
+      "temp_min": 3,
       "temp_max": 7
     },
     {
       "date": "2026-12-23",
       "condition": "Considerable cloudiness with afternoon rain",
       "temp_min": 8,
-      "temp_max": 11
+      "temp_max": 13
     },
     {
       "date": "2026-12-24",
       "condition": "Considerable cloudiness; a shower possible in the morning, then rain possible in the afternoon",
-      "temp_min": 7,
+      "temp_min": 5,
       "temp_max": 14
     },
     {
       "date": "2026-12-25",
-      "condition": "A chance of morning rain; otherwise, clouds yielding to sun",
+      "condition": "A chance of morning rain; otherwise, cooler with clouds yielding to sun",
       "temp_min": -1,
       "temp_max": 8
     },
