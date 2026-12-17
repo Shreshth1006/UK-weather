@@ -4,18 +4,18 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/los-angeles/90012/current-weather/347625",
-  "scraped_at": "2026-12-17T04:31:33.161147+00:00",
+  "scraped_at": "2026-12-17T10:31:50.097553+00:00",
   "today": {
     "date": "2026-12-17",
-    "condition": "Clear",
-    "temp_max": null,
+    "condition": "Pleasant with plenty of sun",
+    "temp_max": 24,
     "temp_min": 11,
-    "feels_like_high": null,
-    "feels_like_low": 12,
-    "wind_gust_mph": null,
-    "humidity_high_pct": 68,
+    "feels_like_high": 26,
+    "feels_like_low": 11,
+    "wind_gust_mph": 6,
+    "humidity_high_pct": 35,
     "humidity_low_pct": null,
-    "uv_level": null,
+    "uv_level": "Moderate",
     "visibility_high": "16km",
     "visibility_low": null,
     "air_pollution": "Poor",
@@ -26,14 +26,140 @@
       "temp_c": 14,
       "condition": "Clear",
       "feels_like": 14,
-      "rain_chance": null,
-      "wind_gust_mph": 4,
+      "rain_chance": "0%",
+      "wind_gust_mph": 7,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "9 PM",
+        "time": "3 AM",
+        "temp_c": 13,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "4 AM",
+        "temp_c": 12,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "5 AM",
+        "temp_c": 12,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 6
+      },
+      {
+        "time": "6 AM",
+        "temp_c": 12,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "7 AM",
+        "temp_c": 12,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "8 AM",
+        "temp_c": 14,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "9 AM",
         "temp_c": 16,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 4
+      },
+      {
+        "time": "10 AM",
+        "temp_c": 19,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 4
+      },
+      {
+        "time": "11 AM",
+        "temp_c": 21,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "12 PM",
+        "temp_c": 23,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "1 PM",
+        "temp_c": 24,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "2 PM",
+        "temp_c": 24,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "3 PM",
+        "temp_c": 24,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "4 PM",
+        "temp_c": 22,
+        "condition": "Sunny",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "5 PM",
+        "temp_c": 20,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "6 PM",
+        "temp_c": 18,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "7 PM",
+        "temp_c": 17,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "8 PM",
+        "temp_c": 16,
+        "condition": "Clear",
+        "rain_chance": "0%",
+        "wind_mph": 5
+      },
+      {
+        "time": "9 PM",
+        "temp_c": 15,
         "condition": "Clear",
         "rain_chance": "0%",
         "wind_mph": 6
@@ -57,20 +183,14 @@
   },
   "forecast": [
     {
-      "date": "2026-12-17",
-      "condition": "Pleasant with plenty of sun",
-      "temp_min": 11,
-      "temp_max": 24
-    },
-    {
       "date": "2026-12-18",
-      "condition": "Pleasantly warm with plenty of sun",
+      "condition": "Very warm with plenty of sun",
       "temp_min": 12,
       "temp_max": 26
     },
     {
       "date": "2026-12-19",
-      "condition": "Pleasantly warm with plenty of sun",
+      "condition": "Very warm with plenty of sun",
       "temp_min": 11,
       "temp_max": 26
     },
@@ -83,12 +203,12 @@
     {
       "date": "2026-12-21",
       "condition": "Times of clouds and sun with a couple of showers possible",
-      "temp_min": 9,
-      "temp_max": 20
+      "temp_min": 8,
+      "temp_max": 18
     },
     {
       "date": "2026-12-22",
-      "condition": "Sunny and cool",
+      "condition": "Cool with plenty of sunshine",
       "temp_min": 6,
       "temp_max": 16
     },
@@ -100,7 +220,7 @@
     },
     {
       "date": "2026-12-24",
-      "condition": "Times of sun and clouds; dry for holiday travel",
+      "condition": "Sunny; dry for holiday travel",
       "temp_min": 8,
       "temp_max": 18
     },
@@ -118,26 +238,32 @@
     },
     {
       "date": "2026-12-27",
-      "condition": "Plenty of sun",
+      "condition": "Partly sunny",
       "temp_min": 12,
       "temp_max": 22
     },
     {
       "date": "2026-12-28",
-      "condition": "Plenty of sun",
+      "condition": "Sunny",
       "temp_min": 11,
       "temp_max": 23
     },
     {
       "date": "2026-12-29",
-      "condition": "Sunshine and some clouds",
-      "temp_min": 7,
-      "temp_max": 19
+      "condition": "Sunny much of the time",
+      "temp_min": 12,
+      "temp_max": 21
     },
     {
       "date": "2026-12-30",
       "condition": "Cloudy; a passing morning shower followed by rain in the afternoon",
-      "temp_min": 11,
+      "temp_min": 9,
+      "temp_max": 19
+    },
+    {
+      "date": "2026-12-31",
+      "condition": "Sun followed by increasing clouds",
+      "temp_min": 7,
       "temp_max": 17
     }
   ]
