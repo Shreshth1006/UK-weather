@@ -4,102 +4,46 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/washington/20006/current-weather/327659",
-  "scraped_at": "2026-12-18T18:31:58.594044+00:00",
+  "scraped_at": "2026-12-19T02:31:37.381331+00:00",
   "today": {
-    "date": "2026-12-18",
-    "condition": "Sunshine mixing with some clouds",
-    "temp_max": 11,
-    "temp_min": 1,
-    "feels_like_high": 13,
+    "date": "2026-12-19",
+    "condition": "Cloudy",
+    "temp_max": null,
+    "temp_min": 0,
+    "feels_like_high": null,
     "feels_like_low": -1,
-    "wind_gust_mph": 20,
-    "humidity_high_pct": 51,
+    "wind_gust_mph": null,
+    "humidity_high_pct": 61,
     "humidity_low_pct": null,
-    "uv_level": "Low",
+    "uv_level": null,
     "visibility_high": "13km",
     "visibility_low": null,
-    "air_pollution": "Fair",
+    "air_pollution": "Poor",
     "pollen": null,
     "sunrise": "7:21 AM",
     "sunset": "4:48 PM",
     "current": {
-      "temp_c": 10,
-      "condition": "Mostly cloudy",
-      "feels_like": 12,
-      "rain_chance": "0%",
+      "temp_c": 6,
+      "condition": "Cloudy",
+      "feels_like": 6,
+      "rain_chance": null,
       "wind_gust_mph": 10,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "2 PM",
-        "temp_c": 9,
-        "condition": "Partly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 9
-      },
-      {
-        "time": "3 PM",
-        "temp_c": 9,
-        "condition": "Intermittent clouds",
-        "rain_chance": "0%",
-        "wind_mph": 9
-      },
-      {
-        "time": "4 PM",
-        "temp_c": 8,
-        "condition": "Intermittent clouds",
-        "rain_chance": "0%",
-        "wind_mph": 9
-      },
-      {
-        "time": "5 PM",
-        "temp_c": 8,
-        "condition": "Partly cloudy",
-        "rain_chance": "0%",
-        "wind_mph": 8
-      },
-      {
-        "time": "6 PM",
-        "temp_c": 7,
-        "condition": "Partly cloudy",
-        "rain_chance": "0%",
-        "wind_mph": 8
-      },
-      {
-        "time": "7 PM",
-        "temp_c": 7,
-        "condition": "Mostly clear",
-        "rain_chance": "0%",
-        "wind_mph": 8
-      },
-      {
-        "time": "8 PM",
-        "temp_c": 6,
-        "condition": "Partly cloudy",
-        "rain_chance": "0%",
-        "wind_mph": 7
-      },
-      {
-        "time": "9 PM",
-        "temp_c": 5,
-        "condition": "Partly cloudy",
-        "rain_chance": "0%",
-        "wind_mph": 7
-      },
-      {
         "time": "10 PM",
-        "temp_c": 4,
-        "condition": "Partly cloudy",
+        "temp_c": 9,
+        "condition": "Cloudy",
         "rain_chance": "0%",
-        "wind_mph": 7
+        "wind_mph": 9
       },
       {
         "time": "11 PM",
-        "temp_c": 4,
-        "condition": "Partly cloudy",
+        "temp_c": 8,
+        "condition": "Cloudy",
         "rain_chance": "0%",
-        "wind_mph": 7
+        "wind_mph": 10
       }
     ],
     "warnings": []
@@ -107,9 +51,9 @@
   "forecast": [
     {
       "date": "2026-12-19",
-      "condition": "Variable cloudiness",
+      "condition": "Cooler with variable cloudiness",
       "temp_min": -2,
-      "temp_max": 6
+      "temp_max": 7
     },
     {
       "date": "2026-12-20",
@@ -131,21 +75,21 @@
     },
     {
       "date": "2026-12-23",
-      "condition": "Cloudy and warm; a couple of afternoon showers",
+      "condition": "Cloudy and warm; a couple of afternoon showers; increasing rain and wind can lead to travel delays at night through Thursday",
       "temp_min": 13,
       "temp_max": 17
     },
     {
       "date": "2026-12-24",
-      "condition": "Warm with periods of rain, some heavy",
-      "temp_min": 3,
-      "temp_max": 18
+      "condition": "Breezy and warm with the temperature approaching the record high of 71 set in 2015 with periods of rain, some heavy; watch for flooding",
+      "temp_min": 6,
+      "temp_max": 19
     },
     {
       "date": "2026-12-25",
       "condition": "Partly sunny and cooler",
-      "temp_min": 1,
-      "temp_max": 12
+      "temp_min": 0,
+      "temp_max": 11
     },
     {
       "date": "2026-12-26",
@@ -157,7 +101,7 @@
       "date": "2026-12-27",
       "condition": "Considerable cloudiness",
       "temp_min": 1,
-      "temp_max": 8
+      "temp_max": 10
     },
     {
       "date": "2026-12-28",
