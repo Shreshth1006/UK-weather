@@ -4,7 +4,7 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcqy3k6sz",
-  "scraped_at": "2026-12-23T02:31:56.208291+00:00",
+  "scraped_at": "2026-12-23T03:31:24.044107+00:00",
   "source_updated": "Updated: 2am on 23 December 2026",
   "today": {
     "date": "2026-12-23",
@@ -12,7 +12,7 @@
     "temp_max": 11,
     "temp_min": 8,
     "feels_like_high": 7,
-    "feels_like_low": -1,
+    "feels_like_low": 0,
     "wind_gust_mph": 36,
     "humidity_high_pct": 95,
     "humidity_low_pct": 84,
@@ -24,24 +24,18 @@
     "sunrise": "08:20",
     "sunset": "15:52",
     "current": {
-      "temp_c": 5,
+      "temp_c": 6,
       "condition": "Mist",
-      "feels_like": 0,
+      "feels_like": 1,
       "rain_chance": "10%",
-      "wind_gust_mph": 28,
+      "wind_gust_mph": 26,
       "pollen": null
     },
     "hourly": [
       {
         "time": "6am",
-        "temp_c": 4,
-        "rain_chance": "60%",
-        "wind_mph": 18
-      },
-      {
-        "time": "2am",
         "temp_c": 5,
-        "rain_chance": "10%",
+        "rain_chance": "<5%",
         "wind_mph": 18
       },
       {
@@ -53,7 +47,7 @@
       {
         "time": "4am",
         "temp_c": 6,
-        "rain_chance": "10%",
+        "rain_chance": "<5%",
         "wind_mph": 17
       },
       {
@@ -161,7 +155,7 @@
       {
         "time": "11pm",
         "temp_c": 10,
-        "rain_chance": "10%",
+        "rain_chance": "<5%",
         "wind_mph": 19
       }
     ],
