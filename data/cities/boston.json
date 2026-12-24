@@ -4,18 +4,18 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/boston/02108/current-weather/348735",
-  "scraped_at": "2026-12-24T04:31:50.113809+00:00",
+  "scraped_at": "2026-12-24T10:31:53.407025+00:00",
   "today": {
     "date": "2026-12-24",
-    "condition": "Cloudy",
-    "temp_max": null,
-    "temp_min": 8,
-    "feels_like_high": null,
-    "feels_like_low": 3,
-    "wind_gust_mph": null,
-    "humidity_high_pct": 86,
+    "condition": "Windy and near-record temperatures with rain becoming heavier; ponding on streets and flooding, combined with increasing winds, can lead to travel disruptions",
+    "temp_max": 18,
+    "temp_min": 9,
+    "feels_like_high": 11,
+    "feels_like_low": 6,
+    "wind_gust_mph": 52,
+    "humidity_high_pct": 89,
     "humidity_low_pct": null,
-    "uv_level": null,
+    "uv_level": "Low",
     "visibility_high": "16km",
     "visibility_low": null,
     "air_pollution": "Fair",
@@ -23,101 +23,59 @@
     "sunrise": "7:11 AM",
     "sunset": "4:16 PM",
     "current": {
-      "temp_c": 11,
+      "temp_c": 12,
       "condition": "Cloudy",
       "feels_like": 7,
-      "rain_chance": null,
-      "wind_gust_mph": 10,
+      "rain_chance": "98%",
+      "wind_gust_mph": 14,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "12 AM",
-        "temp_c": 10,
-        "condition": "Cloudy",
-        "rain_chance": "47%",
-        "wind_mph": 12
-      },
-      {
-        "time": "1 AM",
-        "temp_c": 11,
-        "condition": "Cloudy",
-        "rain_chance": "34%",
-        "wind_mph": 21
-      },
-      {
-        "time": "2 AM",
-        "temp_c": 11,
-        "condition": "Cloudy",
-        "rain_chance": "34%",
-        "wind_mph": 24
-      },
-      {
-        "time": "3 AM",
-        "temp_c": 11,
-        "condition": "Cloudy",
-        "rain_chance": "40%",
-        "wind_mph": 25
-      },
-      {
-        "time": "4 AM",
-        "temp_c": 11,
-        "condition": "Showers",
-        "rain_chance": "64%",
-        "wind_mph": 27
-      },
-      {
-        "time": "5 AM",
-        "temp_c": 11,
-        "condition": "Cloudy",
-        "rain_chance": "49%",
-        "wind_mph": 27
-      },
-      {
         "time": "6 AM",
-        "temp_c": 12,
+        "temp_c": 13,
         "condition": "Showers",
-        "rain_chance": "64%",
+        "rain_chance": "62%",
         "wind_mph": 25
       },
       {
         "time": "7 AM",
-        "temp_c": 12,
-        "condition": "Cloudy",
-        "rain_chance": "49%",
-        "wind_mph": 24
-      },
-      {
-        "time": "8 AM",
         "temp_c": 13,
         "condition": "Cloudy",
         "rain_chance": "49%",
         "wind_mph": 24
       },
       {
-        "time": "9 AM",
+        "time": "8 AM",
         "temp_c": 14,
+        "condition": "Cloudy",
+        "rain_chance": "49%",
+        "wind_mph": 24
+      },
+      {
+        "time": "9 AM",
+        "temp_c": 15,
         "condition": "Rain",
         "rain_chance": "56%",
         "wind_mph": 24
       },
       {
         "time": "10 AM",
-        "temp_c": 14,
+        "temp_c": 15,
         "condition": "Rain",
         "rain_chance": "70%",
         "wind_mph": 25
       },
       {
         "time": "11 AM",
-        "temp_c": 15,
+        "temp_c": 16,
         "condition": "Rain",
         "rain_chance": "70%",
         "wind_mph": 27
       },
       {
         "time": "12 PM",
-        "temp_c": 15,
+        "temp_c": 16,
         "condition": "Rain",
         "rain_chance": "70%",
         "wind_mph": 27
@@ -126,42 +84,42 @@
         "time": "1 PM",
         "temp_c": 16,
         "condition": "Rain",
-        "rain_chance": "88%",
+        "rain_chance": "87%",
         "wind_mph": 27
       },
       {
         "time": "2 PM",
         "temp_c": 16,
         "condition": "Rain",
-        "rain_chance": "88%",
+        "rain_chance": "87%",
         "wind_mph": 27
       },
       {
         "time": "3 PM",
         "temp_c": 16,
         "condition": "Rain",
-        "rain_chance": "88%",
+        "rain_chance": "87%",
         "wind_mph": 27
       },
       {
         "time": "4 PM",
-        "temp_c": 16,
+        "temp_c": 17,
         "condition": "Rain",
-        "rain_chance": "83%",
+        "rain_chance": "87%",
         "wind_mph": 25
       },
       {
         "time": "5 PM",
-        "temp_c": 16,
+        "temp_c": 17,
         "condition": "Rain",
-        "rain_chance": "83%",
+        "rain_chance": "87%",
         "wind_mph": 28
       },
       {
         "time": "6 PM",
-        "temp_c": 16,
+        "temp_c": 17,
         "condition": "Rain",
-        "rain_chance": "83%",
+        "rain_chance": "87%",
         "wind_mph": 27
       },
       {
@@ -180,7 +138,7 @@
       },
       {
         "time": "9 PM",
-        "temp_c": 17,
+        "temp_c": 18,
         "condition": "Rain",
         "rain_chance": "89%",
         "wind_mph": 25
@@ -204,14 +162,8 @@
   },
   "forecast": [
     {
-      "date": "2026-12-24",
-      "condition": "Windy with occasional rain followed by a steadier, heavier rain; localized flooding, combined with increasing winds, can lead to travel disruptions",
-      "temp_min": 9,
-      "temp_max": 17
-    },
-    {
       "date": "2026-12-25",
-      "condition": "Rain ending in the morning; windy with clouds giving way to some sun",
+      "condition": "Rain ending in the morning; clouds giving way to some sun with winds gusting past 40 mph",
       "temp_min": -1,
       "temp_max": 13
     },
@@ -223,13 +175,13 @@
     },
     {
       "date": "2026-12-27",
-      "condition": "Sun and areas of high clouds in the morning; mostly cloudy in the afternoon",
+      "condition": "Sun and areas of high clouds in the morning; clouds and occasional sunshine in the afternoon",
       "temp_min": 5,
       "temp_max": 9
     },
     {
       "date": "2026-12-28",
-      "condition": "Periods of rain; breezy in the afternoon; a nor'easter may bring another round of heavy rain, wind and coastal flooding",
+      "condition": "Breezy with rain; a nor'easter may bring another round of heavy rain, wind and coastal flooding",
       "temp_min": 1,
       "temp_max": 8
     },
@@ -241,50 +193,56 @@
     },
     {
       "date": "2026-12-30",
-      "condition": "Remaining cloudy; snow in the morning followed by a shower in spots in the afternoon",
+      "condition": "Cloudy",
       "temp_min": -3,
       "temp_max": 3
     },
     {
       "date": "2026-12-31",
-      "condition": "Mostly sunny",
+      "condition": "Sunshine and a few clouds",
       "temp_min": -3,
-      "temp_max": 4
+      "temp_max": 2
     },
     {
       "date": "2027-01-01",
-      "condition": "Cloudy; a morning flurry followed by a mix of snow and rain in the afternoon",
-      "temp_min": -1,
+      "condition": "Partly sunny",
+      "temp_min": -2,
       "temp_max": 3
     },
     {
       "date": "2027-01-02",
-      "condition": "Cloudy; rain and sleet in the morning followed by a little rain in the afternoon",
+      "condition": "A flurry in the morning; otherwise, mostly cloudy",
+      "temp_min": -2,
+      "temp_max": 5
+    },
+    {
+      "date": "2027-01-03",
+      "condition": "Plenty of sunshine",
       "temp_min": -1,
       "temp_max": 4
     },
     {
-      "date": "2027-01-03",
-      "condition": "After a cloudy start, sunshine returns",
-      "temp_min": 1,
-      "temp_max": 4
-    },
-    {
       "date": "2027-01-04",
-      "condition": "Partly sunny",
+      "condition": "Intervals of bright sunshine",
       "temp_min": 0,
       "temp_max": 5
     },
     {
       "date": "2027-01-05",
-      "condition": "Shifting clouds and sun with a couple of showers",
-      "temp_min": -4,
+      "condition": "Mainly cloudy",
+      "temp_min": 2,
       "temp_max": 7
     },
     {
       "date": "2027-01-06",
       "condition": "Considerable cloudiness",
-      "temp_min": 0,
+      "temp_min": -4,
+      "temp_max": 7
+    },
+    {
+      "date": "2027-01-07",
+      "condition": "Partly sunny",
+      "temp_min": -1,
       "temp_max": 7
     }
   ]
