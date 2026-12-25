@@ -4,101 +4,45 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/new-york/10021/current-weather/349727",
-  "scraped_at": "2026-12-24T18:31:47.520765+00:00",
+  "scraped_at": "2026-12-25T02:31:45.838051+00:00",
   "today": {
-    "date": "2026-12-24",
-    "condition": "Windy and warm with rain, heavy at times; flash flooding and strong winds can lead to continued major travel disruptions",
-    "temp_max": 17,
-    "temp_min": 4,
-    "feels_like_high": 13,
-    "feels_like_low": -4,
-    "wind_gust_mph": 35,
+    "date": "2026-12-25",
+    "condition": "Light rain",
+    "temp_max": null,
+    "temp_min": 3,
+    "feels_like_high": null,
+    "feels_like_low": -3,
+    "wind_gust_mph": null,
     "humidity_high_pct": 96,
     "humidity_low_pct": null,
-    "uv_level": "Low",
+    "uv_level": null,
     "visibility_high": "3km",
     "visibility_low": null,
-    "air_pollution": "Fair",
+    "air_pollution": "Poor",
     "pollen": null,
     "sunrise": "7:18 AM",
     "sunset": "4:33 PM",
     "current": {
-      "temp_c": 17,
+      "temp_c": 16,
       "condition": "Light rain",
-      "feels_like": 11,
-      "rain_chance": "100%",
-      "wind_gust_mph": 18,
+      "feels_like": 12,
+      "rain_chance": null,
+      "wind_gust_mph": 14,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "2 PM",
-        "temp_c": 17,
-        "condition": "Rain",
-        "rain_chance": "82%",
-        "wind_mph": 21
-      },
-      {
-        "time": "3 PM",
-        "temp_c": 17,
-        "condition": "Rain",
-        "rain_chance": "81%",
-        "wind_mph": 20
-      },
-      {
-        "time": "4 PM",
-        "temp_c": 16,
-        "condition": "Rain",
-        "rain_chance": "88%",
-        "wind_mph": 22
-      },
-      {
-        "time": "5 PM",
-        "temp_c": 16,
-        "condition": "Rain",
-        "rain_chance": "88%",
-        "wind_mph": 21
-      },
-      {
-        "time": "6 PM",
-        "temp_c": 16,
-        "condition": "Rain",
-        "rain_chance": "88%",
-        "wind_mph": 21
-      },
-      {
-        "time": "7 PM",
-        "temp_c": 16,
-        "condition": "Rain",
-        "rain_chance": "84%",
-        "wind_mph": 20
-      },
-      {
-        "time": "8 PM",
-        "temp_c": 16,
-        "condition": "Rain",
-        "rain_chance": "84%",
-        "wind_mph": 20
-      },
-      {
-        "time": "9 PM",
-        "temp_c": 15,
-        "condition": "Rain",
-        "rain_chance": "84%",
-        "wind_mph": 18
-      },
-      {
         "time": "10 PM",
-        "temp_c": 14,
+        "temp_c": 16,
         "condition": "Rain",
-        "rain_chance": "79%",
+        "rain_chance": "83%",
         "wind_mph": 21
       },
       {
         "time": "11 PM",
-        "temp_c": 13,
+        "temp_c": 14,
         "condition": "Rain",
-        "rain_chance": "79%",
+        "rain_chance": "83%",
         "wind_mph": 18
       }
     ],
@@ -107,26 +51,26 @@
   "forecast": [
     {
       "date": "2026-12-25",
-      "condition": "A little rain early in the morning; breezy and much colder with clouds giving way to some sun; there can be some wet snowflakes mixed in",
-      "temp_min": 0,
-      "temp_max": 4
+      "condition": "A little rain early in the morning; breezy and cooler with clouds giving way to some sun; there can be some wet snowflakes mixed in",
+      "temp_min": 1,
+      "temp_max": 5
     },
     {
       "date": "2026-12-26",
       "condition": "Mostly cloudy",
-      "temp_min": 2,
+      "temp_min": 4,
       "temp_max": 8
     },
     {
       "date": "2026-12-27",
       "condition": "High thin cloudiness in the morning, turning cloudy in the afternoon",
-      "temp_min": 2,
+      "temp_min": 4,
       "temp_max": 9
     },
     {
       "date": "2026-12-28",
-      "condition": "Windy with rain most of the time; a nor'easter may bring another round of heavy rain, wind and coastal flooding",
-      "temp_min": 2,
+      "condition": "Considerable cloudiness and windy with heavy rain tapering off; watch for flooding",
+      "temp_min": 1,
       "temp_max": 7
     },
     {
@@ -138,8 +82,8 @@
     {
       "date": "2026-12-30",
       "condition": "Mostly sunny",
-      "temp_min": 0,
-      "temp_max": 4
+      "temp_min": -1,
+      "temp_max": 6
     },
     {
       "date": "2026-12-31",
@@ -150,14 +94,14 @@
     {
       "date": "2027-01-01",
       "condition": "Mostly sunny",
-      "temp_min": 0,
-      "temp_max": 5
+      "temp_min": 2,
+      "temp_max": 8
     },
     {
       "date": "2027-01-02",
       "condition": "Partly sunny",
-      "temp_min": 0,
-      "temp_max": 6
+      "temp_min": 1,
+      "temp_max": 8
     },
     {
       "date": "2027-01-03",
