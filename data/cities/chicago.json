@@ -4,19 +4,19 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/chicago/60608/current-weather/348308",
-  "scraped_at": "2026-12-26T02:31:46.398350+00:00",
+  "scraped_at": "2026-12-26T03:31:44.872813+00:00",
   "today": {
     "date": "2026-12-26",
     "condition": "Mostly cloudy",
     "temp_max": null,
-    "temp_min": 1,
+    "temp_min": 2,
     "feels_like_high": null,
-    "feels_like_low": -7,
+    "feels_like_low": -6,
     "wind_gust_mph": null,
-    "humidity_high_pct": 64,
+    "humidity_high_pct": 63,
     "humidity_low_pct": null,
     "uv_level": null,
-    "visibility_high": "24km",
+    "visibility_high": "21km",
     "visibility_low": null,
     "air_pollution": "Fair",
     "pollen": null,
@@ -25,32 +25,25 @@
     "current": {
       "temp_c": 2,
       "condition": "Mostly cloudy",
-      "feels_like": -5,
+      "feels_like": -1,
       "rain_chance": null,
-      "wind_gust_mph": 28,
+      "wind_gust_mph": 19,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "9 PM",
-        "temp_c": 1,
-        "condition": "Intermittent clouds",
-        "rain_chance": "0%",
-        "wind_mph": 19
-      },
-      {
         "time": "10 PM",
         "temp_c": 2,
-        "condition": "Partly cloudy",
+        "condition": "Intermittent clouds",
         "rain_chance": "0%",
-        "wind_mph": 19
+        "wind_mph": 18
       },
       {
         "time": "11 PM",
         "temp_c": 2,
         "condition": "Intermittent clouds",
         "rain_chance": "0%",
-        "wind_mph": 19
+        "wind_mph": 18
       }
     ],
     "warnings": []
