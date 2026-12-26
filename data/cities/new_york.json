@@ -4,18 +4,18 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/new-york/10021/current-weather/349727",
-  "scraped_at": "2026-12-25T18:31:42.247074+00:00",
+  "scraped_at": "2026-12-26T02:31:42.554748+00:00",
   "today": {
-    "date": "2026-12-25",
-    "condition": "Breezy and cooler with clouds giving way to some sun",
-    "temp_max": 5,
+    "date": "2026-12-26",
+    "condition": "Clear",
+    "temp_max": null,
     "temp_min": 1,
-    "feels_like_high": 2,
-    "feels_like_low": -5,
-    "wind_gust_mph": 31,
-    "humidity_high_pct": 42,
+    "feels_like_high": null,
+    "feels_like_low": -2,
+    "wind_gust_mph": null,
+    "humidity_high_pct": 46,
     "humidity_low_pct": null,
-    "uv_level": "Low",
+    "uv_level": null,
     "visibility_high": "16km",
     "visibility_low": null,
     "air_pollution": "Fair",
@@ -23,80 +23,24 @@
     "sunrise": "7:18 AM",
     "sunset": "4:34 PM",
     "current": {
-      "temp_c": 4,
-      "condition": "Mostly cloudy",
+      "temp_c": 2,
+      "condition": "Clear",
       "feels_like": -2,
-      "rain_chance": "25%",
-      "wind_gust_mph": 15,
+      "rain_chance": null,
+      "wind_gust_mph": 9,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "2 PM",
-        "temp_c": 3,
-        "condition": "Intermittent clouds",
-        "rain_chance": "5%",
-        "wind_mph": 16
-      },
-      {
-        "time": "3 PM",
-        "temp_c": 3,
-        "condition": "Partly sunny",
-        "rain_chance": "5%",
-        "wind_mph": 16
-      },
-      {
-        "time": "4 PM",
-        "temp_c": 3,
-        "condition": "Mostly sunny",
-        "rain_chance": "5%",
-        "wind_mph": 17
-      },
-      {
-        "time": "5 PM",
-        "temp_c": 3,
-        "condition": "Mostly clear",
-        "rain_chance": "5%",
-        "wind_mph": 16
-      },
-      {
-        "time": "6 PM",
-        "temp_c": 3,
-        "condition": "Clear",
-        "rain_chance": "3%",
-        "wind_mph": 15
-      },
-      {
-        "time": "7 PM",
-        "temp_c": 2,
-        "condition": "Clear",
-        "rain_chance": "0%",
-        "wind_mph": 10
-      },
-      {
-        "time": "8 PM",
-        "temp_c": 2,
-        "condition": "Clear",
-        "rain_chance": "0%",
-        "wind_mph": 12
-      },
-      {
-        "time": "9 PM",
-        "temp_c": 1,
-        "condition": "Clear",
-        "rain_chance": "0%",
-        "wind_mph": 10
-      },
-      {
         "time": "10 PM",
-        "temp_c": 1,
+        "temp_c": 3,
         "condition": "Clear",
         "rain_chance": "0%",
         "wind_mph": 10
       },
       {
         "time": "11 PM",
-        "temp_c": 1,
+        "temp_c": 2,
         "condition": "Clear",
         "rain_chance": "0%",
         "wind_mph": 10
@@ -107,21 +51,21 @@
   "forecast": [
     {
       "date": "2026-12-26",
-      "condition": "Partly sunny",
-      "temp_min": 4,
-      "temp_max": 8
+      "condition": "Turning cloudy",
+      "temp_min": 3,
+      "temp_max": 7
     },
     {
       "date": "2026-12-27",
-      "condition": "Some sun, then turning cloudy",
-      "temp_min": 5,
+      "condition": "Considerable cloudiness",
+      "temp_min": 6,
       "temp_max": 9
     },
     {
       "date": "2026-12-28",
       "condition": "Considerable cloudiness and windy with heavy rain tapering off; watch for flooding",
       "temp_min": 2,
-      "temp_max": 7
+      "temp_max": 8
     },
     {
       "date": "2026-12-29",
@@ -133,7 +77,7 @@
       "date": "2026-12-30",
       "condition": "Sunny to partly cloudy",
       "temp_min": 0,
-      "temp_max": 6
+      "temp_max": 5
     },
     {
       "date": "2026-12-31",
@@ -144,20 +88,20 @@
     {
       "date": "2027-01-01",
       "condition": "Partly sunny",
-      "temp_min": 2,
+      "temp_min": 0,
       "temp_max": 7
     },
     {
       "date": "2027-01-02",
       "condition": "Increasing cloudiness",
       "temp_min": 1,
-      "temp_max": 4
+      "temp_max": 6
     },
     {
       "date": "2027-01-03",
       "condition": "Times of sun and clouds",
       "temp_min": 1,
-      "temp_max": 7
+      "temp_max": 6
     },
     {
       "date": "2027-01-04",
@@ -181,7 +125,7 @@
       "date": "2027-01-07",
       "condition": "Plenty of sun",
       "temp_min": 2,
-      "temp_max": 8
+      "temp_max": 9
     },
     {
       "date": "2027-01-08",
