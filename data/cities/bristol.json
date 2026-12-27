@@ -4,84 +4,174 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcjkmy91s",
-  "scraped_at": "2026-12-26T18:31:09.233228+00:00",
-  "source_updated": "Updated: 6pm on 26 December 2026",
+  "scraped_at": "2026-12-27T02:31:12.656457+00:00",
+  "source_updated": "Updated: 1:57am on 27 December 2026",
   "today": {
-    "date": "2026-12-26",
-    "condition": "Light showers",
-    "temp_max": 10,
-    "temp_min": 8,
-    "feels_like_high": 6,
-    "feels_like_low": 5,
-    "wind_gust_mph": 31,
-    "humidity_high_pct": 84,
-    "humidity_low_pct": 73,
+    "date": "2026-12-27",
+    "condition": "Overcast",
+    "temp_max": 12,
+    "temp_min": 10,
+    "feels_like_high": 9,
+    "feels_like_low": 7,
+    "wind_gust_mph": 30,
+    "humidity_high_pct": 94,
+    "humidity_low_pct": 85,
     "uv_level": "1\nLow",
-    "visibility_high": "15km",
-    "visibility_low": "7.0km",
+    "visibility_high": "11km",
+    "visibility_low": "3.5km",
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:20",
-    "sunset": "16:10",
+    "sunset": "16:11",
     "current": {
       "temp_c": 9,
-      "condition": "Light showers",
-      "feels_like": 6,
-      "rain_chance": null,
-      "wind_gust_mph": 31,
+      "condition": "Overcast",
+      "feels_like": 7,
+      "rain_chance": "40%",
+      "wind_gust_mph": 18,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "6pm",
+        "time": "6am",
         "temp_c": 9,
-        "rain_chance": "70%",
+        "rain_chance": "95%",
+        "wind_mph": 10
+      },
+      {
+        "time": "2am",
+        "temp_c": 9,
+        "rain_chance": "40%",
+        "wind_mph": 9
+      },
+      {
+        "time": "3am",
+        "temp_c": 10,
+        "rain_chance": "60%",
+        "wind_mph": 10
+      },
+      {
+        "time": "4am",
+        "temp_c": 10,
+        "rain_chance": "80%",
+        "wind_mph": 10
+      },
+      {
+        "time": "5am",
+        "temp_c": 10,
+        "rain_chance": "60%",
+        "wind_mph": 10
+      },
+      {
+        "time": "7am",
+        "temp_c": 10,
+        "rain_chance": "50%",
+        "wind_mph": 10
+      },
+      {
+        "time": "8am",
+        "temp_c": 10,
+        "rain_chance": "40%",
+        "wind_mph": 10
+      },
+      {
+        "time": "9am",
+        "temp_c": 10,
+        "rain_chance": "20%",
+        "wind_mph": 10
+      },
+      {
+        "time": "10am",
+        "temp_c": 11,
+        "rain_chance": "10%",
+        "wind_mph": 11
+      },
+      {
+        "time": "11am",
+        "temp_c": 11,
+        "rain_chance": "<5%",
+        "wind_mph": 13
+      },
+      {
+        "time": "12pm",
+        "temp_c": 11,
+        "rain_chance": "10%",
+        "wind_mph": 13
+      },
+      {
+        "time": "1pm",
+        "temp_c": 11,
+        "rain_chance": "30%",
+        "wind_mph": 15
+      },
+      {
+        "time": "2pm",
+        "temp_c": 11,
+        "rain_chance": "40%",
+        "wind_mph": 17
+      },
+      {
+        "time": "3pm",
+        "temp_c": 11,
+        "rain_chance": "30%",
+        "wind_mph": 19
+      },
+      {
+        "time": "4pm",
+        "temp_c": 12,
+        "rain_chance": "30%",
+        "wind_mph": 20
+      },
+      {
+        "time": "5pm",
+        "temp_c": 12,
+        "rain_chance": "20%",
         "wind_mph": 18
+      },
+      {
+        "time": "6pm",
+        "temp_c": 12,
+        "rain_chance": "10%",
+        "wind_mph": 17
       },
       {
         "time": "7pm",
-        "temp_c": 9,
-        "rain_chance": "70%",
-        "wind_mph": 18
+        "temp_c": 12,
+        "rain_chance": "10%",
+        "wind_mph": 16
       },
       {
         "time": "8pm",
-        "temp_c": 9,
-        "rain_chance": "80%",
-        "wind_mph": 17
+        "temp_c": 12,
+        "rain_chance": "10%",
+        "wind_mph": 16
       },
       {
         "time": "9pm",
-        "temp_c": 9,
-        "rain_chance": "30%",
-        "wind_mph": 17
+        "temp_c": 12,
+        "rain_chance": "10%",
+        "wind_mph": 16
       },
       {
         "time": "10pm",
-        "temp_c": 9,
-        "rain_chance": "30%",
-        "wind_mph": 16
+        "temp_c": 11,
+        "rain_chance": "10%",
+        "wind_mph": 17
       },
       {
         "time": "11pm",
-        "temp_c": 9,
-        "rain_chance": "30%",
-        "wind_mph": 16
+        "temp_c": 11,
+        "rain_chance": "10%",
+        "wind_mph": 17
       }
     ],
     "warnings": []
   },
   "forecast": [
     {
-      "date": "2026-12-27",
-      "temp_max": 12,
-      "temp_min": 10,
-      "condition": "Overcast"
-    },
-    {
       "date": "2026-12-28",
       "temp_max": 11,
-      "temp_min": 9,
+      "temp_min": 10,
       "condition": "Sunny intervals"
     },
     {
@@ -93,41 +183,47 @@
     {
       "date": "2026-12-30",
       "temp_max": 9,
-      "temp_min": 6,
+      "temp_min": 5,
       "condition": "Light showers"
     },
     {
       "date": "2026-12-31",
-      "temp_max": 9,
+      "temp_max": 8,
       "temp_min": 5,
-      "condition": "Sunny intervals"
+      "condition": "Light showers"
     },
     {
       "date": "2027-01-01",
       "temp_max": 10,
-      "temp_min": 9,
-      "condition": "Overcast"
+      "temp_min": 8,
+      "condition": "Cloudy"
     },
     {
       "date": "2027-01-02",
-      "temp_max": 11,
-      "temp_min": 8,
-      "condition": "Light rain"
+      "temp_max": 10,
+      "temp_min": 7,
+      "condition": "Sunny intervals"
     },
     {
       "date": "2027-01-03",
-      "temp_max": 9,
-      "temp_min": 7,
-      "condition": "Light showers"
+      "temp_max": 10,
+      "temp_min": 8,
+      "condition": "Sunny intervals"
     },
     {
       "date": "2027-01-04",
       "temp_max": 10,
       "temp_min": 7,
+      "condition": "Light showers"
+    },
+    {
+      "date": "2027-01-05",
+      "temp_max": 10,
+      "temp_min": 8,
       "condition": "Light rain"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "temp_max": null,
       "temp_min": null
     }
