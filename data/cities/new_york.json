@@ -4,16 +4,16 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/new-york/10021/current-weather/349727",
-  "scraped_at": "2026-12-29T11:31:41.576983+00:00",
+  "scraped_at": "2026-12-29T18:31:49.230578+00:00",
   "today": {
     "date": "2026-12-29",
-    "condition": "Partly sunny and breezy",
+    "condition": "A steady breeze with a sun-and-cloud mix",
     "temp_max": 8,
     "temp_min": 2,
     "feels_like_high": 4,
-    "feels_like_low": -2,
+    "feels_like_low": -1,
     "wind_gust_mph": 29,
-    "humidity_high_pct": 70,
+    "humidity_high_pct": 55,
     "humidity_low_pct": null,
     "uv_level": "Low",
     "visibility_high": "16km",
@@ -23,67 +23,18 @@
     "sunrise": "7:20 AM",
     "sunset": "4:36 PM",
     "current": {
-      "temp_c": 5,
+      "temp_c": 7,
       "condition": "Cloudy",
-      "feels_like": -1,
-      "rain_chance": "0%",
-      "wind_gust_mph": 15,
+      "feels_like": 2,
+      "rain_chance": "25%",
+      "wind_gust_mph": 14,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "7 AM",
-        "temp_c": 5,
-        "condition": "Partly cloudy",
-        "rain_chance": "0%",
-        "wind_mph": 16
-      },
-      {
-        "time": "8 AM",
-        "temp_c": 5,
-        "condition": "Partly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 15
-      },
-      {
-        "time": "9 AM",
-        "temp_c": 5,
-        "condition": "Partly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 14
-      },
-      {
-        "time": "10 AM",
-        "temp_c": 6,
-        "condition": "Partly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 15
-      },
-      {
-        "time": "11 AM",
-        "temp_c": 7,
-        "condition": "Partly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 13
-      },
-      {
-        "time": "12 PM",
-        "temp_c": 7,
-        "condition": "Partly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 12
-      },
-      {
-        "time": "1 PM",
-        "temp_c": 8,
-        "condition": "Partly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 16
-      },
-      {
         "time": "2 PM",
         "temp_c": 8,
-        "condition": "Partly sunny",
+        "condition": "Intermittent clouds",
         "rain_chance": "0%",
         "wind_mph": 15
       },
@@ -106,27 +57,27 @@
         "temp_c": 7,
         "condition": "Partly cloudy",
         "rain_chance": "0%",
-        "wind_mph": 15
+        "wind_mph": 14
       },
       {
         "time": "6 PM",
         "temp_c": 7,
         "condition": "Partly cloudy",
         "rain_chance": "0%",
-        "wind_mph": 13
+        "wind_mph": 12
       },
       {
         "time": "7 PM",
-        "temp_c": 6,
+        "temp_c": 7,
         "condition": "Cloudy",
-        "rain_chance": "5%",
+        "rain_chance": "7%",
         "wind_mph": 8
       },
       {
         "time": "8 PM",
         "temp_c": 6,
         "condition": "Cloudy",
-        "rain_chance": "5%",
+        "rain_chance": "7%",
         "wind_mph": 6
       },
       {
@@ -138,16 +89,16 @@
       },
       {
         "time": "10 PM",
-        "temp_c": 5,
+        "temp_c": 6,
         "condition": "Cloudy",
-        "rain_chance": "7%",
+        "rain_chance": "5%",
         "wind_mph": 5
       },
       {
         "time": "11 PM",
-        "temp_c": 5,
+        "temp_c": 6,
         "condition": "Cloudy",
-        "rain_chance": "7%",
+        "rain_chance": "5%",
         "wind_mph": 6
       }
     ],
@@ -156,39 +107,39 @@
   "forecast": [
     {
       "date": "2026-12-30",
-      "condition": "Partly sunny and breezy",
-      "temp_min": -1,
-      "temp_max": 6
+      "condition": "Partly sunny",
+      "temp_min": 0,
+      "temp_max": 7
     },
     {
       "date": "2026-12-31",
-      "condition": "Sunny to partly cloudy",
+      "condition": "Mostly sunny",
       "temp_min": 1,
       "temp_max": 7
     },
     {
       "date": "2027-01-01",
-      "condition": "Partly sunny",
+      "condition": "Partly sunny; tranquil weather to start the new year",
       "temp_min": 1,
       "temp_max": 8
     },
     {
       "date": "2027-01-02",
-      "condition": "Times of clouds and sun",
+      "condition": "Clouds and sunshine with a shower possible",
       "temp_min": 0,
-      "temp_max": 6
+      "temp_max": 7
     },
     {
       "date": "2027-01-03",
       "condition": "Sunny",
       "temp_min": -1,
-      "temp_max": 5
+      "temp_max": 6
     },
     {
       "date": "2027-01-04",
       "condition": "Plenty of sunshine",
       "temp_min": 1,
-      "temp_max": 5
+      "temp_max": 6
     },
     {
       "date": "2027-01-05",
@@ -204,8 +155,8 @@
     },
     {
       "date": "2027-01-07",
-      "condition": "Mainly cloudy with a touch of rain in the afternoon",
-      "temp_min": 3,
+      "condition": "A thick cloud cover; a shower in spots in the morning followed by a little rain in the afternoon",
+      "temp_min": 5,
       "temp_max": 7
     },
     {

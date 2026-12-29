@@ -4,85 +4,36 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/dallas/75202/current-weather/351194",
-  "scraped_at": "2026-12-29T11:31:40.287697+00:00",
+  "scraped_at": "2026-12-29T18:31:49.291152+00:00",
   "today": {
     "date": "2026-12-29",
     "condition": "Partly sunny",
     "temp_max": 14,
-    "temp_min": 5,
-    "feels_like_high": 17,
-    "feels_like_low": 5,
+    "temp_min": 6,
+    "feels_like_high": 18,
+    "feels_like_low": 6,
     "wind_gust_mph": 6,
-    "humidity_high_pct": 86,
+    "humidity_high_pct": 47,
     "humidity_low_pct": null,
     "uv_level": "Moderate",
-    "visibility_high": "16km",
+    "visibility_high": "18km",
     "visibility_low": null,
-    "air_pollution": "Poor",
+    "air_pollution": "Fair",
     "pollen": null,
     "sunrise": "7:29 AM",
     "sunset": "5:30 PM",
     "current": {
-      "temp_c": 2,
-      "condition": "Partly cloudy",
-      "feels_like": 3,
+      "temp_c": 13,
+      "condition": "Sunny",
+      "feels_like": 18,
       "rain_chance": "0%",
-      "wind_gust_mph": 4,
+      "wind_gust_mph": 3,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "6 AM",
-        "temp_c": 2,
-        "condition": "Clear",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "7 AM",
-        "temp_c": 3,
-        "condition": "Mostly clear",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "8 AM",
-        "temp_c": 4,
-        "condition": "Mostly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "9 AM",
-        "temp_c": 4,
-        "condition": "Mostly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "10 AM",
-        "temp_c": 7,
-        "condition": "Mostly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "11 AM",
-        "temp_c": 11,
-        "condition": "Mostly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "12 PM",
-        "temp_c": 12,
-        "condition": "Mostly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 4
-      },
-      {
         "time": "1 PM",
-        "temp_c": 13,
+        "temp_c": 14,
         "condition": "Mostly sunny",
         "rain_chance": "0%",
         "wind_mph": 4
@@ -124,36 +75,36 @@
       },
       {
         "time": "7 PM",
-        "temp_c": 11,
+        "temp_c": 10,
         "condition": "Partly cloudy",
         "rain_chance": "0%",
-        "wind_mph": 4
+        "wind_mph": 5
       },
       {
         "time": "8 PM",
         "temp_c": 9,
-        "condition": "Partly cloudy",
+        "condition": "Intermittent clouds",
         "rain_chance": "0%",
         "wind_mph": 4
       },
       {
         "time": "9 PM",
-        "temp_c": 8,
-        "condition": "Partly cloudy",
+        "temp_c": 7,
+        "condition": "Intermittent clouds",
         "rain_chance": "0%",
-        "wind_mph": 5
+        "wind_mph": 4
       },
       {
         "time": "10 PM",
-        "temp_c": 7,
-        "condition": "Partly cloudy",
+        "temp_c": 6,
+        "condition": "Intermittent clouds",
         "rain_chance": "0%",
-        "wind_mph": 5
+        "wind_mph": 4
       },
       {
         "time": "11 PM",
-        "temp_c": 7,
-        "condition": "Partly cloudy",
+        "temp_c": 6,
+        "condition": "Intermittent clouds",
         "rain_chance": "0%",
         "wind_mph": 4
       }
@@ -163,7 +114,7 @@
   "forecast": [
     {
       "date": "2026-12-30",
-      "condition": "Mostly sunny and pleasant; breezy in the afternoon",
+      "condition": "Mostly sunny and nice",
       "temp_min": 8,
       "temp_max": 18
     },
@@ -181,19 +132,19 @@
     },
     {
       "date": "2027-01-02",
-      "condition": "Mostly cloudy; breezy in the afternoon",
+      "condition": "Intervals of clouds and sunshine",
       "temp_min": 14,
       "temp_max": 22
     },
     {
       "date": "2027-01-03",
-      "condition": "Morning showers; otherwise, rather cloudy and warm",
+      "condition": "Showery rains in the morning; otherwise, rather cloudy and warm",
       "temp_min": 8,
       "temp_max": 22
     },
     {
       "date": "2027-01-04",
-      "condition": "Plenty of sun",
+      "condition": "Mostly sunny and nice",
       "temp_min": 7,
       "temp_max": 18
     },
@@ -211,9 +162,9 @@
     },
     {
       "date": "2027-01-07",
-      "condition": "Sunny to partly cloudy",
-      "temp_min": 7,
-      "temp_max": 16
+      "condition": "Mostly sunny",
+      "temp_min": 8,
+      "temp_max": 17
     },
     {
       "date": "2027-01-08",
