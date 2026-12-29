@@ -4,19 +4,19 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/washington/20006/current-weather/327659",
-  "scraped_at": "2026-12-28T18:31:47.177714+00:00",
+  "scraped_at": "2026-12-29T02:31:51.859569+00:00",
   "today": {
-    "date": "2026-12-28",
-    "condition": "Very windy; rain, heavy at times; travel disruptions and areas of flooding; localized power outages",
-    "temp_max": 8,
+    "date": "2026-12-29",
+    "condition": "Cloudy",
+    "temp_max": null,
     "temp_min": 3,
-    "feels_like_high": 2,
-    "feels_like_low": -1,
-    "wind_gust_mph": 46,
-    "humidity_high_pct": 90,
+    "feels_like_high": null,
+    "feels_like_low": -2,
+    "wind_gust_mph": null,
+    "humidity_high_pct": 80,
     "humidity_low_pct": null,
-    "uv_level": "Low",
-    "visibility_high": "6km",
+    "uv_level": null,
+    "visibility_high": "16km",
     "visibility_low": null,
     "air_pollution": "Fair",
     "pollen": null,
@@ -24,82 +24,26 @@
     "sunset": "4:54 PM",
     "current": {
       "temp_c": 7,
-      "condition": "Rain",
-      "feels_like": 2,
-      "rain_chance": "100%",
-      "wind_gust_mph": 26,
+      "condition": "Cloudy",
+      "feels_like": 0,
+      "rain_chance": null,
+      "wind_gust_mph": 24,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "2 PM",
-        "temp_c": 7,
-        "condition": "Rain",
-        "rain_chance": "90%",
-        "wind_mph": 21
-      },
-      {
-        "time": "3 PM",
-        "temp_c": 8,
-        "condition": "Rain",
-        "rain_chance": "90%",
-        "wind_mph": 20
-      },
-      {
-        "time": "4 PM",
-        "temp_c": 8,
-        "condition": "Rain",
-        "rain_chance": "85%",
-        "wind_mph": 18
-      },
-      {
-        "time": "5 PM",
-        "temp_c": 8,
-        "condition": "Rain",
-        "rain_chance": "85%",
-        "wind_mph": 18
-      },
-      {
-        "time": "6 PM",
-        "temp_c": 8,
-        "condition": "Rain",
-        "rain_chance": "85%",
-        "wind_mph": 18
-      },
-      {
-        "time": "7 PM",
-        "temp_c": 8,
-        "condition": "Rain",
-        "rain_chance": "60%",
-        "wind_mph": 18
-      },
-      {
-        "time": "8 PM",
-        "temp_c": 8,
-        "condition": "Rain",
-        "rain_chance": "60%",
-        "wind_mph": 18
-      },
-      {
-        "time": "9 PM",
-        "temp_c": 7,
-        "condition": "Cloudy",
-        "rain_chance": "49%",
-        "wind_mph": 18
-      },
-      {
         "time": "10 PM",
-        "temp_c": 7,
-        "condition": "Cloudy",
-        "rain_chance": "34%",
-        "wind_mph": 18
+        "temp_c": 8,
+        "condition": "Rain",
+        "rain_chance": "83%",
+        "wind_mph": 19
       },
       {
         "time": "11 PM",
         "temp_c": 7,
-        "condition": "Cloudy",
-        "rain_chance": "34%",
-        "wind_mph": 18
+        "condition": "Rain",
+        "rain_chance": "83%",
+        "wind_mph": 19
       }
     ],
     "warnings": []
@@ -107,9 +51,9 @@
   "forecast": [
     {
       "date": "2026-12-29",
-      "condition": "Plenty of sunshine",
+      "condition": "Times of clouds and sun",
       "temp_min": 2,
-      "temp_max": 11
+      "temp_max": 10
     },
     {
       "date": "2026-12-30",
@@ -120,26 +64,26 @@
     {
       "date": "2026-12-31",
       "condition": "Partly sunny",
-      "temp_min": -1,
+      "temp_min": -3,
       "temp_max": 9
     },
     {
       "date": "2027-01-01",
       "condition": "Clouds and sun",
-      "temp_min": 1,
+      "temp_min": 2,
       "temp_max": 9
     },
     {
       "date": "2027-01-02",
       "condition": "Partly sunny",
-      "temp_min": -1,
+      "temp_min": -2,
       "temp_max": 8
     },
     {
       "date": "2027-01-03",
       "condition": "Sunshine",
       "temp_min": -2,
-      "temp_max": 9
+      "temp_max": 8
     },
     {
       "date": "2027-01-04",
@@ -157,7 +101,7 @@
       "date": "2027-01-06",
       "condition": "Peeks of sunshine",
       "temp_min": 4,
-      "temp_max": 11
+      "temp_max": 12
     },
     {
       "date": "2027-01-07",
