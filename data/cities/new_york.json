@@ -4,14 +4,14 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/new-york/10021/current-weather/349727",
-  "scraped_at": "2026-12-29T02:31:46.346686+00:00",
+  "scraped_at": "2026-12-29T03:31:47.492763+00:00",
   "today": {
     "date": "2026-12-29",
     "condition": "Cloudy",
     "temp_max": null,
     "temp_min": 4,
     "feels_like_high": null,
-    "feels_like_low": -3,
+    "feels_like_low": -4,
     "wind_gust_mph": null,
     "humidity_high_pct": 88,
     "humidity_low_pct": null,
@@ -23,26 +23,19 @@
     "sunrise": "7:19 AM",
     "sunset": "4:36 PM",
     "current": {
-      "temp_c": 6,
+      "temp_c": 5,
       "condition": "Cloudy",
-      "feels_like": 0,
+      "feels_like": -4,
       "rain_chance": null,
-      "wind_gust_mph": 11,
+      "wind_gust_mph": 20,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "10 PM",
-        "temp_c": 6,
-        "condition": "Showers",
-        "rain_chance": "55%",
-        "wind_mph": 21
-      },
-      {
         "time": "11 PM",
         "temp_c": 6,
         "condition": "Rain",
-        "rain_chance": "61%",
+        "rain_chance": "70%",
         "wind_mph": 14
       }
     ],
