@@ -4,20 +4,20 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcw2p7ygw",
-  "scraped_at": "2026-12-30T10:31:06.913328+00:00",
-  "source_updated": "Updated: 8:59am on 30 December 2026",
+  "scraped_at": "2026-12-30T11:34:55.323069+00:00",
+  "source_updated": "Updated: 11:03am on 30 December 2026",
   "today": {
     "date": "2026-12-30",
     "condition": "Light showers",
     "temp_max": 7,
     "temp_min": 3,
-    "feels_like_high": 4,
+    "feels_like_high": 5,
     "feels_like_low": 0,
     "wind_gust_mph": 19,
     "humidity_high_pct": 86,
-    "humidity_low_pct": 73,
+    "humidity_low_pct": 75,
     "uv_level": "1\nLow",
-    "visibility_high": "30km",
+    "visibility_high": "28km",
     "visibility_low": "16km",
     "air_pollution": "Low",
     "pollen": null,
@@ -25,23 +25,17 @@
     "sunset": "15:57",
     "current": {
       "temp_c": 7,
-      "condition": "Sunny intervals",
+      "condition": "Cloudy",
       "feels_like": 4,
-      "rain_chance": "30%",
+      "rain_chance": "50%",
       "wind_gust_mph": 19,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "10am",
-        "temp_c": 6,
-        "rain_chance": "30%",
-        "wind_mph": 8
-      },
-      {
         "time": "11am",
         "temp_c": 7,
-        "rain_chance": "30%",
+        "rain_chance": "50%",
         "wind_mph": 9
       },
       {
@@ -59,8 +53,8 @@
       {
         "time": "2pm",
         "temp_c": 7,
-        "rain_chance": "90%",
-        "wind_mph": 8
+        "rain_chance": "80%",
+        "wind_mph": 7
       },
       {
         "time": "3pm",
@@ -70,26 +64,26 @@
       },
       {
         "time": "4pm",
-        "temp_c": 5,
-        "rain_chance": "40%",
+        "temp_c": 6,
+        "rain_chance": "50%",
         "wind_mph": 7
       },
       {
         "time": "5pm",
         "temp_c": 5,
-        "rain_chance": "50%",
+        "rain_chance": "40%",
         "wind_mph": 7
       },
       {
         "time": "6pm",
         "temp_c": 4,
-        "rain_chance": "50%",
+        "rain_chance": "40%",
         "wind_mph": 7
       },
       {
         "time": "7pm",
         "temp_c": 4,
-        "rain_chance": "60%",
+        "rain_chance": "50%",
         "wind_mph": 7
       },
       {
@@ -100,7 +94,7 @@
       },
       {
         "time": "9pm",
-        "temp_c": 4,
+        "temp_c": 3,
         "rain_chance": "40%",
         "wind_mph": 7
       },
@@ -113,8 +107,8 @@
       {
         "time": "11pm",
         "temp_c": 3,
-        "rain_chance": "70%",
-        "wind_mph": 8
+        "rain_chance": "60%",
+        "wind_mph": 7
       }
     ],
     "warnings": []
@@ -124,17 +118,17 @@
       "date": "2026-12-31",
       "temp_max": 6,
       "temp_min": 1,
-      "condition": "Light rain"
+      "condition": "Light showers"
     },
     {
       "date": "2027-01-01",
       "temp_max": 4,
       "temp_min": 0,
-      "condition": "Sunny intervals"
+      "condition": "Sleet showers"
     },
     {
       "date": "2027-01-02",
-      "temp_max": 4,
+      "temp_max": 3,
       "temp_min": -2,
       "condition": "Mist"
     },
@@ -146,8 +140,8 @@
     },
     {
       "date": "2027-01-04",
-      "temp_max": 6,
-      "temp_min": 5,
+      "temp_max": 5,
+      "temp_min": 4,
       "condition": "Light rain"
     },
     {
@@ -166,7 +160,7 @@
       "date": "2027-01-07",
       "temp_max": 11,
       "temp_min": 10,
-      "condition": "Cloudy"
+      "condition": "Light rain"
     },
     {
       "date": "2027-01-08",
