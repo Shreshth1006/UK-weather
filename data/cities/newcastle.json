@@ -4,109 +4,67 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcsbptbvu",
-  "scraped_at": "2026-12-31T11:31:36.865223+00:00",
-  "source_updated": "Updated: 9:59am on 31 December 2026",
+  "scraped_at": "2026-12-31T18:31:11.533067+00:00",
+  "source_updated": "Updated: 5pm on 31 December 2026",
   "today": {
     "date": "2026-12-31",
-    "condition": "Light rain",
+    "condition": "Overcast",
     "temp_max": 7,
     "temp_min": 3,
     "feels_like_high": 1,
     "feels_like_low": 0,
-    "wind_gust_mph": 42,
-    "humidity_high_pct": 76,
-    "humidity_low_pct": 71,
+    "wind_gust_mph": 37,
+    "humidity_high_pct": 73,
+    "humidity_low_pct": 67,
     "uv_level": "1\nLow",
-    "visibility_high": "20km",
-    "visibility_low": "10km",
+    "visibility_high": "21km",
+    "visibility_low": "20km",
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:33",
     "sunset": "16:07",
     "current": {
       "temp_c": 6,
-      "condition": "Light showers",
+      "condition": "Overcast",
       "feels_like": 1,
-      "rain_chance": null,
-      "wind_gust_mph": 42,
+      "rain_chance": "30%",
+      "wind_gust_mph": 35,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "11am",
-        "temp_c": 6,
-        "rain_chance": "90%",
-        "wind_mph": 24
-      },
-      {
-        "time": "12pm",
-        "temp_c": 6,
-        "rain_chance": "90%",
-        "wind_mph": 24
-      },
-      {
-        "time": "1pm",
-        "temp_c": 7,
-        "rain_chance": "50%",
-        "wind_mph": 24
-      },
-      {
-        "time": "2pm",
-        "temp_c": 6,
-        "rain_chance": "40%",
-        "wind_mph": 24
-      },
-      {
-        "time": "3pm",
-        "temp_c": 6,
-        "rain_chance": "40%",
-        "wind_mph": 23
-      },
-      {
-        "time": "4pm",
-        "temp_c": 6,
-        "rain_chance": "40%",
-        "wind_mph": 23
-      },
-      {
-        "time": "5pm",
-        "temp_c": 5,
-        "rain_chance": "50%",
-        "wind_mph": 23
-      },
-      {
         "time": "6pm",
-        "temp_c": 5,
-        "rain_chance": "30%",
-        "wind_mph": 22
+        "temp_c": 6,
+        "rain_chance": "50%",
+        "wind_mph": 21
       },
       {
         "time": "7pm",
-        "temp_c": 5,
-        "rain_chance": "20%",
-        "wind_mph": 22
+        "temp_c": 6,
+        "rain_chance": "30%",
+        "wind_mph": 20
       },
       {
         "time": "8pm",
         "temp_c": 5,
-        "rain_chance": "10%",
+        "rain_chance": "30%",
         "wind_mph": 19
       },
       {
         "time": "9pm",
         "temp_c": 5,
         "rain_chance": "10%",
-        "wind_mph": 17
+        "wind_mph": 18
       },
       {
         "time": "10pm",
-        "temp_c": 5,
-        "rain_chance": "10%",
+        "temp_c": 4,
+        "rain_chance": "<5%",
         "wind_mph": 16
       },
       {
         "time": "11pm",
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_chance": "<5%",
         "wind_mph": 14
       }
@@ -116,9 +74,9 @@
   "forecast": [
     {
       "date": "2027-01-01",
-      "temp_max": 7,
-      "temp_min": 5,
-      "condition": "Cloudy"
+      "temp_max": 6,
+      "temp_min": 4,
+      "condition": "Sunny intervals"
     },
     {
       "date": "2027-01-02",
@@ -134,27 +92,27 @@
     },
     {
       "date": "2027-01-04",
-      "temp_max": 8,
+      "temp_max": 7,
       "temp_min": 6,
       "condition": "Cloudy"
     },
     {
       "date": "2027-01-05",
-      "temp_max": 9,
-      "temp_min": 7,
+      "temp_max": 10,
+      "temp_min": 8,
       "condition": "Cloudy"
     },
     {
       "date": "2027-01-06",
-      "temp_max": 10,
-      "temp_min": 9,
-      "condition": "Cloudy"
+      "temp_max": 11,
+      "temp_min": 8,
+      "condition": "Light rain"
     },
     {
       "date": "2027-01-07",
       "temp_max": 10,
       "temp_min": 8,
-      "condition": "Cloudy"
+      "condition": "Light rain"
     },
     {
       "date": "2027-01-08",
