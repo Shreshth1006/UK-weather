@@ -4,65 +4,185 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/chicago/60608/current-weather/348308",
-  "scraped_at": "2026-12-31T04:31:44.674531+00:00",
+  "scraped_at": "2026-12-31T10:31:42.435777+00:00",
   "today": {
     "date": "2026-12-31",
-    "condition": "Mostly clear",
-    "temp_max": null,
-    "temp_min": -2,
-    "feels_like_high": null,
-    "feels_like_low": -5,
-    "wind_gust_mph": null,
-    "humidity_high_pct": 90,
+    "condition": "Partly sunny",
+    "temp_max": 7,
+    "temp_min": 0,
+    "feels_like_high": 2,
+    "feels_like_low": -3,
+    "wind_gust_mph": 21,
+    "humidity_high_pct": 79,
     "humidity_low_pct": null,
-    "uv_level": null,
-    "visibility_high": "11km",
+    "uv_level": "Low",
+    "visibility_high": "19km",
     "visibility_low": null,
     "air_pollution": "Poor",
     "pollen": null,
     "sunrise": "7:18 AM",
-    "sunset": "4:28 PM",
+    "sunset": "4:29 PM",
     "current": {
       "temp_c": 1,
-      "condition": "Mostly clear",
-      "feels_like": 3,
-      "rain_chance": null,
-      "wind_gust_mph": 3,
+      "condition": "Clear",
+      "feels_like": 2,
+      "rain_chance": "0%",
+      "wind_gust_mph": 5,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "11 PM",
-        "temp_c": -1,
-        "condition": "Clear",
+        "time": "5 AM",
+        "temp_c": -2,
+        "condition": "Mostly clear",
         "rain_chance": "0%",
-        "wind_mph": 7
+        "wind_mph": 8
+      },
+      {
+        "time": "6 AM",
+        "temp_c": -2,
+        "condition": "Mostly clear",
+        "rain_chance": "0%",
+        "wind_mph": 8
+      },
+      {
+        "time": "7 AM",
+        "temp_c": -2,
+        "condition": "Mostly clear",
+        "rain_chance": "0%",
+        "wind_mph": 10
+      },
+      {
+        "time": "8 AM",
+        "temp_c": -1,
+        "condition": "Mostly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 10
+      },
+      {
+        "time": "9 AM",
+        "temp_c": -1,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 13
+      },
+      {
+        "time": "10 AM",
+        "temp_c": 1,
+        "condition": "Partly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 14
+      },
+      {
+        "time": "11 AM",
+        "temp_c": 3,
+        "condition": "Mostly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "12 PM",
+        "temp_c": 4,
+        "condition": "Mostly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 16
+      },
+      {
+        "time": "1 PM",
+        "temp_c": 5,
+        "condition": "Mostly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 16
+      },
+      {
+        "time": "2 PM",
+        "temp_c": 6,
+        "condition": "Mostly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "3 PM",
+        "temp_c": 7,
+        "condition": "Mostly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "4 PM",
+        "temp_c": 5,
+        "condition": "Mostly sunny",
+        "rain_chance": "0%",
+        "wind_mph": 15
+      },
+      {
+        "time": "5 PM",
+        "temp_c": 4,
+        "condition": "Partly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 14
+      },
+      {
+        "time": "6 PM",
+        "temp_c": 3,
+        "condition": "Partly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 13
+      },
+      {
+        "time": "7 PM",
+        "temp_c": 3,
+        "condition": "Mostly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 13
+      },
+      {
+        "time": "8 PM",
+        "temp_c": 3,
+        "condition": "Cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 13
+      },
+      {
+        "time": "9 PM",
+        "temp_c": 3,
+        "condition": "Cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 13
+      },
+      {
+        "time": "10 PM",
+        "temp_c": 3,
+        "condition": "Intermittent clouds",
+        "rain_chance": "0%",
+        "wind_mph": 13
+      },
+      {
+        "time": "11 PM",
+        "temp_c": 2,
+        "condition": "Partly cloudy",
+        "rain_chance": "0%",
+        "wind_mph": 12
       }
     ],
     "warnings": []
   },
   "forecast": [
     {
-      "date": "2026-12-31",
-      "condition": "Partly sunny",
-      "temp_min": 1,
-      "temp_max": 7
-    },
-    {
       "date": "2027-01-01",
       "condition": "Some sun, then turning cloudy",
       "temp_min": 2,
-      "temp_max": 7
+      "temp_max": 6
     },
     {
       "date": "2027-01-02",
-      "condition": "Cloudy",
+      "condition": "Cloudy and breezy",
       "temp_min": 1,
       "temp_max": 6
     },
     {
       "date": "2027-01-03",
-      "condition": "Mostly cloudy",
+      "condition": "Mostly cloudy and breezy",
       "temp_min": 3,
       "temp_max": 7
     },
@@ -75,54 +195,60 @@
     {
       "date": "2027-01-05",
       "condition": "Mostly cloudy",
-      "temp_min": 3,
+      "temp_min": 4,
       "temp_max": 9
     },
     {
       "date": "2027-01-06",
-      "condition": "Rather cloudy",
+      "condition": "Mostly cloudy",
       "temp_min": 3,
       "temp_max": 9
     },
     {
       "date": "2027-01-07",
-      "condition": "Mostly cloudy with a shower in spots in the afternoon",
+      "condition": "Mostly cloudy",
       "temp_min": 2,
       "temp_max": 7
     },
     {
       "date": "2027-01-08",
-      "condition": "Solid cloud cover",
-      "temp_min": 2,
+      "condition": "A thick cloud cover",
+      "temp_min": 1,
       "temp_max": 7
     },
     {
       "date": "2027-01-09",
-      "condition": "Rather cloudy",
-      "temp_min": 0,
-      "temp_max": 5
+      "condition": "Snow becoming mixed with, then changing to rain",
+      "temp_min": 2,
+      "temp_max": 7
     },
     {
       "date": "2027-01-10",
-      "condition": "Cloudy",
+      "condition": "Remaining cloudy",
       "temp_min": 1,
-      "temp_max": 4
+      "temp_max": 6
     },
     {
       "date": "2027-01-11",
-      "condition": "Cloudy",
-      "temp_min": -1,
+      "condition": "Partly sunny",
+      "temp_min": 2,
       "temp_max": 6
     },
     {
       "date": "2027-01-12",
-      "condition": "Cloudy",
-      "temp_min": -7,
-      "temp_max": 1
+      "condition": "Mostly cloudy",
+      "temp_min": 3,
+      "temp_max": 6
     },
     {
       "date": "2027-01-13",
       "condition": "Cloudy and windy with a bit of snow",
+      "temp_min": -7,
+      "temp_max": 3
+    },
+    {
+      "date": "2027-01-14",
+      "condition": "Cloudy; a bit of morning snow followed by snow showers in the afternoon",
       "temp_min": -2,
       "temp_max": 2
     }
