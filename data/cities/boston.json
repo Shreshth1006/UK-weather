@@ -4,18 +4,18 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/boston/02108/current-weather/348735",
-  "scraped_at": "2026-12-30T18:31:56.600882+00:00",
+  "scraped_at": "2026-12-31T02:31:58.269184+00:00",
   "today": {
-    "date": "2026-12-30",
-    "condition": "Mostly cloudy with a little snow with little or no accumulation, then a leftover snow shower; breezy this afternoon",
-    "temp_max": 4,
+    "date": "2026-12-31",
+    "condition": "Clear",
+    "temp_max": null,
     "temp_min": -3,
-    "feels_like_high": -4,
-    "feels_like_low": -9,
-    "wind_gust_mph": 41,
-    "humidity_high_pct": 64,
+    "feels_like_high": null,
+    "feels_like_low": -8,
+    "wind_gust_mph": null,
+    "humidity_high_pct": 63,
     "humidity_low_pct": null,
-    "uv_level": "Low",
+    "uv_level": null,
     "visibility_high": "16km",
     "visibility_low": null,
     "air_pollution": "Fair",
@@ -23,74 +23,18 @@
     "sunrise": "7:13 AM",
     "sunset": "4:20 PM",
     "current": {
-      "temp_c": 3,
-      "condition": "Mostly cloudy",
-      "feels_like": -5,
-      "rain_chance": "65%",
+      "temp_c": 1,
+      "condition": "Clear",
+      "feels_like": -7,
+      "rain_chance": null,
       "wind_gust_mph": 25,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "2 PM",
-        "temp_c": 3,
-        "condition": "Cloudy",
-        "rain_chance": "37%",
-        "wind_mph": 20
-      },
-      {
-        "time": "3 PM",
-        "temp_c": 4,
-        "condition": "Mostly cloudy",
-        "rain_chance": "33%",
-        "wind_mph": 20
-      },
-      {
-        "time": "4 PM",
-        "temp_c": 3,
-        "condition": "Mostly cloudy",
-        "rain_chance": "32%",
-        "wind_mph": 18
-      },
-      {
-        "time": "5 PM",
-        "temp_c": 2,
-        "condition": "Mostly cloudy",
-        "rain_chance": "32%",
-        "wind_mph": 17
-      },
-      {
-        "time": "6 PM",
-        "temp_c": 1,
-        "condition": "Mostly cloudy",
-        "rain_chance": "21%",
-        "wind_mph": 15
-      },
-      {
-        "time": "7 PM",
-        "temp_c": 0,
-        "condition": "Mostly clear",
-        "rain_chance": "0%",
-        "wind_mph": 13
-      },
-      {
-        "time": "8 PM",
-        "temp_c": 0,
-        "condition": "Mostly clear",
-        "rain_chance": "0%",
-        "wind_mph": 12
-      },
-      {
-        "time": "9 PM",
-        "temp_c": 0,
-        "condition": "Mostly clear",
-        "rain_chance": "0%",
-        "wind_mph": 9
-      },
-      {
         "time": "10 PM",
-        "temp_c": -1,
-        "condition": "Mostly clear",
+        "temp_c": 0,
+        "condition": "Clear",
         "rain_chance": "0%",
         "wind_mph": 9
       },
@@ -99,7 +43,7 @@
         "temp_c": -1,
         "condition": "Mostly clear",
         "rain_chance": "0%",
-        "wind_mph": 8
+        "wind_mph": 9
       }
     ],
     "warnings": []
@@ -107,13 +51,13 @@
   "forecast": [
     {
       "date": "2026-12-31",
-      "condition": "Partly sunny with a steady breeze",
-      "temp_min": -1,
-      "temp_max": 5
+      "condition": "Partly sunny",
+      "temp_min": -2,
+      "temp_max": 4
     },
     {
       "date": "2027-01-01",
-      "condition": "Partly sunny; tranquil weather to start the new year",
+      "condition": "Sunshine and a few clouds; tranquil weather to start the new year",
       "temp_min": 1,
       "temp_max": 7
     },
@@ -126,7 +70,7 @@
     {
       "date": "2027-01-03",
       "condition": "Mostly sunny",
-      "temp_min": -3,
+      "temp_min": -4,
       "temp_max": 4
     },
     {
@@ -137,7 +81,7 @@
     },
     {
       "date": "2027-01-05",
-      "condition": "Mainly cloudy",
+      "condition": "Sunshine and a few clouds",
       "temp_min": -1,
       "temp_max": 4
     },
@@ -145,18 +89,18 @@
       "date": "2027-01-06",
       "condition": "Some sunshine",
       "temp_min": 0,
-      "temp_max": 6
+      "temp_max": 7
     },
     {
       "date": "2027-01-07",
       "condition": "Cloudy",
-      "temp_min": 4,
+      "temp_min": 2,
       "temp_max": 8
     },
     {
       "date": "2027-01-08",
       "condition": "Periods of rain",
-      "temp_min": 4,
+      "temp_min": 2,
       "temp_max": 8
     },
     {
