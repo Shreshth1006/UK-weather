@@ -4,11 +4,11 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcvwr3zrw",
-  "scraped_at": "2026-12-31T10:31:18.290913+00:00",
-  "source_updated": "Updated: 8:59am on 31 December 2026",
+  "scraped_at": "2026-12-31T11:31:15.917324+00:00",
+  "source_updated": "Updated: 9:59am on 31 December 2026",
   "today": {
     "date": "2026-12-31",
-    "condition": "Sunny intervals",
+    "condition": "Sunny",
     "temp_max": 4,
     "temp_min": 1,
     "feels_like_high": 0,
@@ -18,36 +18,30 @@
     "humidity_low_pct": 74,
     "uv_level": "1\nLow",
     "visibility_high": "27km",
-    "visibility_low": "15km",
+    "visibility_low": "16km",
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:44",
     "sunset": "15:47",
     "current": {
-      "temp_c": 3,
+      "temp_c": 4,
       "condition": "Cloudy",
-      "feels_like": -2,
-      "rain_chance": "<5%",
-      "wind_gust_mph": 21,
+      "feels_like": -1,
+      "rain_chance": "30%",
+      "wind_gust_mph": 20,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "10am",
-        "temp_c": 3,
-        "rain_chance": "<5%",
-        "wind_mph": 13
-      },
-      {
         "time": "11am",
         "temp_c": 3,
-        "rain_chance": "<5%",
-        "wind_mph": 13
+        "rain_chance": "10%",
+        "wind_mph": 11
       },
       {
         "time": "12pm",
-        "temp_c": 3,
-        "rain_chance": "20%",
+        "temp_c": 4,
+        "rain_chance": "30%",
         "wind_mph": 11
       },
       {
@@ -88,7 +82,7 @@
       },
       {
         "time": "7pm",
-        "temp_c": 2,
+        "temp_c": 3,
         "rain_chance": "<5%",
         "wind_mph": 13
       },
@@ -114,7 +108,7 @@
         "time": "11pm",
         "temp_c": 2,
         "rain_chance": "10%",
-        "wind_mph": 11
+        "wind_mph": 13
       }
     ],
     "warnings": [
@@ -141,19 +135,19 @@
       "date": "2027-01-02",
       "temp_max": 4,
       "temp_min": 1,
-      "condition": "Sunny"
+      "condition": "Sunny intervals"
     },
     {
       "date": "2027-01-03",
       "temp_max": 3,
-      "temp_min": 0,
+      "temp_min": -1,
       "condition": "Sunny intervals"
     },
     {
       "date": "2027-01-04",
       "temp_max": 4,
-      "temp_min": 4,
-      "condition": "Cloudy"
+      "temp_min": 3,
+      "condition": "Sunny"
     },
     {
       "date": "2027-01-05",
