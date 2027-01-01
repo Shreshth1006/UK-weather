@@ -4,8 +4,8 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcw2p7ygw",
-  "scraped_at": "2027-01-01T10:31:00.488236+00:00",
-  "source_updated": "Updated: 9:01am on 1 January 2027",
+  "scraped_at": "2027-01-01T11:31:01.650245+00:00",
+  "source_updated": "Updated: 10:02am on 1 January 2027",
   "today": {
     "date": "2027-01-01",
     "condition": "Sunny intervals",
@@ -17,32 +17,26 @@
     "humidity_high_pct": 96,
     "humidity_low_pct": 83,
     "uv_level": "1\nLow",
-    "visibility_high": "18km",
-    "visibility_low": "2.8km",
+    "visibility_high": "23km",
+    "visibility_low": "3.6km",
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:25",
     "sunset": "15:59",
     "current": {
-      "temp_c": 2,
+      "temp_c": 3,
       "condition": "Sunny intervals",
-      "feels_like": 0,
-      "rain_chance": null,
-      "wind_gust_mph": 8,
+      "feels_like": 1,
+      "rain_chance": "<5%",
+      "wind_gust_mph": 9,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "10am",
-        "temp_c": 1,
-        "rain_chance": "<5%",
-        "wind_mph": 3
-      },
-      {
         "time": "11am",
         "temp_c": 2,
         "rain_chance": "<5%",
-        "wind_mph": 3
+        "wind_mph": 2
       },
       {
         "time": "12pm",
@@ -58,26 +52,26 @@
       },
       {
         "time": "2pm",
-        "temp_c": 3,
+        "temp_c": 4,
         "rain_chance": "20%",
         "wind_mph": 3
       },
       {
         "time": "3pm",
-        "temp_c": 4,
-        "rain_chance": "30%",
+        "temp_c": 3,
+        "rain_chance": "20%",
         "wind_mph": 4
       },
       {
         "time": "4pm",
         "temp_c": 3,
         "rain_chance": "20%",
-        "wind_mph": 4
+        "wind_mph": 3
       },
       {
         "time": "5pm",
         "temp_c": 3,
-        "rain_chance": "40%",
+        "rain_chance": "30%",
         "wind_mph": 3
       },
       {
@@ -95,8 +89,8 @@
       {
         "time": "8pm",
         "temp_c": 2,
-        "rain_chance": "60%",
-        "wind_mph": 2
+        "rain_chance": "50%",
+        "wind_mph": 3
       },
       {
         "time": "9pm",
@@ -122,9 +116,9 @@
         "severity": "yellow",
         "severity_text": "Yellow warning",
         "type": "Ice",
-        "valid_from": "2026-12-31T16:00Z",
-        "valid_to": "2027-01-01T11:00Z",
-        "period_text": "Until 11am today",
+        "valid_from": "2027-01-01T17:00Z",
+        "valid_to": "2027-01-02T11:00Z",
+        "period_text": "Today 5pm to Saturday 11am",
         "impact": 2,
         "likelihood": 3
       }
@@ -145,7 +139,7 @@
     },
     {
       "date": "2027-01-04",
-      "temp_max": 3,
+      "temp_max": 2,
       "temp_min": 3,
       "condition": "Fog"
     },
@@ -170,7 +164,7 @@
     {
       "date": "2027-01-08",
       "temp_max": 8,
-      "temp_min": 6,
+      "temp_min": 5,
       "condition": "Light showers"
     },
     {
