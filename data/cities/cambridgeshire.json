@@ -4,11 +4,11 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/u12esxqub",
-  "scraped_at": "2027-01-01T02:31:43.527733+00:00",
-  "source_updated": "Updated: 1:03am on 1 January 2027",
+  "scraped_at": "2027-01-01T03:31:31.533267+00:00",
+  "source_updated": "Updated: 2:02am on 1 January 2027",
   "today": {
     "date": "2027-01-01",
-    "condition": "Cloudy",
+    "condition": "Overcast",
     "temp_max": 4,
     "temp_min": 0,
     "feels_like_high": 1,
@@ -17,8 +17,8 @@
     "humidity_high_pct": 91,
     "humidity_low_pct": 79,
     "uv_level": "1\nLow",
-    "visibility_high": "25km",
-    "visibility_low": "3.5km",
+    "visibility_high": "24km",
+    "visibility_low": "3.9km",
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:08",
@@ -27,19 +27,13 @@
       "temp_c": 2,
       "condition": "Partly cloudy",
       "feels_like": -2,
-      "rain_chance": "<5%",
-      "wind_gust_mph": 17,
+      "rain_chance": null,
+      "wind_gust_mph": 15,
       "pollen": null
     },
     "hourly": [
       {
         "time": "6am",
-        "temp_c": 3,
-        "rain_chance": "<5%",
-        "wind_mph": 10
-      },
-      {
-        "time": "2am",
         "temp_c": 2,
         "rain_chance": "<5%",
         "wind_mph": 10
@@ -65,8 +59,8 @@
       {
         "time": "7am",
         "temp_c": 1,
-        "rain_chance": "30%",
-        "wind_mph": 5
+        "rain_chance": "20%",
+        "wind_mph": 6
       },
       {
         "time": "8am",
@@ -76,15 +70,15 @@
       },
       {
         "time": "9am",
-        "temp_c": 1,
-        "rain_chance": "50%",
+        "temp_c": 2,
+        "rain_chance": "60%",
         "wind_mph": 5
       },
       {
         "time": "10am",
         "temp_c": 2,
-        "rain_chance": "60%",
-        "wind_mph": 7
+        "rain_chance": "70%",
+        "wind_mph": 6
       },
       {
         "time": "11am",
@@ -150,13 +144,13 @@
         "time": "9pm",
         "temp_c": 1,
         "rain_chance": "<5%",
-        "wind_mph": 11
+        "wind_mph": 10
       },
       {
         "time": "10pm",
         "temp_c": 1,
         "rain_chance": "<5%",
-        "wind_mph": 11
+        "wind_mph": 10
       },
       {
         "time": "11pm",
@@ -190,23 +184,23 @@
       "date": "2027-01-05",
       "temp_max": 8,
       "temp_min": 7,
-      "condition": "Overcast"
+      "condition": "Cloudy"
     },
     {
       "date": "2027-01-06",
-      "temp_max": 11,
-      "temp_min": 7,
+      "temp_max": 10,
+      "temp_min": 5,
       "condition": "Cloudy"
     },
     {
       "date": "2027-01-07",
-      "temp_max": 10,
-      "temp_min": 6,
+      "temp_max": 8,
+      "temp_min": 5,
       "condition": "Cloudy"
     },
     {
       "date": "2027-01-08",
-      "temp_max": 9,
+      "temp_max": 8,
       "temp_min": 6,
       "condition": "Sunny intervals"
     },
