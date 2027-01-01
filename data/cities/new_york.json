@@ -4,16 +4,16 @@
   "country": "US",
   "source": "AccuWeather",
   "source_url": "https://www.accuweather.com/en/us/new-york/10021/current-weather/349727",
-  "scraped_at": "2027-01-01T11:31:26.215208+00:00",
+  "scraped_at": "2027-01-01T18:31:42.357463+00:00",
   "today": {
     "date": "2027-01-01",
     "condition": "Sunny to partly cloudy; tranquil weather to start the new year",
     "temp_max": 7,
-    "temp_min": 2,
+    "temp_min": 1,
     "feels_like_high": 10,
-    "feels_like_low": 0,
-    "wind_gust_mph": 4,
-    "humidity_high_pct": 56,
+    "feels_like_low": -1,
+    "wind_gust_mph": 6,
+    "humidity_high_pct": 41,
     "humidity_low_pct": null,
     "uv_level": "Low",
     "visibility_high": "16km",
@@ -23,63 +23,14 @@
     "sunrise": "7:20 AM",
     "sunset": "4:39 PM",
     "current": {
-      "temp_c": 2,
-      "condition": "Clear",
-      "feels_like": 2,
+      "temp_c": 6,
+      "condition": "Cloudy",
+      "feels_like": 8,
       "rain_chance": "0%",
-      "wind_gust_mph": 3,
+      "wind_gust_mph": 2,
       "pollen": null
     },
     "hourly": [
-      {
-        "time": "7 AM",
-        "temp_c": 1,
-        "condition": "Clear",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "8 AM",
-        "temp_c": 1,
-        "condition": "Sunny",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "9 AM",
-        "temp_c": 2,
-        "condition": "Sunny",
-        "rain_chance": "0%",
-        "wind_mph": 4
-      },
-      {
-        "time": "10 AM",
-        "temp_c": 3,
-        "condition": "Sunny",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "11 AM",
-        "temp_c": 4,
-        "condition": "Sunny",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "12 PM",
-        "temp_c": 5,
-        "condition": "Sunny",
-        "rain_chance": "0%",
-        "wind_mph": 2
-      },
-      {
-        "time": "1 PM",
-        "temp_c": 6,
-        "condition": "Mostly sunny",
-        "rain_chance": "0%",
-        "wind_mph": 1
-      },
       {
         "time": "2 PM",
         "temp_c": 7,
@@ -110,42 +61,42 @@
       },
       {
         "time": "6 PM",
-        "temp_c": 5,
+        "temp_c": 4,
         "condition": "Mostly clear",
         "rain_chance": "0%",
         "wind_mph": 2
       },
       {
         "time": "7 PM",
-        "temp_c": 5,
+        "temp_c": 3,
         "condition": "Mostly clear",
-        "rain_chance": "5%",
+        "rain_chance": "7%",
         "wind_mph": 2
       },
       {
         "time": "8 PM",
-        "temp_c": 5,
+        "temp_c": 3,
         "condition": "Mostly clear",
-        "rain_chance": "5%",
+        "rain_chance": "7%",
         "wind_mph": 2
       },
       {
         "time": "9 PM",
-        "temp_c": 5,
+        "temp_c": 2,
         "condition": "Intermittent clouds",
-        "rain_chance": "6%",
+        "rain_chance": "7%",
         "wind_mph": 0
       },
       {
         "time": "10 PM",
-        "temp_c": 4,
+        "temp_c": 2,
         "condition": "Mostly cloudy",
         "rain_chance": "7%",
         "wind_mph": 0
       },
       {
         "time": "11 PM",
-        "temp_c": 4,
+        "temp_c": 2,
         "condition": "Cloudy",
         "rain_chance": "7%",
         "wind_mph": 1
@@ -156,13 +107,13 @@
   "forecast": [
     {
       "date": "2027-01-02",
-      "condition": "Cloudy in the morning with a rain or snow shower in spots, becoming breezy with times of sun and clouds in the afternoon",
+      "condition": "Cloudy in the morning with a rain or snow shower in spots, then times of sun and clouds in the afternoon",
       "temp_min": -1,
       "temp_max": 5
     },
     {
       "date": "2027-01-03",
-      "condition": "A steady breeze in the morning; otherwise, plenty of sunshine",
+      "condition": "Plenty of sunshine",
       "temp_min": -1,
       "temp_max": 4
     },
@@ -180,20 +131,20 @@
     },
     {
       "date": "2027-01-06",
-      "condition": "Partly sunny",
+      "condition": "Sunshine and a few clouds",
       "temp_min": 4,
       "temp_max": 8
     },
     {
       "date": "2027-01-07",
-      "condition": "A thick cloud cover with a touch of rain",
+      "condition": "A touch of morning rain; otherwise, mainly cloudy",
       "temp_min": 5,
-      "temp_max": 10
+      "temp_max": 9
     },
     {
       "date": "2027-01-08",
       "condition": "Rather cloudy",
-      "temp_min": 5,
+      "temp_min": 3,
       "temp_max": 11
     },
     {
@@ -204,7 +155,7 @@
     },
     {
       "date": "2027-01-10",
-      "condition": "A touch of morning rain; otherwise, mostly cloudy",
+      "condition": "Mostly cloudy",
       "temp_min": 4,
       "temp_max": 8
     },
