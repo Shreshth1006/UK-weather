@@ -4,70 +4,34 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcvwr3zrw",
-  "scraped_at": "2027-01-02T04:31:32.417589+00:00",
-  "source_updated": "Updated: 3:02am on 2 January 2027",
+  "scraped_at": "2027-01-02T10:31:38.823355+00:00",
+  "source_updated": "Updated: 9am on 2 January 2027",
   "today": {
     "date": "2027-01-02",
     "condition": "Sunny",
     "temp_max": 3,
-    "temp_min": 1,
+    "temp_min": 0,
     "feels_like_high": -1,
     "feels_like_low": -3,
-    "wind_gust_mph": 19,
-    "humidity_high_pct": 84,
-    "humidity_low_pct": 66,
+    "wind_gust_mph": 18,
+    "humidity_high_pct": 78,
+    "humidity_low_pct": 67,
     "uv_level": "1\nLow",
     "visibility_high": "26km",
-    "visibility_low": "7.8km",
+    "visibility_low": "13km",
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:44",
     "sunset": "15:50",
     "current": {
-      "temp_c": 1,
-      "condition": "Cloudy",
-      "feels_like": -3,
+      "temp_c": 2,
+      "condition": "Sunny",
+      "feels_like": -2,
       "rain_chance": null,
-      "wind_gust_mph": 13,
+      "wind_gust_mph": 16,
       "pollen": null
     },
     "hourly": [
-      {
-        "time": "6am",
-        "temp_c": 0,
-        "rain_chance": "20%",
-        "wind_mph": 7
-      },
-      {
-        "time": "4am",
-        "temp_c": 1,
-        "rain_chance": "30%",
-        "wind_mph": 7
-      },
-      {
-        "time": "5am",
-        "temp_c": 1,
-        "rain_chance": "20%",
-        "wind_mph": 7
-      },
-      {
-        "time": "7am",
-        "temp_c": 1,
-        "rain_chance": "<5%",
-        "wind_mph": 7
-      },
-      {
-        "time": "8am",
-        "temp_c": 1,
-        "rain_chance": "<5%",
-        "wind_mph": 7
-      },
-      {
-        "time": "9am",
-        "temp_c": 0,
-        "rain_chance": "<5%",
-        "wind_mph": 8
-      },
       {
         "time": "10am",
         "temp_c": 1,
@@ -76,13 +40,13 @@
       },
       {
         "time": "11am",
-        "temp_c": 1,
+        "temp_c": 2,
         "rain_chance": "<5%",
-        "wind_mph": 8
+        "wind_mph": 9
       },
       {
         "time": "12pm",
-        "temp_c": 2,
+        "temp_c": 3,
         "rain_chance": "<5%",
         "wind_mph": 9
       },
@@ -100,13 +64,13 @@
       },
       {
         "time": "3pm",
-        "temp_c": 2,
+        "temp_c": 3,
         "rain_chance": "<5%",
         "wind_mph": 9
       },
       {
         "time": "4pm",
-        "temp_c": 1,
+        "temp_c": 2,
         "rain_chance": "<5%",
         "wind_mph": 9
       },
@@ -125,13 +89,13 @@
       {
         "time": "7pm",
         "temp_c": 1,
-        "rain_chance": "10%",
+        "rain_chance": "<5%",
         "wind_mph": 9
       },
       {
         "time": "8pm",
         "temp_c": 1,
-        "rain_chance": "<5%",
+        "rain_chance": "20%",
         "wind_mph": 9
       },
       {
@@ -142,18 +106,29 @@
       },
       {
         "time": "10pm",
-        "temp_c": 2,
+        "temp_c": 1,
         "rain_chance": "40%",
         "wind_mph": 9
       },
       {
         "time": "11pm",
         "temp_c": 2,
-        "rain_chance": "70%",
-        "wind_mph": 10
+        "rain_chance": "60%",
+        "wind_mph": 9
       }
     ],
-    "warnings": []
+    "warnings": [
+      {
+        "severity": "yellow",
+        "severity_text": "Yellow warning",
+        "type": "Snow & ice",
+        "valid_from": "2027-01-02T18:00Z",
+        "valid_to": "2027-01-03T12:00Z",
+        "period_text": "Today 6pm to Sunday midday",
+        "impact": 2,
+        "likelihood": 3
+      }
+    ]
   },
   "forecast": [
     {
@@ -164,7 +139,7 @@
     },
     {
       "date": "2027-01-04",
-      "temp_max": 3,
+      "temp_max": 4,
       "temp_min": 3,
       "condition": "Sunny"
     },
@@ -182,14 +157,14 @@
     },
     {
       "date": "2027-01-07",
-      "temp_max": 7,
+      "temp_max": 6,
       "temp_min": 2,
       "condition": "Cloudy"
     },
     {
       "date": "2027-01-08",
       "temp_max": 6,
-      "temp_min": 2,
+      "temp_min": 3,
       "condition": "Sunny intervals"
     },
     {
