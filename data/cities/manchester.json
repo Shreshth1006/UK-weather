@@ -4,69 +4,165 @@
   "country": "UK",
   "source": "Met Office",
   "source_url": "https://weather.metoffice.gov.uk/forecast/gcw2hzs1u",
-  "scraped_at": "2027-01-01T18:31:18.002427+00:00",
-  "source_updated": "Updated: 6:13pm on 1 January 2027",
+  "scraped_at": "2027-01-02T02:31:03.966851+00:00",
+  "source_updated": "Updated: 2am on 2 January 2027",
   "today": {
-    "date": "2027-01-01",
-    "condition": "Light showers",
-    "temp_max": 4,
+    "date": "2027-01-02",
+    "condition": "Sunny",
+    "temp_max": 3,
     "temp_min": -1,
     "feels_like_high": 1,
-    "feels_like_low": 0,
-    "wind_gust_mph": 12,
-    "humidity_high_pct": 94,
-    "humidity_low_pct": 86,
+    "feels_like_low": -3,
+    "wind_gust_mph": 10,
+    "humidity_high_pct": 99,
+    "humidity_low_pct": 82,
     "uv_level": "1\nLow",
-    "visibility_high": "19km",
-    "visibility_low": "6.9km",
+    "visibility_high": "10km",
+    "visibility_low": null,
     "air_pollution": "Low",
     "pollen": null,
     "sunrise": "08:25",
-    "sunset": "16:00",
+    "sunset": "16:01",
     "current": {
-      "temp_c": 2,
-      "condition": "Light showers",
-      "feels_like": 0,
+      "temp_c": -1,
+      "condition": "Fog",
+      "feels_like": -2,
       "rain_chance": null,
-      "wind_gust_mph": 11,
+      "wind_gust_mph": 6,
       "pollen": null
     },
     "hourly": [
       {
-        "time": "6pm",
+        "time": "6am",
+        "temp_c": 0,
+        "rain_chance": "<5%",
+        "wind_mph": 2
+      },
+      {
+        "time": "2am",
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 2
+      },
+      {
+        "time": "3am",
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 2
+      },
+      {
+        "time": "4am",
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 2
+      },
+      {
+        "time": "5am",
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 2
+      },
+      {
+        "time": "7am",
+        "temp_c": -2,
+        "rain_chance": "<5%",
+        "wind_mph": 2
+      },
+      {
+        "time": "8am",
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 1
+      },
+      {
+        "time": "9am",
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 1
+      },
+      {
+        "time": "10am",
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 1
+      },
+      {
+        "time": "11am",
+        "temp_c": 0,
+        "rain_chance": "<5%",
+        "wind_mph": 1
+      },
+      {
+        "time": "12pm",
+        "temp_c": 0,
+        "rain_chance": "10%",
+        "wind_mph": 1
+      },
+      {
+        "time": "1pm",
         "temp_c": 2,
         "rain_chance": "10%",
+        "wind_mph": 2
+      },
+      {
+        "time": "2pm",
+        "temp_c": 2,
+        "rain_chance": "<5%",
+        "wind_mph": 2
+      },
+      {
+        "time": "3pm",
+        "temp_c": 3,
+        "rain_chance": "<5%",
+        "wind_mph": 2
+      },
+      {
+        "time": "4pm",
+        "temp_c": 2,
+        "rain_chance": "<5%",
+        "wind_mph": 3
+      },
+      {
+        "time": "5pm",
+        "temp_c": 1,
+        "rain_chance": "<5%",
+        "wind_mph": 4
+      },
+      {
+        "time": "6pm",
+        "temp_c": 1,
+        "rain_chance": "<5%",
         "wind_mph": 3
       },
       {
         "time": "7pm",
-        "temp_c": 2,
-        "rain_chance": "60%",
-        "wind_mph": 4
+        "temp_c": 0,
+        "rain_chance": "<5%",
+        "wind_mph": 2
       },
       {
         "time": "8pm",
-        "temp_c": 2,
-        "rain_chance": "80%",
-        "wind_mph": 4
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 2
       },
       {
         "time": "9pm",
-        "temp_c": 3,
-        "rain_chance": "80%",
-        "wind_mph": 3
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 2
       },
       {
         "time": "10pm",
-        "temp_c": 3,
-        "rain_chance": "60%",
-        "wind_mph": 3
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 2
       },
       {
         "time": "11pm",
-        "temp_c": 2,
-        "rain_chance": "40%",
-        "wind_mph": 3
+        "temp_c": -1,
+        "rain_chance": "<5%",
+        "wind_mph": 2
       }
     ],
     "warnings": [
@@ -76,7 +172,7 @@
         "type": "Ice",
         "valid_from": "2027-01-01T17:00Z",
         "valid_to": "2027-01-02T11:00Z",
-        "period_text": "Until Saturday 11am",
+        "period_text": "Until 11am today",
         "impact": 2,
         "likelihood": 3
       }
@@ -84,52 +180,46 @@
   },
   "forecast": [
     {
-      "date": "2027-01-02",
-      "temp_max": 3,
-      "temp_min": -2,
-      "condition": "Sunny"
-    },
-    {
       "date": "2027-01-03",
-      "temp_max": 3,
+      "temp_max": 4,
       "temp_min": -2,
       "condition": "Light showers"
     },
     {
       "date": "2027-01-04",
       "temp_max": 3,
-      "temp_min": 2,
-      "condition": "Fog"
+      "temp_min": 3,
+      "condition": "Mist"
     },
     {
       "date": "2027-01-05",
-      "temp_max": 9,
-      "temp_min": 6,
-      "condition": "Cloudy"
+      "temp_max": 8,
+      "temp_min": 7,
+      "condition": "Light rain"
     },
     {
       "date": "2027-01-06",
-      "temp_max": 9,
+      "temp_max": 10,
       "temp_min": 5,
       "condition": "Cloudy"
     },
     {
       "date": "2027-01-07",
-      "temp_max": 8,
-      "temp_min": 4,
+      "temp_max": 9,
+      "temp_min": 3,
       "condition": "Light rain"
     },
     {
       "date": "2027-01-08",
-      "temp_max": 8,
-      "temp_min": 2,
+      "temp_max": 7,
+      "temp_min": 4,
       "condition": "Light showers"
     },
     {
       "date": "2027-01-09",
-      "temp_max": 9,
-      "temp_min": 8,
-      "condition": "Light rain"
+      "temp_max": 6,
+      "temp_min": 5,
+      "condition": "Light showers"
     },
     {
       "date": "2027-01-10",
@@ -138,7 +228,13 @@
       "condition": "Light rain"
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-11",
+      "temp_max": 10,
+      "temp_min": 7,
+      "condition": "Cloudy"
+    },
+    {
+      "date": "2027-01-02",
       "temp_max": null,
       "temp_min": null
     }
